@@ -2,7 +2,7 @@
 ! Title: Merged China · HaGeZi Normal(中国子集) + anti-AD + AWAvenue (国内专用)
 ! Description: 国内专用版：只保留针对中国互联网的规则。HaGeZi Normal 仅取 .cn 域与命中中国域名清单的部分，海外长尾全部丢弃；再与 anti-AD、AWAvenue 合并。
 ! Syntax: AdBlock / AdGuard
-! Generated: 2026-12-04 14:23:47 UTC+8
+! Generated: 2026-12-04 14:56:43 UTC+8
 ! Rules: 104110
 ! HaGeZi: 原始 177593 条 → 保留中国相关 6525 条
 ! China baseline: felixonmars/dnsmasq-china-list + Loyalsoldier direct-list

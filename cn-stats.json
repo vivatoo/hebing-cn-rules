@@ -1,0 +1,29 @@
+{
+  "generated": "2026-12-04 14:56:43 UTC+8",
+  "profile": "cn",
+  "sources": [
+    {
+      "name": "HaGeZi Multi NORMAL",
+      "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/multi.txt"
+    },
+    {
+      "name": "anti-AD",
+      "url": "https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-adguard.txt"
+    },
+    {
+      "name": "AWAvenue Ads Rule",
+      "url": "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt"
+    }
+  ],
+  "hagezi_china_subset": 6525,
+  "hagezi_foreign_dropped": 171068,
+  "china_baseline_domains": 110088,
+  "input_rules": 104655,
+  "duplicate_across_lists": 2883,
+  "covered_by_parent_domain": 539,
+  "dead_under_exception": 4,
+  "wildcard_dropped": 2,
+  "output_rules": 104110,
+  "final_domains": 104001,
+  "output_file": "adblock-cn.txt"
+}
