@@ -2,15 +2,15 @@
 ! Title: Merged China · HaGeZi Normal(中国子集) + anti-AD + AWAvenue (国内专用)
 ! Description: 国内专用版：只保留针对中国互联网的规则。HaGeZi Normal 仅取 .cn 域与命中中国域名清单的部分，海外长尾全部丢弃；再与 anti-AD、AWAvenue 合并。
 ! Syntax: AdBlock / AdGuard
-! Generated: 2026-12-04 14:56:43 UTC+8
-! Rules: 104110
-! HaGeZi: 原始 177593 条 → 保留中国相关 6525 条
+! Generated: 2026-12-05 05:11:42 UTC+8
+! Rules: 104135
+! HaGeZi: 原始 179555 条 → 保留中国相关 6578 条
 ! China baseline: felixonmars/dnsmasq-china-list + Loyalsoldier direct-list
 ! Sources:
 !   - HaGeZi Multi NORMAL: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/multi.txt
 !   - anti-AD: https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-adguard.txt
 !   - AWAvenue Ads Rule: https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt
-! Removed: 跨源重复 2883 条 · 父域覆盖 539 条 · 例外死规则 4 条 · 通配冗余 2 条
+! Removed: 跨源重复 2905 条 · 父域覆盖 545 条 · 例外死规则 4 条 · 通配冗余 2 条
 !------------------------------------------------------------
 ||0.myikas.com^
 ||0.net.easyjet.com^
@@ -290,6 +290,9 @@
 ||100ea.com^
 ||100fenlm.cn^
 ||100fenlm.com^
+||100gb238.mvyp.top^
+||100gb452.mvyp.top^
+||100gb77.mvyp.top^
 ||100rifu.com^
 ||100te.com^
 ||100tone.com^
@@ -377,6 +380,7 @@
 ||125.net.jumia.co.ke^
 ||12551-1311572332.cos.ap-shanghai.myqcloud.com^
 ||125700.shop^
+||125jia.cn^
 ||127e2202ec.com^
 ||12915784.care.sanvello.com^
 ||12915784.help.sanvello.com^
@@ -746,6 +750,7 @@
 ||21.zhaozongjie.com^
 ||2143.pandasuite.io^
 ||2144.cn^
+||2144.com^
 ||2155ec.com^
 ||2161a5a416.com^
 ||21675c32f8.com^
@@ -4727,6 +4732,7 @@
 ||abody.39.net^
 ||abolt.xyz^
 ||abomwngcpvlot.site^
+||abond.net^
 ||abonnementtripleexplore.com^
 ||aboriginalimpedimentappreciate.com^
 ||aboriginesprimary.com^
@@ -5342,6 +5348,7 @@
 ||ad.ettoday.net^
 ||ad.eu.xiaomi.com^
 ||ad.evozi.com^
+||ad.fandiankeji.com^
 ||ad.fanxingnet.cn^
 ||ad.flipboard.com^
 ||ad.funp.com^
@@ -5485,6 +5492,7 @@
 ||ad.theatre.co.jp^
 ||ad.theatreacademy.jp^
 ||ad.thepaper.cn^
+||ad.thinkmedia.cn^
 ||ad.thsi.cn^
 ||ad.toutiao.com^
 ||ad.tpmn.co.kr^
@@ -6191,6 +6199,7 @@
 ||admarket.mobi^
 ||admarketing.yahoo.net^
 ||admaru.com^
+||admarvel.top^
 ||admaster.com.cn^
 ||admate.cn^
 ||admatex.cn^
@@ -6582,7 +6591,6 @@
 ||ads-integration.rustore.ru^
 ||ads-leona-s1.xhscdn.com^
 ||ads-marketing-vivofs.vivo.com.cn^
-||ads-marketing-vivofs.vivo.com.cn.ctdns.cn^
 ||ads-media.wildberries.ru^
 ||ads-monitoring.shziyi.com^
 ||ads-o.res.leiniao.com^
@@ -7466,6 +7474,7 @@
 ||aesus.so-net.ne.jp^
 ||aetvellt.net^
 ||aeuati.wedio.com^
+||aeufuaehfiuehfuhfw.top^
 ||aeuifgsbjnzpp.online^
 ||aevdbqosjrunt.website^
 ||aevfoobzfsfjx.space^
@@ -13972,16 +13981,12 @@
 ||bestcontentaccess.top^
 ||bestcontentcompany.top^
 ||bestcontentcost.top^
-||bestcontentfacility.top^
 ||bestcontentfood.top^
 ||bestcontentfund.top^
 ||bestcontentindustry.top^
 ||bestcontentitem.top^
-||bestcontentjob.top^
 ||bestcontentnetwork.top^
 ||bestcontentoperation.top^
-||bestcontentplan.top^
-||bestcontentprogram.top^
 ||bestcontentproject.top^
 ||bestcontentprovider.top^
 ||bestcontentservice.top^
@@ -19373,6 +19378,7 @@
 ||cneygrvmtgkwg.online^
 ||cnfgthelltffc.site^
 ||cngbpl.directliquidation.com^
+||cnhdin.cn^
 ||cnhuxrpiawywk.space^
 ||cnhv.co^
 ||cniaautrk.com^
@@ -19775,6 +19781,7 @@
 ||colwinners.com^
 ||com-eonsun-owl.oss-cn-hangzhou.aliyuncs.com^
 ||com.carte-gr.total.fr^
+||com.down.sandai.net^
 ||com.econa.com^
 ||com5.com.cn^
 ||comagic.ru^
@@ -23392,6 +23399,7 @@
 ||d5c1b32380.com^
 ||d5d26b2710.com^
 ||d5d3sg85gu7o6.cloudfront.net^
+||d5e706d4383d9.top^
 ||d5onopbfw009h.cloudfront.net^
 ||d5wxfe8ietrpg.cloudfront.net^
 ||d5xsfddfzb99g.cloudfront.net^
@@ -25294,6 +25302,7 @@
 ||dgaxxjq.cn^
 ||dgaxzn.samma3a.com^
 ||dgbftl.luckyvitamin.com^
+||dgboiler.cn^
 ||dgbwya.evyapshop.com^
 ||dgcckgqobcgda.online^
 ||dgcollector.evidon.com^
@@ -26781,6 +26790,7 @@
 ||dovecyton.com^
 ||doveletdupped.com^
 ||dovensaprocta.com^
+||dow.downlld.top^
 ||dowabledecil.com^
 ||dowarmhugo.com^
 ||dowcmsotnskbv.online^
@@ -26804,7 +26814,6 @@
 ||downlaod.xiaocen.com^
 ||downliemamo.com^
 ||downlieunmount.click^
-||downlld.top^
 ||download-google.hl.cn^
 ||download-staging.planify.io^
 ||download.123cw.cn^
@@ -27629,6 +27638,7 @@
 ||dtcggx.com^
 ||dtcybizzahsgh.site^
 ||dtdjhb.icu^
+||dtdn.cn^
 ||dtdwizneu.com^
 ||dteaam.com^
 ||dtekalfvmsghv.online^
@@ -30343,7 +30353,6 @@
 ||emetriq.de^
 ||emeu0circ.com^
 ||emgthroposit.org^
-||emgy.top^
 ||emgzqqfkqypbg.website^
 ||emhjekwvkwnvz.website^
 ||emhmrefbsfpnb.space^
@@ -31321,6 +31330,7 @@
 ||euro-pr.eu^
 ||euro4ads.de^
 ||euroads.dk^
+||euroasia-p.com^
 ||eurocounter.com^
 ||eurogamer-uk.eurogamer.net^
 ||europagerank.com^
@@ -32017,6 +32027,7 @@
 ||eyzthp.constellation.com^
 ||eyzubm.gooutdoors.co.uk^
 ||ez2q38b1ik.com^
+||ez33.org.cn^
 ||ezacbjalzjvrb.online^
 ||ezakus.net^
 ||ezasaaarewhdh.website^
@@ -32634,6 +32645,7 @@
 ||featured.bradyid.com^
 ||featuregates.org^
 ||featurelockout.com^
+||feauhueudughuurk.top^
 ||feb.hdingkun.com^
 ||febcyv.joshi-spa.jp^
 ||febeb.xyz^
@@ -33333,7 +33345,6 @@
 ||flarby.com^
 ||flare-analytics.com^
 ||flash-counter.com^
-||flash.2144.com^
 ||flash.cn^
 ||flash.sec.intl.miui.com^
 ||flash.sec.miui.com^
@@ -34375,6 +34386,7 @@
 ||fs-client-logger.herokuapp.com^
 ||fs-loader.com^
 ||fs-uc-nearme-com-cn.oss-cn-hangzhou.aliyuncs.com^
+||fs.uc.nearme.com.cn^
 ||fsaaianvapxeh.site^
 ||fsalfrwdr.com^
 ||fsbbtdtxzswq.com^
@@ -34849,7 +34861,6 @@
 ||fzqjvw.oakandluna.com^
 ||fzsibfirjxbto.website^
 ||fzsiogoewtktx.site^
-||fztmn.top^
 ||fzu4.bysidecar.com^
 ||fzvcvguzxfxkv.online^
 ||fzvmcqhg.com^
@@ -35999,6 +36010,7 @@
 ||ggx.cmvideo.cn^
 ||ggx01.miguvideo.com^
 ||ggx03.miguvideo.com^
+||ggx10.miguvideo.com^
 ||ggxdyohdyaomf.space^
 ||ggxt.net^
 ||ggxwb.miguvideo.com^
@@ -36045,7 +36057,6 @@
 ||ghrzlu.skechers.com.tr^
 ||ghsmiaohdfgxl.space^
 ||ghsnhdmwjklks.website^
-||ghsnhjk.cn^
 ||ght2bvin1.com^
 ||ghthgfkiomvth.online^
 ||ghtry.amateurswild.com^
@@ -37741,7 +37752,6 @@
 ||grzhwl.adiamor.com^
 ||grzjoribntqek.site^
 ||grzrttparohgrl.com^
-||gs.joistshidling.top^
 ||gs307.com^
 ||gsaetcrojmuba.site^
 ||gsasolutionssecure.gsa.gov^
@@ -38616,6 +38626,7 @@
 ||hbbtv-track.prosieben.de^
 ||hbbtv-track.prosiebensat1puls4.com^
 ||hbbvlycolsokk.site^
+||hbcbly.com^
 ||hbciisgntlccc.site^
 ||hbcnbdoayeycb.site^
 ||hbdaperfmtzvo.site^
@@ -38773,6 +38784,7 @@
 ||hdpaaaidikjlf.site^
 ||hdppc.com^
 ||hdqrsretore.com^
+||hdrhsy.cn^
 ||hdrjnmjbqlerc.site^
 ||hdry1a0g9.com^
 ||hdswgc.com^
@@ -40276,6 +40288,7 @@
 ||htnote.info^
 ||htogibvazka.in^
 ||htplayground.com^
+||htpm.com.cn^
 ||htpubmceczzdl.space^
 ||htqfxh.vuch.cz^
 ||htrace.wetvinfo.com^
@@ -40786,6 +40799,7 @@
 ||i.airtel.in^
 ||i.americanblinds.com^
 ||i.appbox.me^
+||i.bestcontentfare.top^
 ||i.blinds.ca^
 ||i.compendium.com^
 ||i.degoo.com^
@@ -41052,7 +41066,6 @@
 ||icxyqoonmogdn.online^
 ||icyassimilateparchment.com^
 ||icycsoharmeru.space^
-||icyk.top^
 ||icyporno.com^
 ||icyscokzsxbmd.site^
 ||icywinter.com^
@@ -44039,7 +44052,6 @@
 ||iohzuartnbtpm.online^
 ||ioifstgithxhd.site^
 ||ioijdsdqornbf.space^
-||ioiksw.cn^
 ||ioiyenusljpgq.site^
 ||iojjftavenuzl.space^
 ||iojpwiynonzxj.online^
@@ -44108,6 +44120,7 @@
 ||ipaaxvmhvodxj.site^
 ||ipad.pc899.cn^
 ||ipaddresslabs.com^
+||ipbase.phub.sandai.net^
 ||ipcatch.com^
 ||ipcfgw.pieces.com^
 ||ipcount.net^
@@ -45893,6 +45906,7 @@
 ||jpadxrydoiorz.online^
 ||jpav.date^
 ||jpavgtzkbjpwi.site^
+||jpay.aliapp.com^
 ||jpbphraoemadf.online^
 ||jpbsggqehlopl.online^
 ||jpcbwgndalsqk.online^
@@ -47037,8 +47051,6 @@
 ||kehuduan.com^
 ||keilpxscgdhzd.space^
 ||keimstjcudvmu.space^
-||kejaksaang.top^
-||kejaksan.top^
 ||kejet.com^
 ||kejet.net^
 ||kekiwzzzczeio.site^
@@ -47489,6 +47501,10 @@
 ||kl-toys.com^
 ||kl.67it.com^
 ||kl.klasselotteriet.dk^
+||klaim-dana-kaget195.emgy.top^
+||klaim-dana-kaget22.emgy.top^
+||klaim-dana-kaget27.emgy.top^
+||klaim-dana-kaget47.emgy.top^
 ||klakus.com^
 ||klangoo.com^
 ||klarinsights.net^
@@ -51872,6 +51888,7 @@
 ||luciveetensed.com^
 ||luckfullacinia.com^
 ||luckilylagooneither.com^
+||luckshow.v1.cn^
 ||luckyads.pro^
 ||luckyforbet.com^
 ||luckyorange.com^
@@ -59615,7 +59632,6 @@
 ||mvxyznqkzzeiq.space^
 ||mvybmqfdkezml.site^
 ||mvygzjxwwzcvd.online^
-||mvyp.top^
 ||mw6xj4.cn^
 ||mwa.meanwellaustralia.com.au^
 ||mwbamtruiyvrt.site^
@@ -66935,6 +66951,7 @@
 ||plug4norm.com^
 ||plugerr.com^
 ||pluggedlabs.com^
+||plugin-check.egret.com^
 ||plugin.2easydroid.com^
 ||plugin.me2day.net^
 ||plugin.mobopay.baidu.com^
@@ -68488,6 +68505,7 @@
 ||pubscale.com^
 ||pubsrv.devhints.io^
 ||pubstack.io^
+||pubstat.sandai.net^
 ||pubstr.acs.org^
 ||pubstr.acspubs.org^
 ||pubstr.chemrxiv.org^
@@ -70463,6 +70481,7 @@
 ||r1owcxiy50.com^
 ||r1ztni.oui.sncf^
 ||r2.tschewang.com^
+||r2001.oss-cn-shanghai.aliyuncs.com^
 ||r2b2.cz^
 ||r2b2.io^
 ||r2r.utas.edu.au^
@@ -71445,6 +71464,7 @@
 ||relievedjoke.com^
 ||religionhaltnon.com^
 ||religiontall.com^
+||relish.com.cn^
 ||relishstudybreather.com^
 ||relishsubsequentlytank.com^
 ||relishsupportive.com^
@@ -71944,7 +71964,6 @@
 ||revelationplaitmarshy.com^
 ||revelationwilfridscience.com^
 ||reveledgoodish.com^
-||revengemangi.top^
 ||revenue.com^
 ||revenuebosom.com^
 ||revenuecpmgate.com^
@@ -73376,6 +73395,7 @@
 ||ry2ihs.oss-cn-beijing.aliyuncs.com^
 ||ry6wy3dr62usd0fnicfk.com^
 ||ry7icaih0p.com^
+||ry8.oss-cn-shanghai.aliyuncs.com^
 ||ryajoacyyymej.site^
 ||ryapalta.com^
 ||rybatquick.com^
@@ -84405,7 +84425,6 @@
 ||study.jcu.edu.au^
 ||study.vu.edu.au^
 ||studycooking.com^
-||studylabs.cn^
 ||studyunharmedupscale.com^
 ||stuffedprofessional.com^
 ||stuffserve.me^
@@ -93688,6 +93707,7 @@
 ||upfrbpqkvbewi.online^
 ||upgbmubhzrmyn.site^
 ||upgrade-update.hismarttv.com^
+||upgrade.m.tv.sohu.com^
 ||upgrade.xl9.xunlei.com^
 ||upgradeyoga.com^
 ||upholdbrilliancerecast.com^
@@ -96471,6 +96491,7 @@
 ||vv.7vid.net^
 ||vv.hl.cn^
 ||vv.video.qq.com^
+||vv1.pyhfxdm.cn^
 ||vv84.bj.bcebos.com^
 ||vvaaol.enuygun.com^
 ||vvaervdbcntvs.online^
@@ -97449,6 +97470,7 @@
 ||web.ulta.com^
 ||web.usautosupply.com^
 ||web.vonazon.com^
+||web.w300.vhostgo.com^
 ||web.wearejust.co.uk^
 ||web.web.tomasiauto.com^
 ||web.winzer.com^
@@ -99341,21 +99363,23 @@
 ||www-smt.daiichisankyo-hc.co.jp^
 ||www-wps.org.cn^
 ||www.cn-google-com.com.cn^
-||www.fqxkj.cn^
+||www.emgy.top^
 ||www.gaoyuhu.top^
+||www.ghsnhjk.cn^
 ||www.gxxyclub.top^
 ||www.lm.cccab.club^
+||www.mvyp.top^
 ||www.office-feishu.com.cn^
 ||www.pfqwbqs.cn^
 ||www.punchonsol.top^
 ||www.qezpjlp.cn^
-||www.rabuagc.cn^
 ||www.rdbousn.cn^
 ||www.syr66.com.cn^
 ||www.umiwi.com^
 ||www.wps-com.com.cn^
 ||www.xinbo-lora.cn^
 ||www.xn--czru2dx3eszw3lat53b.com^
+||www.youtubex.top^
 ||www.zalorawld4.top^
 ||www1.cynergysolutions.net^
 ||www1.discountautomirrors.com^
@@ -103099,6 +103123,7 @@
 ||zhushicm.com^
 ||zhuuv.maoyumao.net^
 ||zhuvufyqrzmta.site^
+||zhwnlapi.etouch.cn^
 ||zhwsixguoj.com^
 ||zhy333.com^
 ||zhybxqgrzvmby.website^
