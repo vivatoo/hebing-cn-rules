@@ -2,15 +2,15 @@
 ! Title: Merged China · HaGeZi Normal(中国子集) + anti-AD + AWAvenue (国内专用)
 ! Description: 国内专用版：只保留针对中国互联网的规则。HaGeZi Normal 仅取 .cn 域与命中中国域名清单的部分，海外长尾全部丢弃；再与 anti-AD、AWAvenue 合并。
 ! Syntax: AdBlock / AdGuard
-! Generated: 2026-12-05 16:26:02 UTC+8
-! Rules: 104780
-! HaGeZi: 原始 179672 条 → 保留中国相关 6582 条
+! Generated: 2026-12-06 04:53:13 UTC+8
+! Rules: 104804
+! HaGeZi: 原始 181159 条 → 保留中国相关 6628 条
 ! China baseline: felixonmars/dnsmasq-china-list + Loyalsoldier direct-list
 ! Sources:
 !   - HaGeZi Multi NORMAL: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/multi.txt
 !   - anti-AD: https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-adguard.txt
 !   - AWAvenue Ads Rule: https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt
-! Removed: 跨源重复 2901 条 · 父域覆盖 546 条 · 例外死规则 4 条 · 通配冗余 2 条
+! Removed: 跨源重复 2916 条 · 父域覆盖 553 条 · 例外死规则 4 条 · 通配冗余 2 条
 !------------------------------------------------------------
 ||0.myikas.com^
 ||0.net.easyjet.com^
@@ -53,6 +53,7 @@
 ||01daa.luvbr.com^
 ||01daa.luytr.com^
 ||01daa.luzdz.com^
+||01fy.cn^
 ||01wgskp9y3.com^
 ||01ws5t.cn^
 ||0202.com.tw^
@@ -262,6 +263,7 @@
 ||1.qjhm.net^
 ||1.shopit.cn^
 ||1.sj33.net^
+||1.soufy.cn^
 ||1.tecbbs.com^
 ||1.tongquee.com^
 ||1.uc129.com^
@@ -289,8 +291,11 @@
 ||100ea.com^
 ||100fenlm.cn^
 ||100fenlm.com^
-||100gb238.mvyp.top^
+||100gb26.xtza.top^
 ||100gb452.mvyp.top^
+||100gb5.xtza.top^
+||100gb67.xtza.top^
+||100gb74.xtza.top^
 ||100gb77.mvyp.top^
 ||100rifu.com^
 ||100te.com^
@@ -746,6 +751,7 @@
 ||21.fh21static.com^
 ||21.huanqiu.com^
 ||21.zhaozongjie.com^
+||210189.com^
 ||2143.pandasuite.io^
 ||2144.cn^
 ||2144.com^
@@ -896,6 +902,7 @@
 ||2aa6f9qgrh9.acc.evservice.nl^
 ||2aefgbf.de^
 ||2b178ee32a.com^
+||2b5xz4p4qo0i.top^
 ||2b91f59493.com^
 ||2bestoffer.com^
 ||2bguv53rv.com^
@@ -1069,6 +1076,7 @@
 ||31aqn13o6.de^
 ||31bqljnla.de^
 ||31cm5fq78.de^
+||31d.net^
 ||31d6gphkr.de^
 ||31daa5lnq.de^
 ||31def61c3.de^
@@ -8765,6 +8773,7 @@
 ||amusingbell.com^
 ||amusinghump.com^
 ||amuykaaukmxfd.online^
+||amuyonpastour.top^
 ||amuyontraiked.com^
 ||amvbwlejeywwm.top^
 ||amveojmbffpma.online^
@@ -10027,7 +10036,6 @@
 ||api-ru.mindbox.cloud^
 ||api-secure.carrotquest.app^
 ||api-secure.carrottrack.app^
-||api-shoppingguider.hismarttv.com^
 ||api-shoulei-ssl.xunlei.com^
 ||api-staging.mindbox.ru^
 ||api-u-ssl.xunlei.com^
@@ -11841,7 +11849,6 @@
 ||assemblyexchange.com^
 ||assertedclosureseaman.com^
 ||assetize.com^
-||assets.210189.com^
 ||assets.2343sdxs.com^
 ||assets.258ydh.com^
 ||assets.9gtb.com^
@@ -14027,12 +14034,16 @@
 ||bestcontentaccess.top^
 ||bestcontentcompany.top^
 ||bestcontentcost.top^
+||bestcontentfacility.top^
 ||bestcontentfood.top^
 ||bestcontentfund.top^
 ||bestcontentindustry.top^
 ||bestcontentitem.top^
+||bestcontentjob.top^
 ||bestcontentnetwork.top^
 ||bestcontentoperation.top^
+||bestcontentplan.top^
+||bestcontentprogram.top^
 ||bestcontentproject.top^
 ||bestcontentprovider.top^
 ||bestcontentservice.top^
@@ -14655,6 +14666,7 @@
 ||bjxiaohua.com^
 ||bjycsb.com^
 ||bjygagpjabhbt.website^
+||bjzksj.com.cn^
 ||bk.brookeo.fr^
 ||bkabbgtmedzoy.online^
 ||bkatroa.icu^
@@ -19493,6 +19505,7 @@
 ||cnodmooqslbzf.space^
 ||cnooosthreqen.site^
 ||cnpc.infzm.com^
+||cnproton.com.cn^
 ||cnptuyxjmdave.site^
 ||cnpxwl.cheapcaribbean.com^
 ||cnqfsqelcsech.website^
@@ -20650,6 +20663,7 @@
 ||coobuo.pinkpanda.cz^
 ||coocaatv.com^
 ||cooch.tv^
+||coochhastier.top^
 ||cooeyeddarbs.com^
 ||cooguo.com^
 ||coohauwhob.net^
@@ -21748,7 +21762,6 @@
 ||cszlks.com^
 ||ct-dev.taskhuman.com^
 ||ct-errs.cartrawler.com^
-||ct.210189.com^
 ||ct.beslist.nl^
 ||ct.capterra.com^
 ||ct.corpusapp.com^
@@ -25676,6 +25689,7 @@
 ||digistat.westjet.com^
 ||digistats.de^
 ||digistats.westjet.com^
+||digital-control.com.cn^
 ||digital-engineering.de^
 ||digital-global.furniture-china.cn^
 ||digital-meet.pro^
@@ -27016,7 +27030,6 @@
 ||dowryhandgripballot.com^
 ||dowrysprinkle.com^
 ||doxakuwbtiaum.online^
-||doxbin.top^
 ||doyeelwcwlunu.space^
 ||doylymagnify.com^
 ||doyroevtmrqgh.site^
@@ -29038,7 +29051,6 @@
 ||eawdhifx.com^
 ||eawkxpuyrbkvx.website^
 ||eawlyrypfeats.website^
-||eaxwwyr.cn^
 ||eaymqldxokynf.site^
 ||eazqiicorbzpm.site^
 ||eazydata.io^
@@ -32187,6 +32199,7 @@
 ||eyzubm.gooutdoors.co.uk^
 ||ez2q38b1ik.com^
 ||ez33.org.cn^
+||ez4q2.cn^
 ||ezacbjalzjvrb.online^
 ||ezakus.net^
 ||ezasaaarewhdh.website^
@@ -33729,6 +33742,7 @@
 ||flzlnnvjmdmwz.space^
 ||flznib.weblio.jp^
 ||flzrsrikaaymy.online^
+||fm120.cn^
 ||fma7.aegon.es^
 ||fmad.cc^
 ||fmaiyleoxlfbm.online^
@@ -35044,7 +35058,6 @@
 ||fzokunbkvomrj.space^
 ||fzomznhnpgxee.website^
 ||fzoypgornqpef.online^
-||fzpress.com.cn^
 ||fzqfoil.cn^
 ||fzqjvw.oakandluna.com^
 ||fzsibfirjxbto.website^
@@ -35281,9 +35294,11 @@
 ||game.qidian.com^
 ||game.res.meizu.com^
 ||game.rising.cn^
+||game.subway.uu.cc^
 ||game.weibo.cn^
 ||game.weibo.com.cn^
 ||game2.cn^
+||game3.down.sandai.net^
 ||game3737.com^
 ||game3896.com^
 ||game9time.com^
@@ -35347,6 +35362,7 @@
 ||gaohnonowmxay.website^
 ||gaoshouyou.com^
 ||gaothings.com^
+||gaoyuhu.top^
 ||gapasjodvjul.in^
 ||gapcontroversialprodigal.com^
 ||gapgwfmsaibho.online^
@@ -38899,7 +38915,6 @@
 ||hcatwjkchbjpv.website^
 ||hcavuodinstng.space^
 ||hcbgtikhsisme.online^
-||hcbmq.cn^
 ||hccms.com.cn^
 ||hcctlaikbgfvr.website^
 ||hccwwz.cn^
@@ -39356,6 +39371,7 @@
 ||hgzqyoxssozyp.space^
 ||hh.jiankang.com^
 ||hh0vv1yh7i.com^
+||hh33zv49zemn.top^
 ||hh6666.com^
 ||hh788.com^
 ||hhaedafcq.com^
@@ -40996,6 +41012,7 @@
 ||hyybul.kaskus.co.id^
 ||hyzurcmizqwvx.website^
 ||hz.miercn.com^
+||hz.mmstat.com^
 ||hz.shouyoutv.com^
 ||hz.youku.com^
 ||hz1.lanmei80.com^
@@ -47798,10 +47815,14 @@
 ||kl.67it.com^
 ||kl.klasselotteriet.dk^
 ||klaim-dana-kaget1.engm.top^
+||klaim-dana-kaget19.vlti.top^
 ||klaim-dana-kaget195.emgy.top^
+||klaim-dana-kaget2.mhbe.top^
+||klaim-dana-kaget2.vlti.top^
 ||klaim-dana-kaget22.emgy.top^
+||klaim-dana-kaget22.xtza.top^
 ||klaim-dana-kaget27.emgy.top^
-||klaim-dana-kaget47.emgy.top^
+||klaim-dana-kaget9.mhbe.top^
 ||klakus.com^
 ||klangoo.com^
 ||klanledge.com^
@@ -48373,10 +48394,12 @@
 ||kuaishang.cn^
 ||kuaishang.com.cn^
 ||kuaislian.hl.cn^
+||kuaiyinren.cn^
 ||kuaizip.com^
 ||kuaizitech.com^
 ||kuakuawenjian.oss-cn-hangzhou.aliyuncs.com^
 ||kuallian-vpn.com.cn^
+||kuangyuantrade.com^
 ||kuanxin.top^
 ||kuaskqytzcrdq.site^
 ||kuazennmquins.site^
@@ -58136,7 +58159,6 @@
 ||mhabpggbogdps.site^
 ||mharavczumra.in^
 ||mhauev.glasses.com^
-||mhbe.top^
 ||mhbhwilson1.net.mydays.de^
 ||mhd.1391.com^
 ||mhdehwluwxlcq.com^
@@ -59000,6 +59022,7 @@
 ||mobile.mailchimpapp.com^
 ||mobile.pipe.aria.microsoft.com^
 ||mobile.reki.tv^
+||mobile.sccom.cn^
 ||mobile.suiste.com^
 ||mobile.tradeshow.globalsources.com^
 ||mobile.vmware.com^
@@ -59645,6 +59668,7 @@
 ||msnenkmvzkacs.site^
 ||msnfcixxunwrh.site^
 ||msoftdatastore.z22.web.core.windows.net^
+||msoftdl.360.cn^
 ||mspbgqloewpmm.space^
 ||msphoneclick.kuwo.cn^
 ||mspurksuduwog.online^
@@ -59976,6 +60000,7 @@
 ||mvxyznqkzzeiq.space^
 ||mvybmqfdkezml.site^
 ||mvygzjxwwzcvd.online^
+||mw.app.qq.com^
 ||mw6xj4.cn^
 ||mwa.meanwellaustralia.com.au^
 ||mwbamtruiyvrt.site^
@@ -61761,6 +61786,7 @@
 ||nom.lds.org^
 ||nomandswitch.cc^
 ||nomarax.com^
+||nomat.top^
 ||nomeuspagrus.com^
 ||nomeusworkers.com^
 ||nominatedefendant.com^
@@ -66119,7 +66145,6 @@
 ||pepipo.com^
 ||peplabrantle.com^
 ||pepleb.ekosport.de^
-||pepnsnq.cn^
 ||peppedpiing.click^
 ||pepper.com^
 ||pepperjamnetwork.com^
@@ -66944,7 +66969,6 @@
 ||pjyibsavpisod.space^
 ||pjytestjhxkuc.site^
 ||pjzftkxmyzuat.space^
-||pk.tv.global.mi.com^
 ||pk.zhuaji.org^
 ||pk1u.melanielyne.com^
 ||pk840.com^
@@ -68605,6 +68629,7 @@
 ||protoawe.com^
 ||protoned.com.cn^
 ||protonpa.com.cn^
+||protontuvpn.com.cn^
 ||protonv.com.cn^
 ||protrafficinspector.com^
 ||protrckit.com^
@@ -69931,7 +69956,6 @@
 ||qirgzaosm.in^
 ||qirluszpy.in^
 ||qishituan.top^
-||qishmusic.com.cn^
 ||qishui-apq.com.cn^
 ||qishui-com.hl.cn^
 ||qishui-douyln.com.cn^
@@ -71331,6 +71355,7 @@
 ||rdalpha.net^
 ||rdbd.xsread.com^
 ||rdbntatvczums.website^
+||rdbousn.cn^
 ||rdc.rachatdecredit.net^
 ||rdcdn.com^
 ||rdcdzuzowsxnq.website^
@@ -75524,6 +75549,7 @@
 ||sd.jumei.com^
 ||sd.kk3g.net^
 ||sd.securitasdirect.fr^
+||sd17glass3es1s0pan.oss-us-west-1.aliyuncs.com^
 ||sd6hon.cn^
 ||sda.seesaa.jp^
 ||sdaiv.com^
@@ -76714,6 +76740,7 @@
 ||shaferglazer.com^
 ||shaggysinner.com^
 ||shaggytank.com^
+||shairnsbrairo.top^
 ||shaiwourtijogno.net^
 ||shakamech.com^
 ||shake.360.cn^
@@ -81760,7 +81787,6 @@
 ||sougou-shurufa.hl.cn^
 ||sougoubrowsre.hl.cn^
 ||sougoubrowsre1.hl.cn^
-||sougoupy.com.cn^
 ||souid.com^
 ||soulclicking.com^
 ||soulfreedom.net^
@@ -83327,6 +83353,7 @@
 ||stat.bankiros.ru^
 ||stat.bdc.ca^
 ||stat.browser.heytapmobi.com^
+||stat.browser.nearme.com.cn^
 ||stat.buyersedge.com.au^
 ||stat.caijing.com.cn^
 ||stat.canal-plus.com^
@@ -96559,7 +96586,6 @@
 ||vlry5l4j5gbn.com^
 ||vlsofuzczfmqz.website^
 ||vltd.top^
-||vlti.top^
 ||vltlk.com^
 ||vluhbobkplsbr.site^
 ||vlvlkbqlllqeh.site^
@@ -99953,24 +99979,21 @@
 ||www-sadobe.anabuki.co.jp^
 ||www-smt.daiichisankyo-hc.co.jp^
 ||www-wps.org.cn^
-||www.cn-google-com.com.cn^
+||www.doxbin.top^
+||www.eaxwwyr.cn^
 ||www.emgy.top^
 ||www.engm.top^
-||www.gaoyuhu.top^
-||www.ghsnhjk.cn^
 ||www.gxxyclub.top^
 ||www.lm.cccab.club^
+||www.mhbe.top^
 ||www.mvyp.top^
-||www.office-feishu.com.cn^
+||www.pepnsnq.cn^
 ||www.pfqwbqs.cn^
 ||www.punchonsol.top^
 ||www.qezpjlp.cn^
-||www.rdbousn.cn^
-||www.syr66.com.cn^
+||www.sieusalegiare.top^
 ||www.umiwi.com^
-||www.wps-com.com.cn^
 ||www.xinbo-lora.cn^
-||www.xn--czru2dx3eszw3lat53b.com^
 ||www.zalorawld4.top^
 ||www1.cynergysolutions.net^
 ||www1.discountautomirrors.com^
@@ -101374,9 +101397,9 @@
 ||xtycalhnphcru.space^
 ||xtyokhrngzgza.online^
 ||xtyzguokjiibqd.com^
-||xtza.top^
 ||xtzospfaecgup.site^
 ||xtzxmy.com^
+||xu.revengemangi.top^
 ||xu919zz2i.com^
 ||xuaildchpomncg.com^
 ||xuajhybskerxo.space^
@@ -103253,6 +103276,7 @@
 ||z5g022gc.xyz^
 ||z680.beaumontenterprise.com^
 ||z737.thestar.com^
+||z79dc5-rtbix.top^
 ||z888.izhufu.net^
 ||z89yxner8h.datsumou-beauty-times.com^
 ||z8o.cn^
@@ -103366,7 +103390,6 @@
 ||zaxztkmnpfjwb.site^
 ||zayvqbcqlwmpe.site^
 ||zazcbjgbnlcei.site^
-||zazhipu.com^
 ||zb.hl.cn^
 ||zb4ohbnsf9.com^
 ||zbbuttbhoybvc.space^
@@ -103406,6 +103429,7 @@
 ||zc.guanzistory.com^
 ||zcacbymusrtrr.space^
 ||zcalriaktnko.in^
+||zcb.hsdgk.cn^
 ||zcbetcczfvylq.site^
 ||zcbmn14.com^
 ||zcbsft.thedoublef.com^
