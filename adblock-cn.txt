@@ -2,15 +2,15 @@
 ! Title: Merged China · HaGeZi Normal(中国子集) + anti-AD + AWAvenue (国内专用)
 ! Description: 国内专用版：只保留针对中国互联网的规则。HaGeZi Normal 仅取 .cn 域与命中中国域名清单的部分，海外长尾全部丢弃；再与 anti-AD、AWAvenue 合并。
 ! Syntax: AdBlock / AdGuard
-! Generated: 2026-12-06 04:53:13 UTC+8
-! Rules: 104804
-! HaGeZi: 原始 181159 条 → 保留中国相关 6628 条
+! Generated: 2026-12-06 16:10:06 UTC+8
+! Rules: 104791
+! HaGeZi: 原始 181173 条 → 保留中国相关 6613 条
 ! China baseline: felixonmars/dnsmasq-china-list + Loyalsoldier direct-list
 ! Sources:
 !   - HaGeZi Multi NORMAL: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/multi.txt
 !   - anti-AD: https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-adguard.txt
 !   - AWAvenue Ads Rule: https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt
-! Removed: 跨源重复 2916 条 · 父域覆盖 553 条 · 例外死规则 4 条 · 通配冗余 2 条
+! Removed: 跨源重复 2917 条 · 父域覆盖 550 条 · 例外死规则 4 条 · 通配冗余 2 条
 !------------------------------------------------------------
 ||0.myikas.com^
 ||0.net.easyjet.com^
@@ -291,12 +291,6 @@
 ||100ea.com^
 ||100fenlm.cn^
 ||100fenlm.com^
-||100gb26.xtza.top^
-||100gb452.mvyp.top^
-||100gb5.xtza.top^
-||100gb67.xtza.top^
-||100gb74.xtza.top^
-||100gb77.mvyp.top^
 ||100rifu.com^
 ||100te.com^
 ||100tone.com^
@@ -5520,6 +5514,7 @@
 ||ad.wang502.com^
 ||ad.weibo.com^
 ||ad.weixin.qq.com^
+||ad.weplayer.cc^
 ||ad.where.com^
 ||ad.winrar.com.cn^
 ||ad.wretch.cc^
@@ -7443,6 +7438,7 @@
 ||aehjiuheifpop.online^
 ||aehpozpkiucju.online^
 ||aehudh.rakumachi.jp^
+||aeifaeifhutuhuhuss.top^
 ||aeiptbtyknklq.online^
 ||aekrfkxnlisls.site^
 ||aelrjtmxchqlk.site^
@@ -21545,6 +21541,7 @@
 ||crosspixel.net^
 ||crosspreferrite.com^
 ||crosspromo.voodoo.io^
+||crosspromotion.weplayer.cc^
 ||crossseasent.com^
 ||crosswalkmail.com^
 ||crotaltendrac.com^
@@ -27030,6 +27027,7 @@
 ||dowryhandgripballot.com^
 ||dowrysprinkle.com^
 ||doxakuwbtiaum.online^
+||doxbin.top^
 ||doyeelwcwlunu.space^
 ||doylymagnify.com^
 ||doyroevtmrqgh.site^
@@ -29051,6 +29049,7 @@
 ||eawdhifx.com^
 ||eawkxpuyrbkvx.website^
 ||eawlyrypfeats.website^
+||eaxwwyr.cn^
 ||eaymqldxokynf.site^
 ||eazqiicorbzpm.site^
 ||eazydata.io^
@@ -30506,6 +30505,7 @@
 ||emetriq.de^
 ||emeu0circ.com^
 ||emgthroposit.org^
+||emgy.top^
 ||emgzqqfkqypbg.website^
 ||emhjekwvkwnvz.website^
 ||emhmrefbsfpnb.space^
@@ -30740,6 +30740,7 @@
 ||engjbkcookvcj.online^
 ||engjjymmoskup.online^
 ||englandfaithless.com^
+||engm.top^
 ||engracelithest.com^
 ||engrbubber.com^
 ||enhance.co.jp^
@@ -38355,6 +38356,7 @@
 ||gxwlzz.baiduspider1.cn^
 ||gxxbifvsjhseu.space^
 ||gxxoijakeoete.website^
+||gxxyclub.top^
 ||gxyaxf.pixartprinting.be^
 ||gxyojn.underarmour.fr^
 ||gxyvfniyctnrd.site^
@@ -38887,6 +38889,8 @@
 ||hbqoawdapasiv.space^
 ||hbucccjxiljwy.site^
 ||hbuwnkqnpsskn.space^
+||hbv.tobeacon.cn^
+||hbvg2thy1acb.top^
 ||hbvgidhsgmjrz.website^
 ||hbvlxvtndqduo.online^
 ||hbvsbsqdnmvlj.site^
@@ -47814,15 +47818,6 @@
 ||kl-toys.com^
 ||kl.67it.com^
 ||kl.klasselotteriet.dk^
-||klaim-dana-kaget1.engm.top^
-||klaim-dana-kaget19.vlti.top^
-||klaim-dana-kaget195.emgy.top^
-||klaim-dana-kaget2.mhbe.top^
-||klaim-dana-kaget2.vlti.top^
-||klaim-dana-kaget22.emgy.top^
-||klaim-dana-kaget22.xtza.top^
-||klaim-dana-kaget27.emgy.top^
-||klaim-dana-kaget9.mhbe.top^
 ||klakus.com^
 ||klangoo.com^
 ||klanledge.com^
@@ -58159,6 +58154,7 @@
 ||mhabpggbogdps.site^
 ||mharavczumra.in^
 ||mhauev.glasses.com^
+||mhbe.top^
 ||mhbhwilson1.net.mydays.de^
 ||mhd.1391.com^
 ||mhdehwluwxlcq.com^
@@ -60000,6 +59996,7 @@
 ||mvxyznqkzzeiq.space^
 ||mvybmqfdkezml.site^
 ||mvygzjxwwzcvd.online^
+||mvyp.top^
 ||mw.app.qq.com^
 ||mw6xj4.cn^
 ||mwa.meanwellaustralia.com.au^
@@ -66145,6 +66142,7 @@
 ||pepipo.com^
 ||peplabrantle.com^
 ||pepleb.ekosport.de^
+||pepnsnq.cn^
 ||peppedpiing.click^
 ||pepper.com^
 ||pepperjamnetwork.com^
@@ -75602,7 +75600,6 @@
 ||sdhfbvd.com^
 ||sdhgvevmmaxxy.website^
 ||sdhhhqcqewyvb.site^
-||sdhuawen.cn^
 ||sdjmtziuarexc.online^
 ||sdjthl.tvguide.dk^
 ||sdk-ab-config.qquanquan.com^
@@ -77208,6 +77205,7 @@
 ||sienokeeryirp.online^
 ||sierrakermit.com^
 ||sierrakonradreorganize.com^
+||sieusalegiare.top^
 ||sievepalmful.com^
 ||siewmi.uncommongoods.com^
 ||sifa.aak7.cn^
@@ -96586,6 +96584,7 @@
 ||vlry5l4j5gbn.com^
 ||vlsofuzczfmqz.website^
 ||vltd.top^
+||vlti.top^
 ||vltlk.com^
 ||vluhbobkplsbr.site^
 ||vlvlkbqlllqeh.site^
@@ -98452,7 +98451,6 @@
 ||wep-google.com.cn^
 ||wep016.top^
 ||wepany.tripbeat.com^
-||weplayer.cc^
 ||weptnastyturmoil.com^
 ||weptseasickrhythm.com^
 ||weq.me^
@@ -99979,22 +99977,9 @@
 ||www-sadobe.anabuki.co.jp^
 ||www-smt.daiichisankyo-hc.co.jp^
 ||www-wps.org.cn^
-||www.doxbin.top^
-||www.eaxwwyr.cn^
-||www.emgy.top^
-||www.engm.top^
-||www.gxxyclub.top^
 ||www.lm.cccab.club^
-||www.mhbe.top^
-||www.mvyp.top^
-||www.pepnsnq.cn^
-||www.pfqwbqs.cn^
 ||www.punchonsol.top^
-||www.qezpjlp.cn^
-||www.sieusalegiare.top^
 ||www.umiwi.com^
-||www.xinbo-lora.cn^
-||www.zalorawld4.top^
 ||www1.cynergysolutions.net^
 ||www1.discountautomirrors.com^
 ||www1.elecfans.com^
@@ -101397,6 +101382,7 @@
 ||xtycalhnphcru.space^
 ||xtyokhrngzgza.online^
 ||xtyzguokjiibqd.com^
+||xtza.top^
 ||xtzospfaecgup.site^
 ||xtzxmy.com^
 ||xu.revengemangi.top^
@@ -103324,6 +103310,7 @@
 ||zakfzeeuifoid.online^
 ||zaktucdkuvw.com^
 ||zalando.top^
+||zalorawld4.top^
 ||zalwlz.icu^
 ||zamabholqonh.in^
 ||zamar.cn^
