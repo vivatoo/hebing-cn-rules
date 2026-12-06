@@ -2,15 +2,15 @@
 ! Title: Merged China · HaGeZi Normal(中国子集) + anti-AD + AWAvenue (国内专用)
 ! Description: 国内专用版：只保留针对中国互联网的规则。HaGeZi Normal 仅取 .cn 域与命中中国域名清单的部分，海外长尾全部丢弃；再与 anti-AD、AWAvenue 合并。
 ! Syntax: AdBlock / AdGuard
-! Generated: 2026-12-06 16:10:06 UTC+8
-! Rules: 104791
-! HaGeZi: 原始 181173 条 → 保留中国相关 6613 条
+! Generated: 2026-12-07 04:55:38 UTC+8
+! Rules: 104792
+! HaGeZi: 原始 181665 条 → 保留中国相关 6621 条
 ! China baseline: felixonmars/dnsmasq-china-list + Loyalsoldier direct-list
 ! Sources:
 !   - HaGeZi Multi NORMAL: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/multi.txt
 !   - anti-AD: https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-adguard.txt
 !   - AWAvenue Ads Rule: https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt
-! Removed: 跨源重复 2917 条 · 父域覆盖 550 条 · 例外死规则 4 条 · 通配冗余 2 条
+! Removed: 跨源重复 2924 条 · 父域覆盖 550 条 · 例外死规则 4 条 · 通配冗余 2 条
 !------------------------------------------------------------
 ||0.myikas.com^
 ||0.net.easyjet.com^
@@ -689,7 +689,6 @@
 ||1vtkmu16.xyz^
 ||1vyt1eguj27.ommasign.com^
 ||1web.me^
-||1win-vpl3l.top^
 ||1wincdn.b-cdn.net^
 ||1winpb.com^
 ||1wkg.cn^
@@ -5514,7 +5513,6 @@
 ||ad.wang502.com^
 ||ad.weibo.com^
 ||ad.weixin.qq.com^
-||ad.weplayer.cc^
 ||ad.where.com^
 ||ad.winrar.com.cn^
 ||ad.wretch.cc^
@@ -6597,6 +6595,7 @@
 ||ads-integration.rustore.ru^
 ||ads-leona-s1.xhscdn.com^
 ||ads-marketing-vivofs.vivo.com.cn^
+||ads-marketing-vivofs.vivo.com.cn.ctdns.cn^
 ||ads-media.wildberries.ru^
 ||ads-monitoring.shziyi.com^
 ||ads-o.res.leiniao.com^
@@ -6775,10 +6774,12 @@
 ||ads5-normal-gl2.zijieapi.com^
 ||ads5-normal-hj.zijieapi.com^
 ||ads5-normal-hl.zijieapi.com^
+||ads5-normal-jj.zijieapi.com^
 ||ads5-normal-lf.zijieapi.com^
 ||ads5-normal-lq.zijieapi.com^
 ||ads5-normal-xh.zijieapi.com^
 ||ads5-normal-zb.zijieapi.com^
+||ads5-normal-zjg.zijieapi.com^
 ||ads5-normal.zijieapi.com^
 ||ads8.com^
 ||ads80.com^
@@ -21541,7 +21542,6 @@
 ||crosspixel.net^
 ||crosspreferrite.com^
 ||crosspromo.voodoo.io^
-||crosspromotion.weplayer.cc^
 ||crossseasent.com^
 ||crosswalkmail.com^
 ||crotaltendrac.com^
@@ -29049,7 +29049,6 @@
 ||eawdhifx.com^
 ||eawkxpuyrbkvx.website^
 ||eawlyrypfeats.website^
-||eaxwwyr.cn^
 ||eaymqldxokynf.site^
 ||eazqiicorbzpm.site^
 ||eazydata.io^
@@ -35063,6 +35062,7 @@
 ||fzqjvw.oakandluna.com^
 ||fzsibfirjxbto.website^
 ||fzsiogoewtktx.site^
+||fztmn.top^
 ||fzu4.bysidecar.com^
 ||fzvcvguzxfxkv.online^
 ||fzvmcqhg.com^
@@ -37980,6 +37980,7 @@
 ||grzhwl.adiamor.com^
 ||grzjoribntqek.site^
 ||grzrttparohgrl.com^
+||gs.joistshidling.top^
 ||gs307.com^
 ||gsaetcrojmuba.site^
 ||gsasolutionssecure.gsa.gov^
@@ -69541,6 +69542,7 @@
 ||q20jqurls0y7gk8.info^
 ||q2f3fw9st.com^
 ||q2i8kd5n.de^
+||q36.cn^
 ||q4ee.top^
 ||q4l5gz6lqog6.www.eventus.io^
 ||q4u5298s.xyz^
@@ -88665,7 +88667,6 @@
 ||tlvwjqekevwak.online^
 ||tlwkfwnww.com^
 ||tlxaiqzvdpexo.site^
-||tlyxjkcx.top^
 ||tlzbingfedfln.online^
 ||tlzwfptcxztnx.space^
 ||tm-banners.gamingadult.com^
@@ -98451,6 +98452,7 @@
 ||wep-google.com.cn^
 ||wep016.top^
 ||wepany.tripbeat.com^
+||weplayer.cc^
 ||weptnastyturmoil.com^
 ||weptseasickrhythm.com^
 ||weq.me^
@@ -103310,7 +103312,6 @@
 ||zakfzeeuifoid.online^
 ||zaktucdkuvw.com^
 ||zalando.top^
-||zalorawld4.top^
 ||zalwlz.icu^
 ||zamabholqonh.in^
 ||zamar.cn^
