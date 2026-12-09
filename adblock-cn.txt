@@ -2,15 +2,15 @@
 ! Title: Merged China · HaGeZi Normal(中国子集) + anti-AD + AWAvenue (国内专用)
 ! Description: 国内专用版：只保留针对中国互联网的规则。HaGeZi Normal 仅取 .cn 域与命中中国域名清单的部分，海外长尾全部丢弃；再与 anti-AD、AWAvenue 合并。
 ! Syntax: AdBlock / AdGuard
-! Generated: 2026-12-09 03:03:37 UTC+8
-! Rules: 105941
-! HaGeZi: 原始 171635 条 → 保留中国相关 6509 条
+! Generated: 2026-12-09 19:59:02 UTC+8
+! Rules: 105928
+! HaGeZi: 原始 171679 条 → 保留中国相关 6493 条
 ! China baseline: felixonmars/dnsmasq-china-list + Loyalsoldier direct-list
 ! Sources:
 !   - HaGeZi Multi NORMAL: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/multi.txt
 !   - anti-AD: https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-adguard.txt
 !   - AWAvenue Ads Rule: https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt
-! Removed: 跨源重复 2914 条 · 父域覆盖 552 条 · 例外死规则 4 条 · 通配冗余 2 条
+! Removed: 跨源重复 2911 条 · 父域覆盖 552 条 · 例外死规则 4 条 · 通配冗余 2 条
 !------------------------------------------------------------
 ||0.myikas.com^
 ||0.net.easyjet.com^
@@ -17987,7 +17987,6 @@
 ||cdn-ads.oss-cn-shanghai.aliyuncs.com^
 ||cdn-adtech.com^
 ||cdn-adtrue.com^
-||cdn-bitbrowser.cn^
 ||cdn-channels-pixel.ex.co^
 ||cdn-eu.usefathom.com^
 ||cdn-exp-sg-recommend.pt.xiaomi.com^
@@ -31988,7 +31987,6 @@
 ||eutgbfzcrepne.online^
 ||eutifqebn.com^
 ||euvdyv.com^
-||euwm.top^
 ||eux6eonqhd.com^
 ||euxeqpxgrczcg.online^
 ||euxifwwuodhwx.website^
@@ -78563,7 +78561,6 @@
 ||skxnmrqwbcsez.space^
 ||skxtpqawwqfea.space^
 ||sky.dunsuan.com^
-||sky.tongjiai.com^
 ||skyadsmart.com^
 ||skyahimpwbjbn.space^
 ||skybaggycollecting.com^
@@ -88437,14 +88434,6 @@
 ||telemetry.navispherecarrier.com^
 ||telemetry.owenscorning.com^
 ||telemetry.phenixrts.com^
-||telemetry.pod1.prod.avatar.ext.hp.com^
-||telemetry.pod3.prod.avatar.ext.hp.com^
-||telemetry.pod4.prod.avatar.ext.hp.com^
-||telemetry.pod5.prod.avatar.ext.hp.com^
-||telemetry.pod6.prod.avatar.ext.hp.com^
-||telemetry.pod7.prod.avatar.ext.hp.com^
-||telemetry.pod8.prod.avatar.ext.hp.com^
-||telemetry.pod9.prod.avatar.ext.hp.com^
 ||telemetry.portal.voltdeutschland.org^
 ||telemetry.proton.me^
 ||telemetry.reembed.com^
@@ -95661,7 +95650,6 @@
 ||ussolutions.equifax.com^
 ||ust-ad.com^
 ||ustat.info^
-||ustg.top^
 ||ustgwwdrkrpjk.site^
 ||usthirstypsalm.com^
 ||ustivofcu.com^
@@ -102488,7 +102476,6 @@
 ||xtycalhnphcru.space^
 ||xtyokhrngzgza.online^
 ||xtyzguokjiibqd.com^
-||xtza.top^
 ||xtzospfaecgup.site^
 ||xtzxmy.com^
 ||xu.revengemangi.top^
