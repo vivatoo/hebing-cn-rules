@@ -2,15 +2,15 @@
 ! Title: Merged China · HaGeZi Normal(中国子集) + anti-AD + AWAvenue (国内专用)
 ! Description: 国内专用版：只保留针对中国互联网的规则。HaGeZi Normal 仅取 .cn 域与命中中国域名清单的部分，海外长尾全部丢弃；再与 anti-AD、AWAvenue 合并。
 ! Syntax: AdBlock / AdGuard
-! Generated: 2026-12-09 19:59:02 UTC+8
-! Rules: 105928
-! HaGeZi: 原始 171679 条 → 保留中国相关 6493 条
+! Generated: 2026-12-10 11:39:22 UTC+8
+! Rules: 105925
+! HaGeZi: 原始 172700 条 → 保留中国相关 6487 条
 ! China baseline: felixonmars/dnsmasq-china-list + Loyalsoldier direct-list
 ! Sources:
 !   - HaGeZi Multi NORMAL: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/multi.txt
 !   - anti-AD: https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-adguard.txt
 !   - AWAvenue Ads Rule: https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt
-! Removed: 跨源重复 2911 条 · 父域覆盖 552 条 · 例外死规则 4 条 · 通配冗余 2 条
+! Removed: 跨源重复 2909 条 · 父域覆盖 551 条 · 例外死规则 4 条 · 通配冗余 2 条
 !------------------------------------------------------------
 ||0.myikas.com^
 ||0.net.easyjet.com^
@@ -5516,6 +5516,7 @@
 ||ad.autorace.jp^
 ||ad.baihemob.com^
 ||ad.bayescom.com^
+||ad.bczcdn.com^
 ||ad.beihai365.com^
 ||ad.bitmedia.io^
 ||ad.bn.netease.com^
@@ -5719,6 +5720,7 @@
 ||ad.wang502.com^
 ||ad.weibo.com^
 ||ad.weixin.qq.com^
+||ad.weplayer.cc^
 ||ad.where.com^
 ||ad.winrar.com.cn^
 ||ad.wretch.cc^
@@ -5773,6 +5775,7 @@
 ||ad3.bzppv.top^
 ||ad3.sina.com.cn^
 ||ad3.udn.com^
+||ad4.bzppv.top^
 ||ad4.com.cn^
 ||ad4.mail.ru^
 ||ad4.sina.com.cn^
@@ -9075,6 +9078,7 @@
 ||analytic.fishtrack.com^
 ||analytic.hawaii.aaa.com^
 ||analytic.hotelclub.com^
+||analytic.igo2.top^
 ||analytic.is^
 ||analytic.kenhub.cn^
 ||analytic.newmexico.aaa.com^
@@ -9413,6 +9417,7 @@
 ||analytics.kongregate.io^
 ||analytics.kurocore.com^
 ||analytics.landui.com^
+||analytics.laptopchik.top^
 ||analytics.laregione.ch^
 ||analytics.lasegunda.ecn.cl^
 ||analytics.lemoolah.com^
@@ -10258,6 +10263,7 @@
 ||api-metric.gosweb.gosuslugi.ru^
 ||api-push.com^
 ||api-push.meizu.com^
+||api-rec.stellar.intl.miui.com^
 ||api-ru.carrotquest.app^
 ||api-ru.carrotquest.io^
 ||api-ru.mindbox.cloud^
@@ -16911,6 +16917,7 @@
 ||bykamfod.com^
 ||bykwtf.victoriassecret.ae^
 ||bylawskilnman.click^
+||bylawssin.top^
 ||bylfpciqzmxho.site^
 ||bylmfilfswasy.website^
 ||byntfingkclsq.space^
@@ -18028,7 +18035,6 @@
 ||cdn.eaec.fpfis.tech.ec.europa.eu^
 ||cdn.ex.co^
 ||cdn.exp.xiaomi.com^
-||cdn.fds-ssl.api.xiaomi.com^
 ||cdn.fds.api.xiaomi.com^
 ||cdn.file6.goodid.com^
 ||cdn.ftwpcn.com^
@@ -21891,6 +21897,7 @@
 ||crosspixel.net^
 ||crosspreferrite.com^
 ||crosspromo.voodoo.io^
+||crosspromotion.weplayer.cc^
 ||crossseasent.com^
 ||crosswalkmail.com^
 ||crotaltendrac.com^
@@ -28977,7 +28984,6 @@
 ||e.meridiancm.com^
 ||e.mh89w.cn^
 ||e.mhuos.com^
-||e.mi.com^
 ||e.miaoxinqipei.com^
 ||e.mightiger.net^
 ||e.mindbox.ru^
@@ -31187,7 +31193,6 @@
 ||engjbkcookvcj.online^
 ||engjjymmoskup.online^
 ||englandfaithless.com^
-||engm.top^
 ||engracelithest.com^
 ||engrbubber.com^
 ||enhance.co.jp^
@@ -43372,7 +43377,6 @@
 ||in-adlog.vivoglobal.com^
 ||in-adreq.vivoglobal.com^
 ||in-adsjssdk.vivoglobal.com^
-||in-analyzer-appstore.vivoglobal.com^
 ||in-api-stsdk.vivoglobal.com^
 ||in-appadvertising.com^
 ||in-apponrt-stsdk.vivoglobal.com^
@@ -53240,6 +53244,7 @@
 ||ly8c.caci-online.fr^
 ||lyaauumakulfq.site^
 ||lyapi.1391.com^
+||lyceascorce.top^
 ||lycheescarling.click^
 ||lychnicapter.com^
 ||lycixgscsspry.website^
@@ -53411,7 +53416,6 @@
 ||m.2v9ml.cn^
 ||m.34uvn.cn^
 ||m.35rqb.cn^
-||m.38xs.com^
 ||m.3987.com^
 ||m.3m49h.cn^
 ||m.3r76q.cn^
@@ -58859,7 +58863,6 @@
 ||mfvskuommxwep.online^
 ||mfxtlm.mobiup.ro^
 ||mfxvjgzyyefdp.space^
-||mfxyqh.cn^
 ||mfyavsmiha.com^
 ||mfzjiodzpsjdk.space^
 ||mg.32r.com^
@@ -58921,7 +58924,6 @@
 ||mhabpggbogdps.site^
 ||mharavczumra.in^
 ||mhauev.glasses.com^
-||mhbe.top^
 ||mhbhwilson1.net.mydays.de^
 ||mhd.1391.com^
 ||mhdehwluwxlcq.com^
@@ -59221,7 +59223,6 @@
 ||mirthconfidence.com^
 ||mirthflexiblecolumn.com^
 ||mirvso.boggi.com^
-||mis.g.mi.com^
 ||misaglam.com^
 ||misc.api.snaptube.app^
 ||misc.in.duokanbox.com^
@@ -60780,7 +60781,6 @@
 ||mvxyznqkzzeiq.space^
 ||mvybmqfdkezml.site^
 ||mvygzjxwwzcvd.online^
-||mvyp.top^
 ||mw.app.qq.com^
 ||mw6xj4.cn^
 ||mwa.meanwellaustralia.com.au^
@@ -62980,7 +62980,6 @@
 ||nsp-logservice-hiview-p06-dra.obs.ap-southeast-3.myhuaweicloud.com^
 ||nsp-logservice-hiview-p07-dra.obs.ap-southeast-3.myhuaweicloud.com^
 ||nsp-logservice-hiview-p08-dra.obs.ap-southeast-3.myhuaweicloud.com^
-||nsp-logservice-hiview-p41-drcn.obs.cn-north-2.myhuaweicloud.com^
 ||nsp-logservice-hiview-p43-drcn.obs.cn-north-2.myhuaweicloud.com^
 ||nsp-logservice-hiview-p50-drcn.obs.cn-north-2.myhuaweicloud.com^
 ||nsp-logservice-weardevice-p51-drcn.obs.cn-north-2.myhuaweicloud.com^
@@ -63158,7 +63157,6 @@
 ||nvbkpigfbaljg.space^
 ||nvblthqojxran.online^
 ||nvbrfj.icu^
-||nvek.top^
 ||nvekimjufdbfx.site^
 ||nvfigpopnczvp.online^
 ||nvfpshunedmgf.online^
@@ -66088,6 +66086,7 @@
 ||padspms.com^
 ||paeastei.net^
 ||paehceman.com^
+||paenulahented.top^
 ||paeppk.spar-mit.com^
 ||paetitrsmslrq.website^
 ||paeuyoidoanlo.site^
@@ -68017,6 +68016,7 @@
 ||plausible.logicboard.com^
 ||plausible.mattpruitt.com^
 ||plausible.mcj.co^
+||plausible.midway.run^
 ||plausible.motorpresse.de^
 ||plausible.mubai3.top^
 ||plausible.myvirtualsuper.com^
@@ -68554,6 +68554,7 @@
 ||popexhale.com^
 ||pophandler.net^
 ||popin.cc^
+||popinacultime.top^
 ||popjanuary.shop^
 ||popjoybivial.com^
 ||poplardealtcarrying.com^
@@ -69130,7 +69131,6 @@
 ||privacy.letemps.ch^
 ||privacy.luxair.lu^
 ||privacy.maison-travaux.fr^
-||privacy.miui.com^
 ||privacy.outdoorsg.com^
 ||privacy.reverso.net^
 ||privacybee.com^
@@ -71771,7 +71771,6 @@
 ||r.atlasearth.com^
 ||r.bbci.co.uk^
 ||r.blidzdeal.com^
-||r.browser.intl.miui.com^
 ||r.cricbet.co^
 ||r.cvglobal.co^
 ||r.dmp.sina.cn^
@@ -73572,6 +73571,7 @@
 ||richwebmedia.com^
 ||ricnrpnijosnm.site^
 ||riczqmzn.com^
+||riddedwanyoro.top^
 ||riddenlernaea.com^
 ||rideblackbird.com^
 ||rideradjective.com^
@@ -86718,7 +86718,6 @@
 ||sxjfhh.vcstar.com^
 ||sxjkc.cn^
 ||sxjucumuasmes.space^
-||sxk9m8x.cn^
 ||sxkumarbqmnuc.space^
 ||sxlflt.com^
 ||sxlkcghanlfap.site^
@@ -95279,7 +95278,6 @@
 ||upholdbrilliancerecast.com^
 ||uphtenydsrbdt.space^
 ||uphufwudbxxhq.website^
-||uphzxdv.cn^
 ||upizdyfzmmjrg.space^
 ||upjakrsvmucdc.website^
 ||upjjlwirqifhe.space^
@@ -99500,7 +99498,6 @@
 ||wep-google.com.cn^
 ||wep016.top^
 ||wepany.tripbeat.com^
-||weplayer.cc^
 ||weptnastyturmoil.com^
 ||weptseasickrhythm.com^
 ||weq.me^
@@ -101789,7 +101786,6 @@
 ||xiaohuangshu.me^
 ||xiaohui2.cn^
 ||xiaohuolongjc.top^
-||xiaojifly.cn^
 ||xiaomeihq.info^
 ||xiaomengquan.cn^
 ||xiaomifood.cn^
@@ -105821,6 +105817,7 @@
 ||zzsx8.com^
 ||zztcrnayqaj.com^
 ||zztnrtsicjmhc.online^
+||zztxr.cn^
 ||zzuccikqt.com^
 ||zzvuvnvgfamfy.online^
 ||zzvvdnorisful.space^
