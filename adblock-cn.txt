@@ -2,15 +2,15 @@
 ! Title: Merged China · HaGeZi Normal(中国子集) + anti-AD + AWAvenue (国内专用)
 ! Description: 国内专用版：只保留针对中国互联网的规则。HaGeZi Normal 仅取 .cn 域与命中中国域名清单的部分，海外长尾全部丢弃；再与 anti-AD、AWAvenue 合并。
 ! Syntax: AdBlock / AdGuard
-! Generated: 2026-12-11 23:47:08 UTC+8
-! Rules: 106950
-! HaGeZi: 原始 174248 条 → 保留中国相关 6439 条
+! Generated: 2026-12-12 17:55:07 UTC+8
+! Rules: 106948
+! HaGeZi: 原始 174515 条 → 保留中国相关 6438 条
 ! China baseline: felixonmars/dnsmasq-china-list + Loyalsoldier direct-list
 ! Sources:
 !   - HaGeZi Multi NORMAL: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/multi.txt
 !   - anti-AD: https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-adguard.txt
 !   - AWAvenue Ads Rule: https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt
-! Removed: 跨源重复 2881 条 · 父域覆盖 582 条 · 例外死规则 4 条 · 通配冗余 2 条
+! Removed: 跨源重复 2881 条 · 父域覆盖 583 条 · 例外死规则 4 条 · 通配冗余 2 条
 !------------------------------------------------------------
 ||0.myikas.com^
 ||0.net.easyjet.com^
@@ -5815,6 +5815,7 @@
 ||ad1.yangjinyou.com^
 ||ad123.ynet.com^
 ||ad1n.net^
+||ad2.fiuma.top^
 ||ad2.freeasianmovies.cam^
 ||ad2.sina.com.cn^
 ||ad2.udn.com^
@@ -9568,6 +9569,7 @@
 ||analytics.newscred.com^
 ||analytics.newsifier.nl^
 ||analytics.nike.com^
+||analytics.nike.com.cn^
 ||analytics.nordea.com^
 ||analytics.nordea.dk^
 ||analytics.nordea.fi^
@@ -9828,6 +9830,7 @@
 ||analytics.wondershare.cc^
 ||analytics.woozooo.com^
 ||analytics.ws.126.net^
+||analytics.www.nike.com.cn^
 ||analytics.xdiarys.com^
 ||analytics.xgimi.com^
 ||analytics.xiloc.net^
@@ -13639,6 +13642,7 @@
 ||banstat.nadavi.net^
 ||bantamsonefold.com^
 ||baobaoshiye.com.cn^
+||baojingtextile.cn^
 ||baolongwes.oss-ap-southeast-1.aliyuncs.com^
 ||baoyatu.cc^
 ||bapages.carte-gr.total.fr^
@@ -33793,7 +33797,6 @@
 ||fewsfcmitftvj.space^
 ||fexclick.baidu.com^
 ||fexyop.com^
-||ff.avacharms.top^
 ||ff.meikanguo.com^
 ||ff.pdf.ac^
 ||ff.psd8.com^
@@ -50906,7 +50909,6 @@
 ||lezqeklxpyhsk.space^
 ||lf-event-manager.oceanengine.com^
 ||lf3-analytics.bytescm.com.queniuuf.com^
-||lf3-analytics.bytescm.com.w.kunluncan.com^
 ||lfapbe.quiksilver.co.jp^
 ||lfbowp.talisa.com^
 ||lfbuzdkksweri.com^
@@ -78919,7 +78921,6 @@
 ||sienokeeryirp.online^
 ||sierrakermit.com^
 ||sierrakonradreorganize.com^
-||sieusalegiare.top^
 ||sievepalmful.com^
 ||siewmi.uncommongoods.com^
 ||sifa.aak7.cn^
@@ -87969,7 +87970,6 @@
 ||t.genentech-access.com^
 ||t.georgiadogs.com^
 ||t.ghostboard.io^
-||t.gjtyhag.top^
 ||t.goairforcefalcons.com^
 ||t.goarmywestpoint.com^
 ||t.gobearcats.com^
@@ -98629,7 +98629,6 @@
 ||vntsm.io^
 ||vntx-protect.pro^
 ||vnvklhydurflj.online^
-||vnvmif.cn^
 ||vnvsjeatstriv.online^
 ||vnxfggfffjcvp.online^
 ||vnxkdrgdkxgwp.online^
@@ -99047,7 +99046,6 @@
 ||vv.7vid.net^
 ||vv.hl.cn^
 ||vv.video.qq.com^
-||vv1.pyhfxdm.cn^
 ||vv84.bj.bcebos.com^
 ||vvaaol.enuygun.com^
 ||vvaervdbcntvs.online^
