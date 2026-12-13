@@ -2,15 +2,15 @@
 ! Title: Merged China · HaGeZi Normal(中国子集) + anti-AD + AWAvenue (国内专用)
 ! Description: 国内专用版：只保留针对中国互联网的规则。HaGeZi Normal 仅取 .cn 域与命中中国域名清单的部分，海外长尾全部丢弃；再与 anti-AD、AWAvenue 合并。
 ! Syntax: AdBlock / AdGuard
-! Generated: 2026-12-12 17:55:07 UTC+8
-! Rules: 106948
-! HaGeZi: 原始 174515 条 → 保留中国相关 6438 条
+! Generated: 2026-12-13 12:54:40 UTC+8
+! Rules: 106949
+! HaGeZi: 原始 174716 条 → 保留中国相关 6440 条
 ! China baseline: felixonmars/dnsmasq-china-list + Loyalsoldier direct-list
 ! Sources:
 !   - HaGeZi Multi NORMAL: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/multi.txt
 !   - anti-AD: https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-adguard.txt
 !   - AWAvenue Ads Rule: https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt
-! Removed: 跨源重复 2881 条 · 父域覆盖 583 条 · 例外死规则 4 条 · 通配冗余 2 条
+! Removed: 跨源重复 2881 条 · 父域覆盖 584 条 · 例外死规则 4 条 · 通配冗余 2 条
 !------------------------------------------------------------
 ||0.myikas.com^
 ||0.net.easyjet.com^
@@ -76302,6 +76302,7 @@
 ||safety.west.com^
 ||safetyessentially.com^
 ||safevisit.online^
+||safew-go.com.cn^
 ||safewarns.com^
 ||safflorfaring.com^
 ||safflowfrier.click^
@@ -90172,6 +90173,7 @@
 ||tj.vidown.cn^
 ||tj.websitestatistics.top^
 ||tj.youzanyun.com^
+||tj43.top^
 ||tjajxvdaqaywp.online^
 ||tjbhng.hemington.com.tr^
 ||tjcfeyegncavs.online^
@@ -102010,7 +102012,6 @@
 ||www-smt.daiichisankyo-hc.co.jp^
 ||www-wps.org.cn^
 ||www.lm.cccab.club^
-||www.punchonsol.top^
 ||www.umiwi.com^
 ||www1.cynergysolutions.net^
 ||www1.discountautomirrors.com^
