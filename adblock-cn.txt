@@ -2,15 +2,15 @@
 ! Title: Merged China · HaGeZi Normal(中国子集) + anti-AD + AWAvenue (国内专用)
 ! Description: 国内专用版：只保留针对中国互联网的规则。HaGeZi Normal 仅取 .cn 域与命中中国域名清单的部分，海外长尾全部丢弃；再与 anti-AD、AWAvenue 合并。
 ! Syntax: AdBlock / AdGuard
-! Generated: 2026-12-13 12:54:40 UTC+8
-! Rules: 106949
-! HaGeZi: 原始 174716 条 → 保留中国相关 6440 条
+! Generated: 2026-12-14 06:15:28 UTC+8
+! Rules: 106950
+! HaGeZi: 原始 175033 条 → 保留中国相关 6441 条
 ! China baseline: felixonmars/dnsmasq-china-list + Loyalsoldier direct-list
 ! Sources:
 !   - HaGeZi Multi NORMAL: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/multi.txt
 !   - anti-AD: https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-adguard.txt
 !   - AWAvenue Ads Rule: https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt
-! Removed: 跨源重复 2881 条 · 父域覆盖 584 条 · 例外死规则 4 条 · 通配冗余 2 条
+! Removed: 跨源重复 2882 条 · 父域覆盖 583 条 · 例外死规则 4 条 · 通配冗余 2 条
 !------------------------------------------------------------
 ||0.myikas.com^
 ||0.net.easyjet.com^
@@ -12147,6 +12147,7 @@
 ||asprnrwmfvxkv.website^
 ||aspservice.jp^
 ||aspshalers.com^
+||aspwg.cn^
 ||aspyhobbil.com^
 ||asqawnbcap.in^
 ||asqconn.com^
@@ -31836,7 +31837,6 @@
 ||erbqwgtbxifxz.online^
 ||erchjueyaymoe.online^
 ||ercvzhveiuuln.online^
-||erdfkhxrnanm.top^
 ||erdlnchoaxkeh.space^
 ||erdwas.com^
 ||ere3j2e001.com^
@@ -39240,6 +39240,7 @@
 ||gwngokhbfqybo.space^
 ||gwrgrvbmsrhfx.website^
 ||gwropn.soelu.com^
+||gwrpceo.cn^
 ||gwrqslmseajux.site^
 ||gwrsyyrghwnuo.space^
 ||gwrtdp-tn690bfadt.tclclouds.com^
