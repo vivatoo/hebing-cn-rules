@@ -2,9 +2,9 @@
 ! Title: Merged China · HaGeZi Normal(中国子集) + anti-AD + AWAvenue (国内专用)
 ! Description: 国内专用版：只保留针对中国互联网的规则。HaGeZi Normal 仅取 .cn 域与命中中国域名清单的部分，海外长尾全部丢弃；再与 anti-AD、AWAvenue 合并。
 ! Syntax: AdBlock / AdGuard
-! Generated: 2026-12-14 22:53:09 UTC+8
-! Rules: 105398
-! HaGeZi: 原始 178683 条 → 保留中国相关 6493 条
+! Generated: 2026-12-15 22:26:01 UTC+8
+! Rules: 105386
+! HaGeZi: 原始 177804 条 → 保留中国相关 6481 条
 ! China baseline: felixonmars/dnsmasq-china-list + Loyalsoldier direct-list
 ! Sources:
 !   - HaGeZi Multi NORMAL: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/multi.txt
@@ -122,7 +122,6 @@
 ||06f2egypr.com^
 ||06f864e06a.com^
 ||06hkgn0jl3.com^
-||0701966c0eeb.top^
 ||0704a6c22b.com^
 ||07171.com^
 ||071kk.com^
@@ -556,7 +555,6 @@
 ||192168.luyouwang.com^
 ||1933000.com^
 ||19515bia.de^
-||196236.cn^
 ||19706903.xyz^
 ||197c4632ea.com^
 ||19869.com^
@@ -1173,7 +1171,6 @@
 ||322927.com^
 ||324.com^
 ||32414.com^
-||325497.cn^
 ||3258994ce4.com^
 ||32666099.com^
 ||32711d677a.com^
@@ -1806,7 +1803,6 @@
 ||5b8tv.top^
 ||5baab4fde3.com^
 ||5bayjqsrgd.com^
-||5bcf71846c9c.top^
 ||5bd3cec305.com^
 ||5bess6df0.com^
 ||5bfjvunmrp.com^
@@ -2403,7 +2399,6 @@
 ||82o9v830.com^
 ||8315.cn^
 ||83692.com^
-||838h.cn^
 ||83933bb4b2.com^
 ||83b803c2d5.com^
 ||83c62d9964.com^
@@ -9623,6 +9618,7 @@
 ||analytics.scorpion.co^
 ||analytics.seagate.com^
 ||analytics.selfboot.cn^
+||analytics.send2boox.com^
 ||analytics.shelbyklein.com^
 ||analytics.shop.hisense.com^
 ||analytics.shopncaasports.com^
@@ -26026,6 +26022,7 @@
 ||dicecandies.com^
 ||diceresembleshudder.com^
 ||dicezing.com^
+||dichvucong-cnddtt.top^
 ||dichvucongkekhai.top^
 ||diclotrans.com^
 ||dicnkachuzca.com^
@@ -29223,7 +29220,6 @@
 ||e77lmzbqou0n-a.akamaihd.net^
 ||e7cod.com^
 ||e7x2ccuv9.com^
-||e810.cn^
 ||e8370630f3.com^
 ||e86ee537fe.com^
 ||e8976d7841.com^
@@ -41128,6 +41124,7 @@
 ||hubhc.com^
 ||hubhoisableto.org^
 ||hubhubhub.name^
+||hubiazhi.com^
 ||hublosk.com^
 ||hubmetric.samsclub.com^
 ||hubmetrics.samsclub.com^
@@ -51782,7 +51779,6 @@
 ||lmvylvrpfyscz.online^
 ||lmwap.awtks.com^
 ||lmwlzjoq.com^
-||lmwoefz.cn^
 ||lmxnthoobcznvu.com^
 ||lmxpdhhtkjkvs.site^
 ||lmzuqfelmvtab.space^
@@ -51913,7 +51909,6 @@
 ||lodgeastronautadore.com^
 ||lodhissmliqjs.website^
 ||lodipq3zb.com^
-||lodkuh.cn^
 ||lodlww.carcon.co.jp^
 ||loessfraised.com^
 ||lofcdljzqswbs.online^
@@ -53070,6 +53065,7 @@
 ||lycheescarling.click^
 ||lychnicapter.com^
 ||lycixgscsspry.website^
+||lycjsix.cn^
 ||lycopusunsteck.com^
 ||lycosacormel.com^
 ||lydfpyoaexlvq.site^
@@ -64621,7 +64617,6 @@
 ||oowxeugbvqfnr.site^
 ||ooydxblhaegrz.website^
 ||oozushirp.com^
-||oozzgg.cn^
 ||op-mobile.opera.com^
 ||op.88dush.com^
 ||op.dragonfru.it^
@@ -70044,7 +70039,6 @@
 ||pydnsv.ejobs.ro^
 ||pydsexwwnwiuj.space^
 ||pyerc.com^
-||pygokay.cn^
 ||pyhxwswhweugh.online^
 ||pyiukciljqkpc.space^
 ||pyjamasweated.com^
@@ -74213,7 +74207,6 @@
 ||rudechangingmetropolitan.com^
 ||rudloffreset.com^
 ||rudousgillied.com^
-||rudwmz.cn^
 ||ruecaeeedvyel.online^
 ||ruefujqlinmem.online^
 ||ruefulintrod.com^
@@ -76285,7 +76278,6 @@
 ||sdyhzmahyvxzm.online^
 ||sdyongyan.com.cn^
 ||sdzeumuicypzz.space^
-||sdzhongke.cn^
 ||se-core-pipe.com^
 ||se-go.experian.com^
 ||se-se.siemensplmevents.com^
@@ -77772,7 +77764,6 @@
 ||shwe5.com^
 ||shwmhfjuwomnx.site^
 ||shwnoyrwgmyli.online^
-||shxxfx.cn^
 ||shy-clothes.com^
 ||shydastidu.com^
 ||shydinosaurs.com^
@@ -83701,7 +83692,6 @@
 ||sstm.sport2000.fr^
 ||sstortorus.com^
 ||sstqtjqzyrppq.space^
-||ssttt.top^
 ||ssuauycmvnejp.site^
 ||ssuork.sixt.at^
 ||ssuperstats.observepoint.com^
@@ -88987,7 +88977,6 @@
 ||tj.jinyuewang.cn^
 ||tj.koudaitong.com^
 ||tj.kugou.com^
-||tj.mtmtj.top^
 ||tj.tongjifw.top^
 ||tj.tongjiwo.com^
 ||tj.tt1386.com^
@@ -97987,7 +97976,6 @@
 ||w5sac788c1.360doc.cn^
 ||w6.chabad.org^
 ||w6061.move7.com^
-||w62608.top^
 ||w6f5f8r9.fun^
 ||w6n00vtw6.com^
 ||w6v754e1uw.com^
@@ -100629,6 +100617,7 @@
 ||www-sadobe.anabuki.co.jp^
 ||www-smt.daiichisankyo-hc.co.jp^
 ||www-wps.org.cn^
+||www.h45pmx1.cn^
 ||www.lm.cccab.club^
 ||www.umiwi.com^
 ||www1.cynergysolutions.net^
@@ -101876,7 +101865,6 @@
 ||xrnyhc.welltimes.co.kr^
 ||xromtnensqxrq.site^
 ||xrotlrpauwlaa.online^
-||xrq8wl.top^
 ||xrqcamarbnhxg.website^
 ||xrqiweauoxfwn.site^
 ||xrqzqwlfgguup.website^
