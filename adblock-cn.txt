@@ -2,15 +2,15 @@
 ! Title: Merged China · HaGeZi Normal(中国子集) + anti-AD + AWAvenue (国内专用)
 ! Description: 国内专用版：只保留针对中国互联网的规则。HaGeZi Normal 仅取 .cn 域与命中中国域名清单的部分，海外长尾全部丢弃；再与 anti-AD、AWAvenue 合并。
 ! Syntax: AdBlock / AdGuard
-! Generated: 2026-12-15 22:26:01 UTC+8
-! Rules: 105386
-! HaGeZi: 原始 177804 条 → 保留中国相关 6481 条
+! Generated: 2026-12-16 16:49:51 UTC+8
+! Rules: 105375
+! HaGeZi: 原始 177587 条 → 保留中国相关 6467 条
 ! China baseline: felixonmars/dnsmasq-china-list + Loyalsoldier direct-list
 ! Sources:
 !   - HaGeZi Multi NORMAL: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/multi.txt
 !   - anti-AD: https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-adguard.txt
 !   - AWAvenue Ads Rule: https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt
-! Removed: 跨源重复 2878 条 · 父域覆盖 583 条 · 例外死规则 4 条 · 通配冗余 2 条
+! Removed: 跨源重复 2875 条 · 父域覆盖 583 条 · 例外死规则 4 条 · 通配冗余 2 条
 !------------------------------------------------------------
 ||0.myikas.com^
 ||0.net.easyjet.com^
@@ -741,6 +741,7 @@
 ||1vd2esrss.com^
 ||1vtkmu16.xyz^
 ||1vyt1eguj27.ommasign.com^
+||1waid.top^
 ||1web.me^
 ||1wincdn.b-cdn.net^
 ||1winpb.com^
@@ -13009,7 +13010,6 @@
 ||ayintothefre.org^
 ||ayitkkxrctkia.online^
 ||ayivynqlnxdvv.site^
-||ayjvwlrymoalr.top^
 ||ayjxqgxvefyuv.space^
 ||aykntvkvdwtru.online^
 ||aykqyjzbkkmyv.top^
@@ -18768,6 +18768,7 @@
 ||chrlome-google.hl.cn^
 ||chroame-google.hl.cn^
 ||chrome-chrome-cn.hl.cn^
+||chrome.polamus.com^
 ||chrome.sungyun.cn^
 ||chromegoogle.cn^
 ||chromeqg.com.cn^
@@ -25739,7 +25740,6 @@
 ||dewdroplagoon.com^
 ||dexchangegenius.com^
 ||dexchangeinc.com^
-||dexinyi.cn^
 ||dexpredict.com^
 ||dextromaught.com^
 ||deymalaise.com^
@@ -32371,7 +32371,6 @@
 ||exepahzmgwfiz.site^
 ||exercisepatronize.com^
 ||exertgasless.click^
-||exevcl.cn^
 ||exfaxmqnmnzwg.online^
 ||exfdg.com^
 ||exflectsulpha.com^
@@ -38985,6 +38984,7 @@
 ||h32rbpk7ne.com^
 ||h353.ncadvertiser.com^
 ||h3806.cn^
+||h45pmx1.cn^
 ||h4htfgrei0.com^
 ||h4tmdz92jq.com^
 ||h4z2ko7lb.com^
@@ -41124,7 +41124,6 @@
 ||hubhc.com^
 ||hubhoisableto.org^
 ||hubhubhub.name^
-||hubiazhi.com^
 ||hublosk.com^
 ||hubmetric.samsclub.com^
 ||hubmetrics.samsclub.com^
@@ -41939,7 +41938,6 @@
 ||idstatus.sky.com^
 ||idtargeting.com^
 ||idting.com^
-||idubwz.cn^
 ||iduk.barcodesgroup.com^
 ||idvlixheiccfd.space^
 ||idwtsbewkufhr.space^
@@ -45396,7 +45394,6 @@
 ||ivoxkuybivbme.space^
 ||ivpnxhqsbbuabi.com^
 ||ivqehysxjsmxt.website^
-||ivqtrjt.cn^
 ||ivrnfvlcgubm.www.cefirates.com^
 ||ivslbsnaxongp.space^
 ||ivstracker.net^
@@ -46064,6 +46061,7 @@
 ||jezjwauhqqvor.site^
 ||jf.10010.com^
 ||jf.hl.cn^
+||jf2v.mnpool.cn^
 ||jf365.boc.cn^
 ||jfacflmbkvxez.online^
 ||jfamwkypijo.com^
@@ -47394,7 +47392,6 @@
 ||jwbefdbnvuqdo.website^
 ||jwbhywjlseajy.site^
 ||jwcnjv.xlmoto.eu^
-||jwddpvu.cn^
 ||jweekuxflrgqj.site^
 ||jwegptdhydbhd.space^
 ||jweqai.amen.fr^
@@ -48095,7 +48092,6 @@
 ||kgmlayxaimbca.space^
 ||kgmmfk.galcomi.jp^
 ||kgmobilestat.kugou.com^
-||kgms.top^
 ||kgmthdderbjmn.site^
 ||kgnrrfydocljl.space^
 ||kgnuscgeifzld.site^
@@ -51992,7 +51988,6 @@
 ||log.eu.xiaoyi.com^
 ||log.flight.qunar.com^
 ||log.game.qcplay.com^
-||log.geetest.com^
 ||log.genyt.net^
 ||log.go.com^
 ||log.gs3.goo.ne.jp^
@@ -64726,7 +64721,6 @@
 ||openxenterprise.com^
 ||openxmarket.asia^
 ||openxt.cn^
-||operae.com.cn^
 ||operaserver.com^
 ||operateturfculprit.com^
 ||operationchicken.com^
@@ -68199,7 +68193,6 @@
 ||poke88.com^
 ||poktmnpzdfzgc.online^
 ||pol3.cheque-domicile.fr^
-||polamus.com^
 ||polanders.com^
 ||polaranalytics.com^
 ||polararchbishopcalculated.com^
@@ -95058,7 +95051,6 @@
 ||urkptdjgrquuw.online^
 ||urkrxjgvugpqg.website^
 ||urkzzyirkr.com^
-||url-binance.com.cn^
 ||url.222bz.com^
 ||url.density.exchange^
 ||url.jiemengle.com^
@@ -95887,7 +95879,6 @@
 ||uxbdiplshkupo.online^
 ||uxbxhsetuyykf.space^
 ||uxcjzhltqcgxy.space^
-||uxcnhsf.cn^
 ||uxdse.sugarshape.de^
 ||uxdwaeiceelyu.site^
 ||uxee5bmf1k.com^
@@ -96247,7 +96238,6 @@
 ||vapxga.sieh-an.de^
 ||vaqetroicqqfz.space^
 ||vaqjgbsmdrqzp.website^
-||vaqykqeoeaeby.top^
 ||variabilityaviationmutiny.com^
 ||variabilitydonor.com^
 ||variablesthirdtransparent.com^
@@ -100617,7 +100607,6 @@
 ||www-sadobe.anabuki.co.jp^
 ||www-smt.daiichisankyo-hc.co.jp^
 ||www-wps.org.cn^
-||www.h45pmx1.cn^
 ||www.lm.cccab.club^
 ||www.umiwi.com^
 ||www1.cynergysolutions.net^
