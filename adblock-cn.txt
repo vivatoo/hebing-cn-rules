@@ -2,9 +2,9 @@
 ! Title: Merged China · HaGeZi Normal(中国子集) + anti-AD + AWAvenue (国内专用)
 ! Description: 国内专用版：只保留针对中国互联网的规则。HaGeZi Normal 仅取 .cn 域与命中中国域名清单的部分，海外长尾全部丢弃；再与 anti-AD、AWAvenue 合并。
 ! Syntax: AdBlock / AdGuard
-! Generated: 2026-12-16 16:49:51 UTC+8
+! Generated: 2026-12-17 05:23:13 UTC+8
 ! Rules: 105375
-! HaGeZi: 原始 177587 条 → 保留中国相关 6467 条
+! HaGeZi: 原始 177458 条 → 保留中国相关 6467 条
 ! China baseline: felixonmars/dnsmasq-china-list + Loyalsoldier direct-list
 ! Sources:
 !   - HaGeZi Multi NORMAL: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/multi.txt
@@ -5686,6 +5686,7 @@
 ||ad.nettvservices.com^
 ||ad.new.oe.hmgreat.com^
 ||ad.newzgc.com^
+||ad.nmjsjs.com^
 ||ad.norfolkbroads.com^
 ||ad.obuy.tw^
 ||ad.ofweek.com^
@@ -16457,6 +16458,7 @@
 ||btrace.qq.com^
 ||btrace.video.qq.com^
 ||btrace.ysp.cctv.cn^
+||btrank.top^
 ||btrbdf.com^
 ||btreelmulq.com^
 ||btrijioqoidwi.site^
@@ -63218,7 +63220,6 @@
 ||o6z2a2kq8fatj3ch0x5ow6v82ha2gja8x8c7w6pc5gx2ls0zia7bx1n28b5d.com^
 ||o7h.net^
 ||o8.hyatt.com^
-||o8u3n4q7fe.com^
 ||o911o.com^
 ||o9m5znv8ta.com^
 ||o9tt6h08li.execute-api.eu-west-1.amazonaws.com^
@@ -103551,7 +103552,6 @@
 ||yupkenaklidnw.site^
 ||yuppads.com^
 ||yuppyads.com^
-||yurakgorst.top^
 ||yurbefixblar.com^
 ||yurivideo.com^
 ||yurobl.rw-co.com^
