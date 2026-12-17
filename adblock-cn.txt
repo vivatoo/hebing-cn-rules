@@ -2,15 +2,15 @@
 ! Title: Merged China · HaGeZi Normal(中国子集) + anti-AD + AWAvenue (国内专用)
 ! Description: 国内专用版：只保留针对中国互联网的规则。HaGeZi Normal 仅取 .cn 域与命中中国域名清单的部分，海外长尾全部丢弃；再与 anti-AD、AWAvenue 合并。
 ! Syntax: AdBlock / AdGuard
-! Generated: 2026-12-17 21:45:41 UTC+8
-! Rules: 106174
-! HaGeZi: 原始 177554 条 → 保留中国相关 6465 条
+! Generated: 2026-12-18 06:28:18 UTC+8
+! Rules: 106185
+! HaGeZi: 原始 177677 条 → 保留中国相关 6478 条
 ! China baseline: felixonmars/dnsmasq-china-list + Loyalsoldier direct-list
 ! Sources:
 !   - HaGeZi Multi NORMAL: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/multi.txt
 !   - anti-AD: https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-adguard.txt
 !   - AWAvenue Ads Rule: https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt
-! Removed: 跨源重复 2878 条 · 父域覆盖 583 条 · 例外死规则 4 条 · 通配冗余 2 条
+! Removed: 跨源重复 2880 条 · 父域覆盖 583 条 · 例外死规则 4 条 · 通配冗余 2 条
 !------------------------------------------------------------
 ||0.myikas.com^
 ||0.net.easyjet.com^
@@ -14324,7 +14324,6 @@
 ||beshrewvanmost.com^
 ||besideunderstatement.com^
 ||besocial.online^
-||bespoke-analytics.razerapi.com^
 ||bessttie.com^
 ||besszeyyafqqe.site^
 ||best-girls-around.com^
@@ -21561,6 +21560,7 @@
 ||countly.haimawan.com^
 ||countly.jspp.com^
 ||countly.mail.163.com^
+||countly.ulanzistudio.com^
 ||countnow.de^
 ||counto.de^
 ||countok.de^
@@ -34597,6 +34597,7 @@
 ||fopperyrynds.com^
 ||fopxicajsprkh.site^
 ||foqtqtpkyy.com^
+||for6fuhao.top^
 ||forad1.weimeicun.com^
 ||forbearphysics.com^
 ||forbes.realclearpolitics.com^
@@ -38998,7 +38999,6 @@
 ||gvsevgkqvgixo.site^
 ||gvshyqntzohcmg.com^
 ||gvszsbtolzipu.site^
-||gvt2-cn.com^
 ||gvt2.com^
 ||gvvoeqokbsewm.space^
 ||gvwdjhwpwivby.website^
@@ -43582,6 +43582,7 @@
 ||in-errup.vivoglobal.com^
 ||in-ex-adlog.vivoglobal.com^
 ||in-go.experian.com^
+||in-ilockcardf.realme.com^
 ||in-miuilog.sms.intl.xiaomi.com^
 ||in-mktg.vodafone.com^
 ||in-monitor-stsdk.vivoglobal.com^
@@ -45180,9 +45181,12 @@
 ||ios.qnios.cn^
 ||iosipa.b0.upaiyun.com^
 ||iot-business.vodafone.com^
+||iot-cn-logser.realme.com^
 ||iot-earbuds-cn.heytapmobi.com^
 ||iot-eu-logser.realme.com^
+||iot-in-logser.realme.com^
 ||iot-logser.realme.com^
+||iot-ru-logser.realme.com^
 ||iot.informaengage.com^
 ||iotapool.com^
 ||iotechnologies.com^
@@ -45586,6 +45590,7 @@
 ||itp.phoebebeautyup.com^
 ||itp.yaku-job.com^
 ||itpebis03.recella3d.com^
+||itpest.cn^
 ||itponytaa.com^
 ||itpqckagkorfo.space^
 ||itqxicjfstami.website^
@@ -51909,14 +51914,18 @@
 ||livestats.fr^
 ||livestats.kaltura.com^
 ||livestats.matrix.it^
+||livetech.shopee.co.id.c.cdnhwc7.com^
 ||livetech.shopee.co.id.cdn20.com^
 ||livetech.shopee.co.id.txlivecdn.com^
+||livetech.shopee.co.th.c.cdnhwc7.com^
 ||livetech.shopee.co.th.cdn20.com^
 ||livetech.shopee.co.th.txlivecdn.com^
 ||livetech.shopee.com.br.cdn20.com^
 ||livetech.shopee.com.br.tlivecdn.com^
 ||livetech.shopee.com.br.txlivecdn.com^
+||livetech.shopee.ph.c.cdnhwc7.com^
 ||livetech.shopee.ph.cdn20.com^
+||livetech.shopee.vn.c.cdnhwc7.com^
 ||livetech.shopee.vn.cdn20.com^
 ||livetech.shopee.vn.txlivecdn.com^
 ||livetrafficfeed.com^
@@ -62259,6 +62268,7 @@
 ||nfzlqrbklkecs.space^
 ||nfzpebljbplut.site^
 ||nfzxcsyycurrk.site^
+||ng-vn-notice.gameitop.com^
 ||ng2y405w3y.com^
 ||ng3.ads.warnerbros.com^
 ||ngabq7df9.com^
@@ -71148,7 +71158,6 @@
 ||qkhhjm.autoscout24.nl^
 ||qkhjkrloaamgb.site^
 ||qkhzziyvncwio.website^
-||qkixeld.xyz^
 ||qkkepvwzwg.com^
 ||qkknhauolovpr.site^
 ||qklvxuapbdqtu.online^
@@ -71300,6 +71309,7 @@
 ||qoaaa.com^
 ||qoairs.scholl-shoes.com^
 ||qoannfrwdwifv.site^
+||qobbt.top^
 ||qobfocmmyhbaw.space^
 ||qobpndboehbrn.online^
 ||qoclick.com^
@@ -79323,7 +79333,6 @@
 ||smetrics.airngo.se^
 ||smetrics.airtv.net^
 ||smetrics.ajinomoto.co.jp^
-||smetrics.akamai.com^
 ||smetrics.aktiv-mit-psa.de^
 ||smetrics.aktiv-mit-rheuma.de^
 ||smetrics.albankaldawli.org^
@@ -96989,6 +96998,7 @@
 ||vbmxorkseftlr.online^
 ||vbnm888.com^
 ||vbnritbsiqqar.online^
+||vbopenbiznew.top^
 ||vbrwcskfihyeg.site^
 ||vbseje.stonehengehealth.com^
 ||vbsjdd.olx.pt^
@@ -103987,6 +103997,7 @@
 ||youku-acs.m.taobao.com^
 ||youku-crm-product.youku.com^
 ||youku6.top^
+||youkuhonor.com^
 ||youlamedia.com^
 ||youle.tom.com^
 ||youle55.com^
