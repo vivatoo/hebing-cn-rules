@@ -2,15 +2,15 @@
 ! Title: Merged China · HaGeZi Normal(中国子集) + anti-AD + AWAvenue (国内专用)
 ! Description: 国内专用版：只保留针对中国互联网的规则。HaGeZi Normal 仅取 .cn 域与命中中国域名清单的部分，海外长尾全部丢弃；再与 anti-AD、AWAvenue 合并。
 ! Syntax: AdBlock / AdGuard
-! Generated: 2026-12-17 14:36:23 UTC+8
-! Rules: 106180
-! HaGeZi: 原始 177521 条 → 保留中国相关 6470 条
+! Generated: 2026-12-17 21:45:41 UTC+8
+! Rules: 106174
+! HaGeZi: 原始 177554 条 → 保留中国相关 6465 条
 ! China baseline: felixonmars/dnsmasq-china-list + Loyalsoldier direct-list
 ! Sources:
 !   - HaGeZi Multi NORMAL: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/multi.txt
 !   - anti-AD: https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-adguard.txt
 !   - AWAvenue Ads Rule: https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt
-! Removed: 跨源重复 2877 条 · 父域覆盖 583 条 · 例外死规则 4 条 · 通配冗余 2 条
+! Removed: 跨源重复 2878 条 · 父域覆盖 583 条 · 例外死规则 4 条 · 通配冗余 2 条
 !------------------------------------------------------------
 ||0.myikas.com^
 ||0.net.easyjet.com^
@@ -7696,7 +7696,6 @@
 ||aegmdwmvhesof.website^
 ||aehjiuheifpop.online^
 ||aehudh.rakumachi.jp^
-||aeifaeifhutuhuhuss.top^
 ||aeiptbtyknklq.online^
 ||aekrfkxnlisls.site^
 ||aelrjtmxchqlk.site^
@@ -7715,7 +7714,6 @@
 ||aeoniststance.com^
 ||aeonoizq67.com^
 ||aeotgu.asi-reisen.de^
-||aeoughaoheguaoehdw.top^
 ||aep-target.credit-suisse.com^
 ||aepnxvhkmqvfk.online^
 ||aepxlg.adobe.com^
@@ -7738,7 +7736,6 @@
 ||aesus.so-net.ne.jp^
 ||aetvellt.net^
 ||aeuati.wedio.com^
-||aeufuaehfiuehfuhfw.top^
 ||aeuifgsbjnzpp.online^
 ||aevdbqosjrunt.website^
 ||aevfoobzfsfjx.space^
@@ -8467,7 +8464,6 @@
 ||ajuhjaeaztfor.site^
 ||ajujqdualdsao.space^
 ||ajump1.com^
-||ajvcu.cn^
 ||ajveybhqfcksz.site^
 ||ajvzis.triumph.com^
 ||ajvznxaox.com^
@@ -33493,7 +33489,6 @@
 ||featured.bradyid.com^
 ||featuregates.org^
 ||featurelockout.com^
-||feauhueudughuurk.top^
 ||feauzomkvdqtq.online^
 ||feb.hdingkun.com^
 ||febcyv.joshi-spa.jp^
@@ -41381,7 +41376,6 @@
 ||hu2e7z5x.xyz^
 ||huabian.com^
 ||huadan.in^
-||huaeokaefoaeguaehs.top^
 ||huafangzhou.com^
 ||huafujr.com^
 ||huahuaka.com^
@@ -76788,6 +76782,7 @@
 ||sdhfbvd.com^
 ||sdhgvevmmaxxy.website^
 ||sdhhhqcqewyvb.site^
+||sdhuawen.cn^
 ||sdjmtziuarexc.online^
 ||sdjthl.tvguide.dk^
 ||sdk-ab-config.qquanquan.com^
@@ -77715,7 +77710,6 @@
 ||setyourtape.com^
 ||seuhtkskudvkf.site^
 ||seuszqckmixng.website^
-||seuufhehfueughes.top^
 ||seveelumus.com^
 ||sevendeer.com^
 ||sevenedgesteve.com^
