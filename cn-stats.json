@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18 21:21:53 UTC+8",
+  "generated": "2026-12-19 06:26:09 UTC+8",
   "profile": "cn",
   "sources": [
     {
@@ -17,7 +17,7 @@
   ],
   "hagezi_china_subset": 6479,
   "hagezi_foreign_dropped": 171358,
-  "china_baseline_domains": 108704,
+  "china_baseline_domains": 108676,
   "input_rules": 106777,
   "duplicate_across_lists": 2878,
   "covered_by_parent_domain": 584,
