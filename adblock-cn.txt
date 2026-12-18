@@ -2,15 +2,15 @@
 ! Title: Merged China · HaGeZi Normal(中国子集) + anti-AD + AWAvenue (国内专用)
 ! Description: 国内专用版：只保留针对中国互联网的规则。HaGeZi Normal 仅取 .cn 域与命中中国域名清单的部分，海外长尾全部丢弃；再与 anti-AD、AWAvenue 合并。
 ! Syntax: AdBlock / AdGuard
-! Generated: 2026-12-18 13:54:07 UTC+8
-! Rules: 106185
-! HaGeZi: 原始 177677 条 → 保留中国相关 6478 条
+! Generated: 2026-12-18 21:21:53 UTC+8
+! Rules: 106187
+! HaGeZi: 原始 177837 条 → 保留中国相关 6479 条
 ! China baseline: felixonmars/dnsmasq-china-list + Loyalsoldier direct-list
 ! Sources:
 !   - HaGeZi Multi NORMAL: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/multi.txt
 !   - anti-AD: https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-adguard.txt
 !   - AWAvenue Ads Rule: https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt
-! Removed: 跨源重复 2880 条 · 父域覆盖 583 条 · 例外死规则 4 条 · 通配冗余 2 条
+! Removed: 跨源重复 2878 条 · 父域覆盖 584 条 · 例外死规则 4 条 · 通配冗余 2 条
 !------------------------------------------------------------
 ||0.myikas.com^
 ||0.net.easyjet.com^
@@ -965,7 +965,6 @@
 ||2aa6f9qgrh9.acc.evservice.nl^
 ||2aefgbf.de^
 ||2agmk5mh07.com^
-||2b5xz4p4qo0i.top^
 ||2b91f59493.com^
 ||2bestoffer.com^
 ||2bguv53rv.com^
@@ -10568,6 +10567,7 @@
 ||app-dat.kingofthecurve.org^
 ||app-deepseekcn.com.cn^
 ||app-dev.stressbuoy.com^
+||app-download.cn-wlcb.ufileos.com^
 ||app-g.39.net^
 ||app-google-zh.hl.cn^
 ||app-i4.com.cn^
@@ -13413,6 +13413,7 @@
 ||baggydepreciate.com^
 ||baggymaintenance.com^
 ||baglan.top^
+||bagletantle.top^
 ||bagpipemonogamypercent.com^
 ||bagsurprise.com^
 ||baguettefactornervous.com^
@@ -14369,6 +14370,7 @@
 ||bestconvertor.club^
 ||bestcpmnetwork.com^
 ||bestdahlia.com^
+||bestdateoffers.top^
 ||bestdatte4you.com^
 ||bestdisplaycontent.com^
 ||bestdisplayformats.com^
@@ -31476,6 +31478,7 @@
 ||eo.3y4n.cn^
 ||eo.40ic.cn^
 ||eo.4s5n.cn^
+||eo.dongdm.cn^
 ||eo.nftqkq.cn^
 ||eo.pearlinsurance.com^
 ||eo.sdagxz.xyz^
@@ -39654,7 +39657,6 @@
 ||hbucccjxiljwy.site^
 ||hbuwnkqnpsskn.space^
 ||hbv.tobeacon.cn^
-||hbvg2thy1acb.top^
 ||hbvgidhsgmjrz.website^
 ||hbvlxvtndqduo.online^
 ||hbvsbsqdnmvlj.site^
@@ -40153,7 +40155,6 @@
 ||hgzqyoxssozyp.space^
 ||hh.jiankang.com^
 ||hh0vv1yh7i.com^
-||hh33zv49zemn.top^
 ||hh6666.com^
 ||hh788.com^
 ||hhaedafcq.com^
@@ -53570,6 +53571,7 @@
 ||m-adash.m.taobao.com^
 ||m-brain.fi^
 ||m-feishu.com.cn^
+||m-file-us.oss-us-west-1.aliyuncs.com^
 ||m-pathy.com^
 ||m-rtb.com^
 ||m-t.io^
@@ -94403,6 +94405,7 @@
 ||ubjgaemorrgfx.online^
 ||ubjtmyhxajetb.website^
 ||ubkawximwnezm.online^
+||ubkt1x.oss-us-west-1.aliyuncs.com^
 ||ubkybaizijoct.website^
 ||ublcyigsixgyu.website^
 ||ubm.docu.info^
@@ -104639,7 +104642,6 @@
 ||z5g022gc.xyz^
 ||z680.beaumontenterprise.com^
 ||z737.thestar.com^
-||z79dc5-rtbix.top^
 ||z84dbowgc.com^
 ||z888.izhufu.net^
 ||z89yxner8h.datsumou-beauty-times.com^
