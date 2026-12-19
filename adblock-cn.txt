@@ -2,15 +2,15 @@
 ! Title: Merged China · HaGeZi Normal(中国子集) + anti-AD + AWAvenue (国内专用)
 ! Description: 国内专用版：只保留针对中国互联网的规则。HaGeZi Normal 仅取 .cn 域与命中中国域名清单的部分，海外长尾全部丢弃；再与 anti-AD、AWAvenue 合并。
 ! Syntax: AdBlock / AdGuard
-! Generated: 2026-12-19 13:43:32 UTC+8
-! Rules: 106186
-! HaGeZi: 原始 178002 条 → 保留中国相关 6478 条
+! Generated: 2026-12-19 20:45:35 UTC+8
+! Rules: 106190
+! HaGeZi: 原始 178072 条 → 保留中国相关 6481 条
 ! China baseline: felixonmars/dnsmasq-china-list + Loyalsoldier direct-list
 ! Sources:
 !   - HaGeZi Multi NORMAL: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/multi.txt
 !   - anti-AD: https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-adguard.txt
 !   - AWAvenue Ads Rule: https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt
-! Removed: 跨源重复 2878 条 · 父域覆盖 584 条 · 例外死规则 4 条 · 通配冗余 2 条
+! Removed: 跨源重复 2878 条 · 父域覆盖 583 条 · 例外死规则 4 条 · 通配冗余 2 条
 !------------------------------------------------------------
 ||0.myikas.com^
 ||0.net.easyjet.com^
@@ -1731,6 +1731,7 @@
 ||5551556.com^
 ||555p555p.com^
 ||555vps.cn^
+||5566333.cn^
 ||5566ua.com^
 ||5568.gjghy.com^
 ||55726zubo56686.com^
@@ -30472,6 +30473,7 @@
 ||ekbndmhjnoxin.space^
 ||ekcdojssgniji.site^
 ||ekcwpdoanxcsl.online^
+||ekdky.cn^
 ||ekdwpsmeplpvq.space^
 ||ekecntqpxyhya.online^
 ||ekezgklfayvyd.space^
@@ -53366,6 +53368,7 @@
 ||lwgadm.com^
 ||lwgqskpjqjwqi.website^
 ||lwh1.carrefour-banque.fr^
+||lwhhpj.cn^
 ||lwhhscaioywoy.online^
 ||lwhsdfc.cn^
 ||lwinmsyuwrnrp.site^
@@ -88345,6 +88348,7 @@
 ||taxaffections.com^
 ||taxdifferenceinvestor.com^
 ||taxel.jp^
+||taxismaned.top^
 ||taxissunroom.com^
 ||taxisubsea.com^
 ||taxitesgyal.top^
