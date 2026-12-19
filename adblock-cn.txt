@@ -2,9 +2,9 @@
 ! Title: Merged China · HaGeZi Normal(中国子集) + anti-AD + AWAvenue (国内专用)
 ! Description: 国内专用版：只保留针对中国互联网的规则。HaGeZi Normal 仅取 .cn 域与命中中国域名清单的部分，海外长尾全部丢弃；再与 anti-AD、AWAvenue 合并。
 ! Syntax: AdBlock / AdGuard
-! Generated: 2026-12-19 06:26:09 UTC+8
-! Rules: 106187
-! HaGeZi: 原始 177837 条 → 保留中国相关 6479 条
+! Generated: 2026-12-19 13:43:32 UTC+8
+! Rules: 106186
+! HaGeZi: 原始 178002 条 → 保留中国相关 6478 条
 ! China baseline: felixonmars/dnsmasq-china-list + Loyalsoldier direct-list
 ! Sources:
 !   - HaGeZi Multi NORMAL: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/multi.txt
@@ -24167,7 +24167,6 @@
 ||dadaejghzcnaq.site^
 ||dadalytics.it^
 ||dadatuwz.com^
-||dadde.cn^
 ||dadi.technology^
 ||dadispapi.gmarket.co.kr^
 ||dadjia.com^
@@ -35280,6 +35279,7 @@
 ||fsfptzxqdvvnze.com^
 ||fsfxzllaw.com^
 ||fsjftgqefefds.online^
+||fsjjrbz.cn^
 ||fsjsp.com^
 ||fskamdkxhobeu.site^
 ||fsknvrmtznthn.online^
@@ -48274,6 +48274,7 @@
 ||keenriver.me^
 ||keentiedknives.com^
 ||keenyarn.com^
+||keepassxc.cn^
 ||keepinfit.net^
 ||keet1liod.com^
 ||keetsea5o2na8lwia4ccbwsug1e.com^
@@ -67162,7 +67163,6 @@
 ||pecorafougue.com^
 ||pectinweskits.com^
 ||pectosealvia.click^
-||peculiar93.top^
 ||peculiargentleman.com^
 ||peculiaritieswatcher.com^
 ||pedaldudes.com^
@@ -77534,7 +77534,6 @@
 ||sentencegenerate.com^
 ||sentientfog.com^
 ||sentiment.icis.com^
-||sentiment39.top^
 ||sentimentalhind.com^
 ||sentimentalrailing.com^
 ||sentimentbuttertrapped.com^
