@@ -2,15 +2,15 @@
 ! Title: Merged China · HaGeZi Normal(中国子集) + anti-AD + AWAvenue (国内专用)
 ! Description: 国内专用版：只保留针对中国互联网的规则。HaGeZi Normal 仅取 .cn 域与命中中国域名清单的部分，海外长尾全部丢弃；再与 anti-AD、AWAvenue 合并。
 ! Syntax: AdBlock / AdGuard
-! Generated: 2026-12-20 20:51:48 UTC+8
-! Rules: 107086
-! HaGeZi: 原始 179409 条 → 保留中国相关 6510 条
+! Generated: 2026-12-21 05:54:57 UTC+8
+! Rules: 107085
+! HaGeZi: 原始 179507 条 → 保留中国相关 6510 条
 ! China baseline: felixonmars/dnsmasq-china-list + Loyalsoldier direct-list
 ! Sources:
 !   - HaGeZi Multi NORMAL: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/multi.txt
 !   - anti-AD: https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-adguard.txt
 !   - AWAvenue Ads Rule: https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt
-! Removed: 跨源重复 2891 条 · 父域覆盖 582 条 · 例外死规则 4 条 · 通配冗余 2 条
+! Removed: 跨源重复 2890 条 · 父域覆盖 584 条 · 例外死规则 4 条 · 通配冗余 2 条
 !------------------------------------------------------------
 ||0.myikas.com^
 ||0.net.easyjet.com^
@@ -32764,7 +32764,6 @@
 ||excitinginformscarrot.com^
 ||excitingtub.com^
 ||exclamalcyon.com^
-||exclamatory77.top^
 ||exclkplat.com^
 ||exclusiveclicks.com^
 ||exclusivelyconsume.com^
