@@ -2,9 +2,9 @@
 ! Title: Merged China · HaGeZi Normal(中国子集) + anti-AD + AWAvenue (国内专用)
 ! Description: 国内专用版：只保留针对中国互联网的规则。HaGeZi Normal 仅取 .cn 域与命中中国域名清单的部分，海外长尾全部丢弃；再与 anti-AD、AWAvenue 合并。
 ! Syntax: AdBlock / AdGuard
-! Generated: 2026-12-20 05:40:28 UTC+8
-! Rules: 107059
-! HaGeZi: 原始 178129 条 → 保留中国相关 6482 条
+! Generated: 2026-12-20 13:38:35 UTC+8
+! Rules: 107058
+! HaGeZi: 原始 178230 条 → 保留中国相关 6481 条
 ! China baseline: felixonmars/dnsmasq-china-list + Loyalsoldier direct-list
 ! Sources:
 !   - HaGeZi Multi NORMAL: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/multi.txt
@@ -10651,7 +10651,6 @@
 ||app-test.utlob.com^
 ||app-uat.latrobehealth.com.au^
 ||app-uat.navyhealth.com.au^
-||app-wpsh.cn^
 ||app.1112.com^
 ||app.12thman.com^
 ||app.12thmanfoundation.com^
@@ -45993,7 +45992,6 @@
 ||iuqtmoblgqkgq.site^
 ||iursfmecmatxp.site^
 ||iuryhk.soccer.com^
-||iusj.top^
 ||iutlrtovfnlbj.online^
 ||iutr.uozwys.top^
 ||iuuff.com^
@@ -63571,6 +63569,7 @@
 ||nr-data.net^
 ||nr-data.noelleeming.co.nz^
 ||nr-js.imaios.com^
+||nr.mi.com^
 ||nr.noelleeming.co.nz^
 ||nr.static.mmcdn.com^
 ||nr2lzi2bi.com^
