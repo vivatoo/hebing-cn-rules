@@ -2,15 +2,15 @@
 ! Title: Merged China · HaGeZi Normal(中国子集) + anti-AD + AWAvenue (国内专用)
 ! Description: 国内专用版：只保留针对中国互联网的规则。HaGeZi Normal 仅取 .cn 域与命中中国域名清单的部分，海外长尾全部丢弃；再与 anti-AD、AWAvenue 合并。
 ! Syntax: AdBlock / AdGuard
-! Generated: 2026-12-21 05:54:57 UTC+8
-! Rules: 107085
-! HaGeZi: 原始 179507 条 → 保留中国相关 6510 条
+! Generated: 2026-12-21 14:18:06 UTC+8
+! Rules: 107081
+! HaGeZi: 原始 179585 条 → 保留中国相关 6505 条
 ! China baseline: felixonmars/dnsmasq-china-list + Loyalsoldier direct-list
 ! Sources:
 !   - HaGeZi Multi NORMAL: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/multi.txt
 !   - anti-AD: https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-adguard.txt
 !   - AWAvenue Ads Rule: https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt
-! Removed: 跨源重复 2890 条 · 父域覆盖 584 条 · 例外死规则 4 条 · 通配冗余 2 条
+! Removed: 跨源重复 2890 条 · 父域覆盖 583 条 · 例外死规则 4 条 · 通配冗余 2 条
 !------------------------------------------------------------
 ||0.myikas.com^
 ||0.net.easyjet.com^
@@ -23163,7 +23163,6 @@
 ||d0f9347881.com^
 ||d0i5db8gp.com^
 ||d0main.ru^
-||d0rf0.top^
 ||d1.1ppt.com^
 ||d1.3158.cn^
 ||d1.5h.com^
@@ -34195,6 +34194,7 @@
 ||finewe.ljqnbiogjp.com^
 ||finewedcaserns.com^
 ||finfishamyelia.com^
+||fingahvf.top^
 ||fingentxystus.shop^
 ||finger-info.net^
 ||fingercough.xyz^
@@ -38365,7 +38365,6 @@
 ||goclicknext.com^
 ||gocmmwiotoiwp.online^
 ||gocuxy.baycrews.jp^
-||gocye.com^
 ||god.vsee.me^
 ||goddedkrater.com^
 ||godev.steps.me^
@@ -39566,7 +39565,6 @@
 ||h66niuy6.xyz^
 ||h6dc4eiwjf.com^
 ||h6fh0e4hg.com^
-||h6fxt.top^
 ||h6n6i7v98.com^
 ||h702886htm.com^
 ||h74v6kerf.com^
@@ -71971,7 +71969,6 @@
 ||qq.guansenff.cn^
 ||qq.hixili.top^
 ||qq167.com^
-||qq2tdd0xx.com^
 ||qq4g.cn^
 ||qq61.com^
 ||qq937.com^
@@ -105361,7 +105358,6 @@
 ||yxshiybpbfpbi.site^
 ||yxslciizhhers.website^
 ||yxtmums.com^
-||yxwg21lyyn.com^
 ||yxwjlwthdrxb.com^
 ||yxwwyxmpowqnm.space^
 ||yxxuyo.nintendo.co.za^
