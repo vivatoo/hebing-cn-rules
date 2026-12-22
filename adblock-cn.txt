@@ -2,15 +2,15 @@
 ! Title: Merged China · HaGeZi Normal(中国子集) + anti-AD + AWAvenue (国内专用)
 ! Description: 国内专用版：只保留针对中国互联网的规则。HaGeZi Normal 仅取 .cn 域与命中中国域名清单的部分，海外长尾全部丢弃；再与 anti-AD、AWAvenue 合并。
 ! Syntax: AdBlock / AdGuard
-! Generated: 2026-12-22 08:59:48 UTC+8
-! Rules: 107401
-! HaGeZi: 原始 196825 条 → 保留中国相关 7072 条
+! Generated: 2026-12-22 22:37:18 UTC+8
+! Rules: 107400
+! HaGeZi: 原始 197017 条 → 保留中国相关 7072 条
 ! China baseline: felixonmars/dnsmasq-china-list + Loyalsoldier direct-list
 ! Sources:
 !   - HaGeZi Multi NORMAL: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/multi.txt
 !   - anti-AD: https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-adguard.txt
 !   - AWAvenue Ads Rule: https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt
-! Removed: 跨源重复 3094 条 · 父域覆盖 626 条 · 例外死规则 4 条 · 通配冗余 2 条
+! Removed: 跨源重复 3095 条 · 父域覆盖 626 条 · 例外死规则 4 条 · 通配冗余 2 条
 !------------------------------------------------------------
 ||0.myikas.com^
 ||0.net.easyjet.com^
@@ -536,6 +536,7 @@
 ||186494d0e1.com^
 ||18651885bc.com^
 ||188api.com^
+||18922v271n2.top^
 ||189zj.cn^
 ||18aa7dae85.com^
 ||18cc51d1fb.com^
@@ -2188,7 +2189,6 @@
 ||71.am^
 ||7116966.com^
 ||711983.com^
-||71351.top^
 ||7136e19c50.com^
 ||7142f2be39.com^
 ||716703.com^
@@ -17206,7 +17206,6 @@
 ||bykamfod.com^
 ||bykwtf.victoriassecret.ae^
 ||bylawskilnman.click^
-||bylawssin.top^
 ||bylfpciqzmxho.site^
 ||bylmfilfswasy.website^
 ||byntfingkclsq.space^
@@ -24360,7 +24359,6 @@
 ||d9leupuz17y6i.cloudfront.net^
 ||d9qjkk0othy76.cloudfront.net^
 ||d9r4lqt28t1fm.cloudfront.net^
-||d9vfhy.top^
 ||d9w.fl1c.com^
 ||d9yk47of1efyy.cloudfront.net^
 ||d9zkof.com^
@@ -48550,6 +48548,7 @@
 ||kallerupstone.viessmann.dk^
 ||kalsnyivgripw.site^
 ||kalstats.kaltura.com^
+||kalverunomira.top^
 ||kalwub.mizuho-re.co.jp^
 ||kalysisdreep.com^
 ||kalzyyfjnczfi.online^
