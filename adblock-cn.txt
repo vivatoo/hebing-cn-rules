@@ -2,9 +2,9 @@
 ! Title: Merged China · HaGeZi Normal(中国子集) + anti-AD + AWAvenue (国内专用)
 ! Description: 国内专用版：只保留针对中国互联网的规则。HaGeZi Normal 仅取 .cn 域与命中中国域名清单的部分，海外长尾全部丢弃；再与 anti-AD、AWAvenue 合并。
 ! Syntax: AdBlock / AdGuard
-! Generated: 2026-12-23 22:19:54 UTC+8
-! Rules: 108362
-! HaGeZi: 原始 197007 条 → 保留中国相关 7065 条
+! Generated: 2026-12-24 07:30:15 UTC+8
+! Rules: 108341
+! HaGeZi: 原始 197136 条 → 保留中国相关 7044 条
 ! China baseline: felixonmars/dnsmasq-china-list + Loyalsoldier direct-list
 ! Sources:
 !   - HaGeZi Multi NORMAL: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/multi.txt
@@ -14550,17 +14550,13 @@
 ||bestcontentaccess.top^
 ||bestcontentcompany.top^
 ||bestcontentcost.top^
-||bestcontentfacility.top^
 ||bestcontentfare.top^
 ||bestcontentfood.top^
 ||bestcontentfund.top^
 ||bestcontentindustry.top^
 ||bestcontentitem.top^
-||bestcontentjob.top^
 ||bestcontentnetwork.top^
 ||bestcontentoperation.top^
-||bestcontentplan.top^
-||bestcontentprogram.top^
 ||bestcontentproject.top^
 ||bestcontentprovider.top^
 ||bestcontentservice.top^
@@ -18452,7 +18448,6 @@
 ||cdn.007moms.com^
 ||cdn.0i-i0.com^
 ||cdn.5bong.com^
-||cdn.7nsc.cn^
 ||cdn.810236.com^
 ||cdn.9gtb.com^
 ||cdn.ad.page^
@@ -18929,7 +18924,6 @@
 ||changmaoxinjzo.com^
 ||changshuyue.top^
 ||changyan.sohu.com^
-||changyi21.cn^
 ||channel-analysis-js.gmw.cn^
 ||channel.cummins.com^
 ||channel.informaengage.com^
@@ -36403,7 +36397,6 @@
 ||fzqjvw.oakandluna.com^
 ||fzsibfirjxbto.website^
 ||fzsiogoewtktx.site^
-||fztmn.top^
 ||fzu4.bysidecar.com^
 ||fzvcvguzxfxkv.online^
 ||fzvmcqhg.com^
@@ -37464,7 +37457,6 @@
 ||gewxrcuetanau.site^
 ||gewyatwnspcoe.online^
 ||gexdrbaeokoxr.website^
-||gexq.cn^
 ||geygin.bonprix.ch^
 ||geystikigonia.openapp.link^
 ||gez.io^
@@ -37960,7 +37952,6 @@
 ||glkwxusceaxxe.com^
 ||gllogiubisccs.website^
 ||gllyiehduouct.site^
-||glmedical.cn^
 ||glmkvgkuuayau.online^
 ||glnvdc.cn^
 ||global-ad-extranet-pri-azams.alb.xiaomi.com^
@@ -39415,7 +39406,6 @@
 ||grzhwl.adiamor.com^
 ||grzjoribntqek.site^
 ||grzrttparohgrl.com^
-||gs.joistshidling.top^
 ||gs307.com^
 ||gsaetcrojmuba.site^
 ||gsasolutionssecure.gsa.gov^
@@ -41415,6 +41405,7 @@
 ||hlgmrrzoeayw.com^
 ||hlhyzh.fann.cz^
 ||hlinit.com^
+||hljbys.org.cn^
 ||hljdjkifipczx.online^
 ||hljpdsdiwxodt.site^
 ||hlkxszaebgugp.space^
@@ -41576,7 +41567,6 @@
 ||hnytrd.ssfshop.com^
 ||hnzjwtcajadzi.space^
 ||hnzxelrflqgjp.online^
-||ho521.cn^
 ||hoanxhazxowrv.site^
 ||hobres.xyz^
 ||hobxlluzuvifk.website^
@@ -42170,6 +42160,7 @@
 ||huatuo.qq.com^
 ||huatuo.weiyun.com^
 ||huavdntfzhprm.online^
+||huaweicloudapis.com^
 ||huaxiang.eastmoney.com^
 ||huayiav.cn^
 ||hub.com.pl^
@@ -43240,7 +43231,6 @@
 ||ihc.cellmarque.com^
 ||ihcamp.ybtour.co.kr^
 ||ihcjfeclbdzde.site^
-||ihclam.cn^
 ||ihcrqa.sonnenklar.tv^
 ||ihculppauwbhc.online^
 ||ihdoizseyjnzi.site^
@@ -44528,6 +44518,7 @@
 ||indoeasia.edm.globalsources.com^
 ||indofad.com^
 ||indoleads.com^
+||indolive.top^
 ||indony.xyz^
 ||indooritalian.com^
 ||indpcr1.com^
@@ -46731,7 +46722,6 @@
 ||izegag.shop24direct.de^
 ||izfmabddupcbd.space^
 ||izfogaydloceo.site^
-||izgk.top^
 ||izgmdbosiimxs.site^
 ||izhd.top^
 ||izhenvejbgnqc.online^
@@ -48319,7 +48309,6 @@
 ||jsfuz.com^
 ||jsgo979.com^
 ||jsgvuduhprrzf.space^
-||jshbbs.cn^
 ||jshkyh.29cm.co.kr^
 ||jshmagjalnjcn.site^
 ||jshonghuadq.com^
@@ -60208,7 +60197,6 @@
 ||mg.games.sina.com.cn^
 ||mg.mistrasgroup.com^
 ||mg09.zhaopin.com^
-||mg1wpq.top^
 ||mg2connext.com^
 ||mgaljegszno.com^
 ||mgatwcupcsojs.space^
@@ -62604,7 +62592,6 @@
 ||n4qrsf6x88.com^
 ||n4sredirect.com^
 ||n5725.com^
-||n5hba2cfva.top^
 ||n5ku61z6km.com^
 ||n6579.com^
 ||n69.com^
@@ -74682,7 +74669,6 @@
 ||replaceroute.com^
 ||replantable.com^
 ||replaybird.com^
-||replevysquab.top^
 ||reply.osv.com^
 ||replyhawinvest.com^
 ||reporo.net^
@@ -78082,7 +78068,6 @@
 ||scjlpq.navitime.co.jp^
 ||scjpqut.cn^
 ||scjylqtrugste.space^
-||sckexing.cn^
 ||sckolyzbykufh.website^
 ||sckvhnlffrweb.site^
 ||sckxppzdm.com^
@@ -79900,7 +79885,6 @@
 ||shrimpinvestigation.com^
 ||shrineresorthighjack.com^
 ||shrinkearn.com^
-||shrobotics.cn^
 ||shroughtened.com^
 ||shrtfly.com^
 ||shrubsconfused.com^
@@ -88216,7 +88200,6 @@
 ||surfingbird.ru^
 ||surfshark.events^
 ||surftogether.net^
-||surgeon38.top^
 ||suriwl.petsmart.com^
 ||surlymotley.com^
 ||surmiseloudlydriving.com^
@@ -94608,7 +94591,6 @@
 ||transparenciacanaa.com.br^
 ||transplant.care.uhssa.com^
 ||transplant.universityhealth.com^
-||transplantation.org.cn^
 ||transportation.external.conduent.com^
 ||transportation.external.xerox.com^
 ||transportationthou.com^
@@ -98801,7 +98783,6 @@
 ||vawbpazgcyqhr.website^
 ||vawonybnkgclb.site^
 ||vaxjhqfaahmgt.site^
-||vayv.top^
 ||vazijiavfyebf.site^
 ||vazulp.graniph.com^
 ||vazxcosicx.in^
@@ -99817,7 +99798,6 @@
 ||vmwoxqroobncg.online^
 ||vmxneqttwxhcv.site^
 ||vmyhrogasgxkq.online^
-||vmyv.cn^
 ||vmzcglwh.com^
 ||vmzqqmlpwwmazjnio.com^
 ||vmzqwz.cn^
@@ -103310,6 +103290,7 @@
 ||www-sadobe.anabuki.co.jp^
 ||www-smt.daiichisankyo-hc.co.jp^
 ||www-wps.org.cn^
+||www.gexq.cn^
 ||www.lm.cccab.club^
 ||www.umiwi.com^
 ||www.xingpingmaoyi.cn^
@@ -104776,7 +104757,6 @@
 ||xtyzguokjiibqd.com^
 ||xtzospfaecgup.site^
 ||xtzxmy.com^
-||xu.revengemangi.top^
 ||xu919zz2i.com^
 ||xuaildchpomncg.com^
 ||xuajhybskerxo.space^
@@ -107141,7 +107121,6 @@
 ||zgegvpswvuaec.site^
 ||zgeudikcnrlho.space^
 ||zggphctvgvisx.site^
-||zggxkj.com.cn^
 ||zghs.net.cn^
 ||zgiathyzfhtyg.space^
 ||zgijtonvzgadk.online^
