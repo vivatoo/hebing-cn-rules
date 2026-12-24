@@ -2,15 +2,15 @@
 ! Title: Merged China · HaGeZi Normal(中国子集) + anti-AD + AWAvenue (国内专用)
 ! Description: 国内专用版：只保留针对中国互联网的规则。HaGeZi Normal 仅取 .cn 域与命中中国域名清单的部分，海外长尾全部丢弃；再与 anti-AD、AWAvenue 合并。
 ! Syntax: AdBlock / AdGuard
-! Generated: 2026-12-24 14:43:06 UTC+8
-! Rules: 108341
-! HaGeZi: 原始 197136 条 → 保留中国相关 7044 条
+! Generated: 2026-12-24 22:24:20 UTC+8
+! Rules: 108350
+! HaGeZi: 原始 197705 条 → 保留中国相关 7051 条
 ! China baseline: felixonmars/dnsmasq-china-list + Loyalsoldier direct-list
 ! Sources:
 !   - HaGeZi Multi NORMAL: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/multi.txt
 !   - anti-AD: https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-adguard.txt
 !   - AWAvenue Ads Rule: https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt
-! Removed: 跨源重复 3102 条 · 父域覆盖 626 条 · 例外死规则 4 条 · 通配冗余 2 条
+! Removed: 跨源重复 3098 条 · 父域覆盖 628 条 · 例外死规则 4 条 · 通配冗余 2 条
 !------------------------------------------------------------
 ||0.myikas.com^
 ||0.net.easyjet.com^
@@ -6973,6 +6973,7 @@
 ||ads.data.pplive.com^
 ||ads.daydaycook.com.cn^
 ||ads.deepzero.com^
+||ads.didiglobal.com^
 ||ads.dixcom.com^
 ||ads.doit.com.cn^
 ||ads.dvworld.com.tw^
@@ -7215,6 +7216,7 @@
 ||adshows.21cn.com^
 ||adsiduous.com^
 ||adsight.nl^
+||adsimg.kompas.com.0d0007d9.cdnhwc8.cn^
 ||adsin.zhangyoubao.com^
 ||adsinstant.com^
 ||adsinteractive-794b.kxcdn.com^
@@ -10427,6 +10429,7 @@
 ||api-bos.hismarttv.com^
 ||api-cloudfalcon.hismarttv.com^
 ||api-cn.cdo.heytapmobi.com^
+||api-collect.yunjuhe.cn^
 ||api-data-collection.insta360.cn^
 ||api-deal.kechenggezi.com^
 ||api-dynhost.hismarttv.com^
@@ -21915,7 +21918,6 @@
 ||countly.haimawan.com^
 ||countly.jspp.com^
 ||countly.mail.163.com^
-||countly.ulanzistudio.com^
 ||countnow.de^
 ||counto.de^
 ||countok.de^
@@ -34525,6 +34527,7 @@
 ||findandate.com^
 ||findapi.micloud.xiaomi.net^
 ||findbetterresults.com^
+||findbigname.cn^
 ||findcalculator.com^
 ||findcompere.com^
 ||findcouponspromos.com^
@@ -42122,6 +42125,7 @@
 ||httpdns.music.163.com^
 ||httpdns.n.netease.com^
 ||httpdns.ocloud.oppomobile.com^
+||httpdns.platform.dbankcloud.cn^
 ||httpdns.platform.dbankcloud.com^
 ||httpdns.pro^
 ||httpdns.push.oppomobile.com^
@@ -47578,7 +47582,6 @@
 ||jkanime.net.iberostar.com^
 ||jkanlrbtusoao.site^
 ||jkc0idkv.xyz^
-||jkca.top^
 ||jkecnhkkvabir.space^
 ||jkfelwddet.com^
 ||jkfsernucmedm.site^
@@ -50481,7 +50484,6 @@
 ||kxpkzbjpmkpoq.site^
 ||kxrpfwsafwecb.space^
 ||kxrquxwodfcne.space^
-||kxsu.cn^
 ||kxtqgp.mistermenuiserie.com^
 ||kxtsxpdqpksaw.online^
 ||kxtszslwanvgl.site^
@@ -58325,6 +58327,7 @@
 ||mediarithmics.com^
 ||mediasama.com^
 ||mediasolutions.netinsight.net^
+||mediastreamvora.top^
 ||mediatarget.com^
 ||mediatescarf.com^
 ||mediative.ca^
@@ -60881,6 +60884,7 @@
 ||mlobzaakifapu.website^
 ||mlog.aipai.com^
 ||mlog.bigda.com^
+||mlog.dianping.com^
 ||mlog.m1905.cn^
 ||mlog.search.xiaomi.net^
 ||mlog.wangsu.com^
@@ -67618,6 +67622,7 @@
 ||pacontainer.s3.amazonaws.com^
 ||pacvrvuworosd.website^
 ||pad.zhywyl.cn^
+||paddlewaver.com^
 ||paddleweekendnudge.com^
 ||padgntohmxigt.site^
 ||padgzdbyelrca.online^
@@ -72770,6 +72775,7 @@
 ||qpb.sohu.com^
 ||qpb0.sohu.com^
 ||qpb1.sohu.com^
+||qpb1.sohu.com.cname209.yjs-cdn.com^
 ||qpbiyued.com^
 ||qpc4.visilab.ch^
 ||qpcnbzqpzckag.space^
@@ -97000,6 +97006,7 @@
 ||uni.okane-reco-plus.com^
 ||uni69.top^
 ||uni7.uniplaces.com^
+||uniad.dcloud.net.cn^
 ||uniblehijinks.com^
 ||uniblepodgier.com^
 ||unibots.in^
@@ -103291,8 +103298,11 @@
 ||www-smt.daiichisankyo-hc.co.jp^
 ||www-wps.org.cn^
 ||www.gexq.cn^
+||www.kxsu.cn^
 ||www.lm.cccab.club^
+||www.sxk9m8x.cn^
 ||www.umiwi.com^
+||www.vmyv.cn^
 ||www.xingpingmaoyi.cn^
 ||www1.cynergysolutions.net^
 ||www1.discountautomirrors.com^
@@ -103983,7 +103993,6 @@
 ||xhijvczo.com^
 ||xhit.com^
 ||xhjvmqkfftkys.com^
-||xhku.top^
 ||xhkvff.cn^
 ||xhmewlkjkvump.online^
 ||xhnouqnhyhohr.online^
