@@ -2,15 +2,15 @@
 ! Title: Merged China · HaGeZi Normal(中国子集) + anti-AD + AWAvenue (国内专用)
 ! Description: 国内专用版：只保留针对中国互联网的规则。HaGeZi Normal 仅取 .cn 域与命中中国域名清单的部分，海外长尾全部丢弃；再与 anti-AD、AWAvenue 合并。
 ! Syntax: AdBlock / AdGuard
-! Generated: 2026-12-24 22:24:20 UTC+8
-! Rules: 108350
-! HaGeZi: 原始 197705 条 → 保留中国相关 7051 条
+! Generated: 2026-12-25 07:14:31 UTC+8
+! Rules: 108356
+! HaGeZi: 原始 198106 条 → 保留中国相关 7066 条
 ! China baseline: felixonmars/dnsmasq-china-list + Loyalsoldier direct-list
 ! Sources:
-!   - HaGeZi Multi NORMAL: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/multi.txt
-!   - anti-AD: https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-adguard.txt
+!   - HaGeZi Multi NORMAL: https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/multi.txt
+!   - anti-AD: https://anti-ad.net/adguard.txt
 !   - AWAvenue Ads Rule: https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt
-! Removed: 跨源重复 3098 条 · 父域覆盖 628 条 · 例外死规则 4 条 · 通配冗余 2 条
+! Removed: 跨源重复 3099 条 · 父域覆盖 636 条 · 例外死规则 4 条 · 通配冗余 2 条
 !------------------------------------------------------------
 ||0.myikas.com^
 ||0.net.easyjet.com^
@@ -745,6 +745,7 @@
 ||1ts17.top^
 ||1ts18.top^
 ||1ts19.top^
+||1ts20.top^
 ||1ts21.top^
 ||1ts24.top^
 ||1ttxjgo7fd.com^
@@ -5649,6 +5650,7 @@
 ||ad.dedecms.com^
 ||ad.dev.360.cn^
 ||ad.docer.wps.cn^
+||ad.doit.com.cn^
 ||ad.dokrmob.com^
 ||ad.doubanio.com^
 ||ad.dqwjzm.com^
@@ -7113,6 +7115,7 @@
 ||adsafeprotected.com^
 ||adsafety.net^
 ||adsage.cn^
+||adsaide.cn^
 ||adsales.snidigital.com^
 ||adsame.com^
 ||adsame1.cnr.cn^
@@ -7681,6 +7684,7 @@
 ||adx.ws^
 ||adx.xiaodutv.com^
 ||adx.yayaad.com^
+||adx.yhcplatform.com^
 ||adx1.com^
 ||adx1js.s3.amazonaws.com^
 ||adx3.iq39.com^
@@ -8752,6 +8756,7 @@
 ||ali-p2p.pull.yximgs.com^
 ||ali-pro-origin-pull.kwai.net.iberostar.com^
 ||ali-pro-pull.kwai.net.iberostar.com^
+||ali-vg-track.algogear.com^
 ||ali-web-player-tracker.biliapi.net^
 ||ali2.a.yximgs.com^
 ||ali8.alinea.fr^
@@ -8786,6 +8791,7 @@
 ||alipaylog.com^
 ||alipromo.com^
 ||aliptaegivers.com^
+||alisg-agg-track.algogear.com^
 ||alistatic.cn^
 ||alitems.co^
 ||alitems.com^
@@ -10536,6 +10542,7 @@
 ||api.goulegu.com^
 ||api.gzxiongwa.cn^
 ||api.h4game.net^
+||api.haobird.site^
 ||api.hdtv.letv.com^
 ||api.hybrid.xiaomi.com^
 ||api.hzsanjiaomao.com^
@@ -21998,7 +22005,6 @@
 ||cp.jz5u.net^
 ||cp.official-coupons.com^
 ||cp.official-deals.co.uk^
-||cp.oupeng.com^
 ||cp.phiilu.com^
 ||cp.qbaobei.com^
 ||cp.rootielearning.com^
@@ -26701,7 +26707,6 @@
 ||dignecashews.com^
 ||dignow.org^
 ||digreality.com^
-||dihg.top^
 ||dihutyaiafuhr.cloudfront.net^
 ||dii.bankaust.com.au^
 ||dii1.bitiba.be^
@@ -30025,6 +30030,7 @@
 ||eagleblossom.com^
 ||eaglequartz.pro^
 ||eaglewarfareconclusions.com^
+||eaglex-ads-api.iredwhale.com^
 ||eagllwin.com^
 ||eagpjxclaynjx.site^
 ||eagqqoapkodhy.online^
@@ -34723,6 +34729,7 @@
 ||fjzhsrsaxusof.online^
 ||fjzimaoqu.cn^
 ||fjznbiytdwazp.site^
+||fk-track.algogear.com^
 ||fk0hwmdoh.com^
 ||fk8k4t55e.com^
 ||fkadzflqikzui.space^
@@ -35941,6 +35948,7 @@
 ||fszelmalzhjn.com^
 ||ft.groc.press^
 ||ft114i56v.com^
+||ft8e.top^
 ||ftaysn.meinekette.de^
 ||ftblltrck.com^
 ||ftbpro.com^
@@ -36918,6 +36926,7 @@
 ||gcpafttmstljb.website^
 ||gcpcvtdsdztbz.website^
 ||gcpczbniuuuoo.site^
+||gcpnl-track.algogear.com^
 ||gcprivacy.com^
 ||gcqsidgeipqtr.online^
 ||gcrvzjxhgaeed.website^
@@ -44068,7 +44077,6 @@
 ||imeto.site^
 ||imetrix.it^
 ||imfuuvpqartcd.space^
-||img-ad.oupeng.com^
 ||img-bss.csdn.net^
 ||img-c.heytapimage.com^
 ||img-dsp.oss-cn-beijing.aliyuncs.com^
@@ -46087,7 +46095,6 @@
 ||ipncbqbnuwtol.site^
 ||ipndulsempjgb.bid^
 ||ipnoid.com^
-||ipnx.top^
 ||iporallfnlarv.website^
 ||ipouucslkqmra.site^
 ||ippfoijrjhplp.site^
@@ -50107,7 +50114,6 @@
 ||krnlmvywedfst.site^
 ||krntflqg.com^
 ||kromeiciness.com^
-||kronikawejsciowa.top^
 ||krookiqvocnolk.com^
 ||kropka.onet.pl^
 ||krpano.org^
@@ -58327,7 +58333,6 @@
 ||mediarithmics.com^
 ||mediasama.com^
 ||mediasolutions.netinsight.net^
-||mediastreamvora.top^
 ||mediatarget.com^
 ||mediatescarf.com^
 ||mediative.ca^
@@ -61094,6 +61099,7 @@
 ||mobadme.jp^
 ||mobads-logs.baidu.cn^
 ||mobads-logs.baidu.com^
+||mobads-logs.e.shifen.com^
 ||mobads-pre-config.cdn.bcebos.com^
 ||mobads.baidu.cn^
 ||mobads.baidu.com^
@@ -66401,6 +66407,7 @@
 ||open.trakks.com^
 ||open.uzitapp.com^
 ||open.wynk.in^
+||openai-ads.tec-do.cn^
 ||openai.qualtrics.com^
 ||openapi-news.meizu.com^
 ||openapi.vip.ptqy.gitv.tv^
@@ -67009,6 +67016,7 @@
 ||ounwut.thehappyplanner.com^
 ||oupai.cc^
 ||oupcqqltw.com^
+||oupeng.com^
 ||ouphouch.com^
 ||oupskkyjgryib.site^
 ||ouptvhdqi.com^
@@ -71851,7 +71859,6 @@
 ||pwhmgusjxfhgc.space^
 ||pwhpthqmszhkm.site^
 ||pwhrweqahetld.online^
-||pwia.top^
 ||pwiiojtkfpdf.com^
 ||pwjfuxffzbdxo.website^
 ||pwmctl.com^
@@ -86133,7 +86140,6 @@
 ||startrekk.flaconi.fr^
 ||startrekk.flaconi.pl^
 ||startsflow.com^
-||startup.oupeng.com^
 ||startwebpromo.com^
 ||starvationcalibergrid.com^
 ||starwave.com^
@@ -93486,6 +93492,7 @@
 ||track.readdsp.com^
 ||track.reservationcounter.com^
 ||track.rheinpfalz.de^
+||track.ricefruit.cn^
 ||track.robee.tech^
 ||track.roomster.com^
 ||track.rundschau-online.de^
@@ -93499,6 +93506,7 @@
 ||track.solutions.ostechnology.co.jp^
 ||track.solventum.com^
 ||track.span-smt.jp^
+||track.spin-view.com^
 ||track.spothero.com^
 ||track.strife.com^
 ||track.sunmedia.tv^
@@ -95595,7 +95603,6 @@
 ||tuqwuqqxflqxa.online^
 ||tur-tur-key.com^
 ||turbaninfectedexterior.com^
-||turbo2sdk-push.oupeng.com^
 ||turboadv.com^
 ||turbocap.net^
 ||turboeagle.co^
@@ -98448,7 +98455,6 @@
 ||uzaueismolamb.space^
 ||uzbcqefcfints.space^
 ||uzbenafwjkskb.space^
-||uzct.top^
 ||uzcweilmwjebx.site^
 ||uzd1.madeindesign.com^
 ||uzdzxjgxitzwa.space^
@@ -99165,6 +99171,7 @@
 ||vfvcxv.naturhaeuschen.de^
 ||vfwektumalyop.com^
 ||vfyz2jncwu.com^
+||vg-track.algogear.com^
 ||vg247-uk.vg247.com^
 ||vg3z87oecg.com^
 ||vgavzy.spierandmackay.com^
@@ -103303,7 +103310,6 @@
 ||www.sxk9m8x.cn^
 ||www.umiwi.com^
 ||www.vmyv.cn^
-||www.xingpingmaoyi.cn^
 ||www1.cynergysolutions.net^
 ||www1.discountautomirrors.com^
 ||www1.elecfans.com^
@@ -104135,6 +104141,7 @@
 ||xinghao89.com^
 ||xingkead.com^
 ||xingmengxia.cn^
+||xingpingmaoyi.cn^
 ||xingtai0.com^
 ||xingtu.net^
 ||xingzuomeixue.com^
@@ -106024,6 +106031,7 @@
 ||yolo.philipbjorge.com^
 ||yolopander.top^
 ||yomeno.xyz^
+||yomob.com^
 ||yomob.com.cn^
 ||yomztumz.com^
 ||yonderformerly.com^
@@ -106268,7 +106276,6 @@
 ||yrpqcagmtosox.site^
 ||yrqbrggiwhkyw.website^
 ||yrqhbrxs.com^
-||yrqwnc.cn^
 ||yrrnadvdbvdow.space^
 ||yrrudp.inven.co.kr^
 ||yrsgvtfoigiii.online^
@@ -106435,7 +106442,6 @@
 ||yuvgqzqyryszd.website^
 ||yuvzqykxovtsg.website^
 ||yuwbmzjqimdmn.space^
-||yuwm.top^
 ||yuwpcczbgmolj.com^
 ||yuwseujcjavak.space^
 ||yuwtlkeagkqi.com^
