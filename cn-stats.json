@@ -1,14 +1,14 @@
 {
-  "generated": "2026-12-25 07:14:31 UTC+8",
+  "generated": "2026-12-25 14:57:03 UTC+8",
   "profile": "cn",
   "sources": [
     {
       "name": "HaGeZi Multi NORMAL",
-      "url": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/multi.txt"
+      "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/multi.txt"
     },
     {
       "name": "anti-AD",
-      "url": "https://anti-ad.net/adguard.txt"
+      "url": "https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-adguard.txt"
     },
     {
       "name": "AWAvenue Ads Rule",
