@@ -2,15 +2,15 @@
 ! Title: Merged China · HaGeZi Normal(中国子集) + anti-AD + AWAvenue (国内专用)
 ! Description: 国内专用版：只保留针对中国互联网的规则。HaGeZi Normal 仅取 .cn 域与命中中国域名清单的部分，海外长尾全部丢弃；再与 anti-AD、AWAvenue 合并。
 ! Syntax: AdBlock / AdGuard
-! Generated: 2026-12-25 14:57:03 UTC+8
-! Rules: 108356
-! HaGeZi: 原始 198106 条 → 保留中国相关 7066 条
+! Generated: 2026-12-26 02:59:55 UTC+8
+! Rules: 108345
+! HaGeZi: 原始 198224 条 → 保留中国相关 7048 条
 ! China baseline: felixonmars/dnsmasq-china-list + Loyalsoldier direct-list
 ! Sources:
 !   - HaGeZi Multi NORMAL: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/multi.txt
 !   - anti-AD: https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-adguard.txt
 !   - AWAvenue Ads Rule: https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt
-! Removed: 跨源重复 3099 条 · 父域覆盖 636 条 · 例外死规则 4 条 · 通配冗余 2 条
+! Removed: 跨源重复 3095 条 · 父域覆盖 633 条 · 例外死规则 4 条 · 通配冗余 2 条
 !------------------------------------------------------------
 ||0.myikas.com^
 ||0.net.easyjet.com^
@@ -929,7 +929,6 @@
 ||25710b5d95.com^
 ||2588a5b922.com^
 ||258pcf.com^
-||258zw.com^
 ||25ix8gm8ien.sandbox.panprices.com^
 ||25ku.com^
 ||25obpfr.de^
@@ -10668,7 +10667,6 @@
 ||apm-native.redbascket.com^
 ||apm-native.xiaohongshu.com^
 ||apm-ru.yun.hihonor.com^
-||apm-sg.thefrodo.com^
 ||apm-sg.yun.hihonor.com^
 ||apm-track.xiaohongshu.com^
 ||apm.qwant.com^
@@ -17221,7 +17219,6 @@
 ||bxaclnvwqkrsy.space^
 ||bxbuvv.zeelool.com^
 ||bxcxlqiqdkkytj.com^
-||bxdo.top^
 ||bxdxhyrhc.com^
 ||bxekozqvwcqeg.space^
 ||bxexuenssx.com^
@@ -17533,6 +17530,7 @@
 ||c.ynlysg.com^
 ||c.yootui19999.com^
 ||c.zheare.com^
+||c.zlongad.com^
 ||c.zmjuan.org^
 ||c.zxyywdj.org^
 ||c0.ifengimg.com^
@@ -30297,7 +30295,6 @@
 ||ebr6v3tdw.com^
 ||ebreid.garneroarredamenti.com^
 ||ebrvjdndvkvek.space^
-||ebry.top^
 ||ebrz.top^
 ||ebsqxaj8u.com^
 ||ebtrk1.com^
@@ -32014,7 +32011,6 @@
 ||eo.3y4n.cn^
 ||eo.40ic.cn^
 ||eo.4s5n.cn^
-||eo.dongdm.cn^
 ||eo.nftqkq.cn^
 ||eo.pearlinsurance.com^
 ||eo.sdagxz.xyz^
@@ -33025,6 +33021,7 @@
 ||ewfrnd.stockmann.ru^
 ||ewftroiauuftd.site^
 ||ewfyuviawtnqv.website^
+||ewfzv.top^
 ||ewgnolruloumk.site^
 ||ewgvnexedf.com^
 ||ewhbhpsapnlhz.site^
@@ -35405,7 +35402,6 @@
 ||fovealkiters.com^
 ||fovissstejavercancun.com^
 ||fowlpwlythika.space^
-||fowq.top^
 ||foxlagoon.com^
 ||foxpush.com^
 ||foxpush.io^
@@ -38155,7 +38151,6 @@
 ||gnfqtz.smartphoto.se^
 ||gngujufaxfdls.online^
 ||gnh2.destinia.lv^
-||gnho.top^
 ||gniblagfeiewo.online^
 ||gnjmcxihuqy.com^
 ||gnklofhxljdye.online^
@@ -42548,6 +42543,7 @@
 ||hylrncjzgdtgi.site^
 ||hymmrhjrbtvqa.website^
 ||hymnxxeqbnrjy.site^
+||hymyxmr.cn^
 ||hynpvkrwdyyaj.website^
 ||hynvvtkmdvjdv.website^
 ||hynycrgzzevgb.space^
@@ -46862,7 +46858,6 @@
 ||jads.cc^
 ||jads.co^
 ||jadwidal.com^
-||jaei.top^
 ||jafgtpuvxajoj.site^
 ||jagcn.com^
 ||jaggarymuhlies.com^
@@ -47752,7 +47747,6 @@
 ||jnqahbreekala.space^
 ||jnqbkpsymoads.site^
 ||jnqrsizoofjhr.site^
-||jnqv.top^
 ||jnresgvybuzbf.site^
 ||jnswzmqfvzmfib.com^
 ||jnsz.net.cn^
@@ -70652,7 +70646,6 @@
 ||presvbvcqvttk.site^
 ||pretenceprevail.com^
 ||pretendshipmentvision.com^
-||pretension48.top^
 ||pretergante.com^
 ||pretrackings.com^
 ||pretty-fly4.com^
@@ -73512,6 +73505,7 @@
 ||r.vares.top^
 ||r.winf.site^
 ||r.wz.de^
+||r.zlongad.com^
 ||r0.mail.ru^
 ||r0.mradx.net^
 ||r01.g1c5.com^
@@ -74372,7 +74366,6 @@
 ||refpa.top^
 ||refpa393804.top^
 ||refpa4293501.top^
-||refpa47525.top^
 ||refpahrwzjlv.top^
 ||refpaikgai.top^
 ||refpakntjoyg.top^
@@ -76877,6 +76870,7 @@
 ||s.yorkregion.com^
 ||s.zixuntop.com^
 ||s.zjhoudao.com^
+||s.zlongad.com^
 ||s0-greate.net^
 ||s00hv1jp8.com^
 ||s02.bestsecret.com^
@@ -80588,7 +80582,6 @@
 ||slqcfosyuqqsj.site^
 ||slqdkguiypxzu.online^
 ||slqhoitusidsr.site^
-||slru.top^
 ||slrvvtjvdbwuf.space^
 ||slryca.meyou.jp^
 ||slthavjtoxjoi.site^
@@ -99750,7 +99743,6 @@
 ||vlrgjnzsqlxow.online^
 ||vlrivvlxtdtke.online^
 ||vlry5l4j5gbn.com^
-||vltd.top^
 ||vltlk.com^
 ||vluhbobkplsbr.site^
 ||vlvlkbqlllqeh.site^
@@ -99980,7 +99972,6 @@
 ||vpeebbq.com^
 ||vpemsb.autocasion.com^
 ||vpf4.euskaltelofertas.com^
-||vpfa.top^
 ||vpfcglnwbtrqn.space^
 ||vpfettrd.com^
 ||vpfjruhgzfjy.com^
@@ -100649,7 +100640,6 @@
 ||wafoub.graindemalice.fr^
 ||wafturebollard.com^
 ||wafvertizing.crazygames.com^
-||wafw.top^
 ||wagatihobble.click^
 ||wagerjoint.com^
 ||wagershare.com^
@@ -100720,6 +100710,7 @@
 ||waneycany.com^
 ||wanfeng1.com^
 ||wangalamascled.com^
+||wangbiaowangzhan.cn^
 ||wangdq.com^
 ||wangfenxi.com^
 ||wangheebehav.com^
@@ -106654,7 +106645,6 @@
 ||yyvvkczsfrlkn.online^
 ||yywdph.multu.pl^
 ||yywkaozqywjqux.com^
-||yywridi.cn^
 ||yyxaooxwjxofv.space^
 ||yyxjwgyzltmkf.site^
 ||yyxnoegkqkavu.space^
@@ -107508,7 +107498,6 @@
 ||zlm2.ecetech.fr^
 ||zlmfs42xvd.com^
 ||zlne800.com^
-||zlongad.com^
 ||zlp6s.pw^
 ||zlqanhqrtjair.website^
 ||zlrwxkrwslawu.online^
