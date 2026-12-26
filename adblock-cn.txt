@@ -2,15 +2,15 @@
 ! Title: Merged China · HaGeZi Normal(中国子集) + anti-AD + AWAvenue (国内专用)
 ! Description: 国内专用版：只保留针对中国互联网的规则。HaGeZi Normal 仅取 .cn 域与命中中国域名清单的部分，海外长尾全部丢弃；再与 anti-AD、AWAvenue 合并。
 ! Syntax: AdBlock / AdGuard
-! Generated: 2026-12-26 14:38:46 UTC+8
-! Rules: 109186
-! HaGeZi: 原始 198651 条 → 保留中国相关 7029 条
+! Generated: 2026-12-26 21:42:59 UTC+8
+! Rules: 109185
+! HaGeZi: 原始 199057 条 → 保留中国相关 7034 条
 ! China baseline: felixonmars/dnsmasq-china-list + Loyalsoldier direct-list
 ! Sources:
 !   - HaGeZi Multi NORMAL: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/multi.txt
 !   - anti-AD: https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-adguard.txt
 !   - AWAvenue Ads Rule: https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt
-! Removed: 跨源重复 3091 条 · 父域覆盖 640 条 · 例外死规则 4 条 · 通配冗余 2 条
+! Removed: 跨源重复 3098 条 · 父域覆盖 639 条 · 例外死规则 4 条 · 通配冗余 2 条
 !------------------------------------------------------------
 ||0.myikas.com^
 ||0.net.easyjet.com^
@@ -2763,7 +2763,6 @@
 ||99hotel.top^
 ||99mh2epeb.com^
 ||99stats.com^
-||99wy.cn^
 ||99youmeng.com^
 ||9a3a93a569.com^
 ||9a971299eb.com^
@@ -33497,7 +33496,6 @@
 ||exuurzoqmvwnh.space^
 ||exuxftjyutadr.space^
 ||exwvpm.misumi-ec.com^
-||exwz.cn^
 ||exxqwatyibrmj.site^
 ||exxtended-access.com^
 ||exxwhi.jmty.jp^
@@ -49214,6 +49212,7 @@
 ||k2n0f.cn^
 ||k3bos.com^
 ||k3vgy6hf7.com^
+||k42kw.top^
 ||k50.rtl2.de^
 ||k55p9ka2.de^
 ||k56y7oxb3x.com^
@@ -89311,6 +89310,7 @@
 ||sxjfhh.vcstar.com^
 ||sxjkc.cn^
 ||sxjucumuasmes.space^
+||sxk9m8x.cn^
 ||sxkumarbqmnuc.space^
 ||sxlflt.com^
 ||sxlkcghanlfap.site^
@@ -103944,7 +103944,6 @@
 ||wvmepqkoflnap.online^
 ||wvnggxfjhwdzd.online^
 ||wvnlevictrlzd.site^
-||wvoa.top^
 ||wvoprklipinkq.space^
 ||wvoudw.magaseek.com^
 ||wvrcgqytqgsco.space^
@@ -104062,10 +104061,10 @@
 ||www-sadobe.anabuki.co.jp^
 ||www-smt.daiichisankyo-hc.co.jp^
 ||www-wps.org.cn^
+||www.exwz.cn^
 ||www.gexq.cn^
 ||www.kxsu.cn^
 ||www.lm.cccab.club^
-||www.sxk9m8x.cn^
 ||www.umiwi.com^
 ||www.vmyv.cn^
 ||www1.cynergysolutions.net^
