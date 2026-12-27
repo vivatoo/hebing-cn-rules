@@ -2,9 +2,9 @@
 ! Title: Merged China · HaGeZi Normal(中国子集) + anti-AD + AWAvenue (国内专用)
 ! Description: 国内专用版：只保留针对中国互联网的规则。HaGeZi Normal 仅取 .cn 域与命中中国域名清单的部分，海外长尾全部丢弃；再与 anti-AD、AWAvenue 合并。
 ! Syntax: AdBlock / AdGuard
-! Generated: 2026-12-27 06:24:50 UTC+8
-! Rules: 109183
-! HaGeZi: 原始 199040 条 → 保留中国相关 7030 条
+! Generated: 2026-12-27 14:32:51 UTC+8
+! Rules: 109179
+! HaGeZi: 原始 199152 条 → 保留中国相关 7026 条
 ! China baseline: felixonmars/dnsmasq-china-list + Loyalsoldier direct-list
 ! Sources:
 !   - HaGeZi Multi NORMAL: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/multi.txt
@@ -1610,7 +1610,6 @@
 ||4ppj7n846t.com^
 ||4pyszxxaw.com^
 ||4q7unmlg5.com^
-||4r52t2zal5nl.top^
 ||4rabettraff.com^
 ||4rlqjv5c5.com^
 ||4ro76m7k2n.com^
@@ -30497,6 +30496,7 @@
 ||ecfzasgibyqaa.com^
 ||ecg21n9t8d.com^
 ||echarts.cn^
+||echatajoli.top^
 ||echinidcoelect.com^
 ||echoacloud.com^
 ||echoinghaven.com^
@@ -30681,7 +30681,6 @@
 ||edsseclfzqwtz.online^
 ||edt02.net^
 ||edtheparllase.com^
-||edtk.top^
 ||edtlwttairkkn.online^
 ||edtoflyawayutbefo.org^
 ||edtp.de^
@@ -47818,7 +47817,6 @@
 ||jinraoiahbrhg.online^
 ||jinrikinidudi.com^
 ||jinshagt222.com^
-||jinshan-wps.com.cn^
 ||jinshanduba.org.cn^
 ||jinshui2018.chalook.net^
 ||jinsingcruck.com^
@@ -50616,7 +50614,6 @@
 ||kuaichen.com.cn^
 ||kuaiclian.hl.cn^
 ||kuaidifeng.cn^
-||kuaifase-me.cn^
 ||kuaiflian.hl.cn^
 ||kuaifr.camicado.com.br^
 ||kuaigao.rrsdl.com^
@@ -71651,7 +71648,6 @@
 ||protondm.com.cn^
 ||protoned.com.cn^
 ||protonin.com.cn^
-||protontuvpn.com.cn^
 ||protonv.com.cn^
 ||protrafficinspector.com^
 ||protrckit.com^
