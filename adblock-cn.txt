@@ -2,9 +2,9 @@
 ! Title: Merged China · HaGeZi Normal(中国子集) + anti-AD + AWAvenue (国内专用)
 ! Description: 国内专用版：只保留针对中国互联网的规则。HaGeZi Normal 仅取 .cn 域与命中中国域名清单的部分，海外长尾全部丢弃；再与 anti-AD、AWAvenue 合并。
 ! Syntax: AdBlock / AdGuard
-! Generated: 2026-12-27 21:57:41 UTC+8
-! Rules: 109185
-! HaGeZi: 原始 195902 条 → 保留中国相关 7029 条
+! Generated: 2026-12-28 06:39:00 UTC+8
+! Rules: 109175
+! HaGeZi: 原始 195851 条 → 保留中国相关 7019 条
 ! China baseline: felixonmars/dnsmasq-china-list + Loyalsoldier direct-list
 ! Sources:
 !   - HaGeZi Multi NORMAL: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/multi.txt
@@ -1741,7 +1741,6 @@
 ||54ad.net^
 ||54ads.com^
 ||54kefu.net^
-||54m.top^
 ||55-trk-srv.com^
 ||55.la^
 ||550sky.com^
@@ -2718,7 +2717,6 @@
 ||9735476.sender.skyscanner.net^
 ||9735476.test.skyscanner.net^
 ||973e5a5a22.com^
-||977gd0.cn^
 ||9786.pandasuite.io^
 ||97bike.com^
 ||97kuaixiu.com^
@@ -14642,7 +14640,6 @@
 ||bestingevils.com^
 ||bestmobiworld.com^
 ||bestnameshop.cn^
-||bestnew37.top^
 ||bestodds.com^
 ||bestofferdirect.com^
 ||bestonlinecasino.club^
@@ -16518,7 +16515,6 @@
 ||bridge32.top^
 ||bridge73.com^
 ||bridged.media^
-||bridgeeasyst.top^
 ||bridgeroad.maverickpreviews.com^
 ||bridgetrack.com^
 ||bridgevine.com^
@@ -33439,7 +33435,6 @@
 ||express-org.com.cn^
 ||expressevpn.com.cn^
 ||expressjustifierlent.com^
-||expresvpn.com.cn^
 ||exptlgooney.com^
 ||exptrncaaidhs.site^
 ||expulsionelinorcorruption.com^
@@ -46849,6 +46844,7 @@
 ||iuyyunhabiyab.site^
 ||iuzeyszmapeax.space^
 ||iuzvusqotkhad.online^
+||iv-datatracker.spx.shopee.cn^
 ||iv6xaoopvq.com^
 ||ivauzgjroeskz.site^
 ||ivbszagxehfbi.site^
@@ -49285,7 +49281,6 @@
 ||kaiu-marketing.com^
 ||kaizenplatform.net^
 ||kajeputlimo.com^
-||kajh.top^
 ||kajicam.com^
 ||kajyqgfjhohks.website^
 ||kakuyomu.life^
@@ -53228,7 +53223,6 @@
 ||litavvcc.in^
 ||litchiads.com^
 ||litebeach.com^
-||litenew69.top^
 ||literacyfigured.com^
 ||literally-analytics.appspot.com^
 ||literate35.com^
@@ -54857,7 +54851,6 @@
 ||lxcdn.dl.files.xiaomi.net^
 ||lxcqxkdcierdd.online^
 ||lxdjujrwkorbm.space^
-||lxdo.top^
 ||lxdwht.com^
 ||lxfhnwcjswmts.site^
 ||lxfiflqhawqzr.space^
@@ -65286,7 +65279,6 @@
 ||nyzmvpwdxkxdk.online^
 ||nz-go.experian.com^
 ||nz04com.com^
-||nzam.top^
 ||nzaxusovlqyek.space^
 ||nzburighqysjz.online^
 ||nzbusiness.vodafone.co.nz^
@@ -66258,7 +66250,6 @@
 ||oldroiwqvmmpu.website^
 ||oldschoolthumbs.com^
 ||oldstersunspot.com^
-||oldulgk.cn^
 ||ole7o.cn^
 ||olebcnoveqtgn.site^
 ||olechhxgjcngk.site^
@@ -71830,7 +71821,6 @@
 ||ptengine.com^
 ||ptengine.jp^
 ||ptfoqdcfenssu.website^
-||ptgdb.cn^
 ||ptgstdsqmiphh.online^
 ||pthaktierl.com^
 ||pthejzb.com^
@@ -92809,6 +92799,7 @@
 ||toythratch.click^
 ||toytownbriefed.com^
 ||tp-em.cc^
+||tp-prod-sdk-analytics-1366040349.cos.ap-jakarta.myqcloud.com^
 ||tp.ackermann.ch^
 ||tp.ambria.de^
 ||tp.baur.de^
@@ -104063,7 +104054,6 @@
 ||www-smt.daiichisankyo-hc.co.jp^
 ||www-wps.org.cn^
 ||www.exwz.cn^
-||www.gexq.cn^
 ||www.kxsu.cn^
 ||www.lm.cccab.club^
 ||www.umiwi.com^
