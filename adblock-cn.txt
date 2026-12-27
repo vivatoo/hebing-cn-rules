@@ -2,15 +2,15 @@
 ! Title: Merged China · HaGeZi Normal(中国子集) + anti-AD + AWAvenue (国内专用)
 ! Description: 国内专用版：只保留针对中国互联网的规则。HaGeZi Normal 仅取 .cn 域与命中中国域名清单的部分，海外长尾全部丢弃；再与 anti-AD、AWAvenue 合并。
 ! Syntax: AdBlock / AdGuard
-! Generated: 2026-12-27 14:32:51 UTC+8
-! Rules: 109179
-! HaGeZi: 原始 199152 条 → 保留中国相关 7026 条
+! Generated: 2026-12-27 21:57:41 UTC+8
+! Rules: 109185
+! HaGeZi: 原始 195902 条 → 保留中国相关 7029 条
 ! China baseline: felixonmars/dnsmasq-china-list + Loyalsoldier direct-list
 ! Sources:
 !   - HaGeZi Multi NORMAL: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/multi.txt
 !   - anti-AD: https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-adguard.txt
 !   - AWAvenue Ads Rule: https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt
-! Removed: 跨源重复 3096 条 · 父域覆盖 639 条 · 例外死规则 4 条 · 通配冗余 2 条
+! Removed: 跨源重复 3093 条 · 父域覆盖 639 条 · 例外死规则 4 条 · 通配冗余 2 条
 !------------------------------------------------------------
 ||0.myikas.com^
 ||0.net.easyjet.com^
@@ -1741,6 +1741,7 @@
 ||54ad.net^
 ||54ads.com^
 ||54kefu.net^
+||54m.top^
 ||55-trk-srv.com^
 ||55.la^
 ||550sky.com^
@@ -7045,6 +7046,7 @@
 ||ads.scored.co^
 ||ads.service.kugou.com^
 ||ads.sina.com^
+||ads.sinaimg.cn^
 ||ads.skktec.com^
 ||ads.sohu.com^
 ||ads.sportradar.com^
@@ -14640,6 +14642,7 @@
 ||bestingevils.com^
 ||bestmobiworld.com^
 ||bestnameshop.cn^
+||bestnew37.top^
 ||bestodds.com^
 ||bestofferdirect.com^
 ||bestonlinecasino.club^
@@ -16515,6 +16518,7 @@
 ||bridge32.top^
 ||bridge73.com^
 ||bridged.media^
+||bridgeeasyst.top^
 ||bridgeroad.maverickpreviews.com^
 ||bridgetrack.com^
 ||bridgevine.com^
@@ -23347,6 +23351,7 @@
 ||cymfjunafovza.space^
 ||cymuig.assem.nl^
 ||cynem.xyz^
+||cynodonarnut.top^
 ||cynrroxyt.com^
 ||cyntgd.anticipazionitv.it^
 ||cyohmj.catawiki.com^
@@ -26747,7 +26752,6 @@
 ||dicecandies.com^
 ||diceresembleshudder.com^
 ||dicezing.com^
-||dichvucong-cnddtt.top^
 ||dichvucongkekhai.top^
 ||diclotrans.com^
 ||dicnkachuzca.com^
@@ -29392,6 +29396,7 @@
 ||dynamic.aol.com^
 ||dynamic.ziftsolutions.com^
 ||dynamic.zol.com.cn^
+||dynamicform.top^
 ||dynamitedata.com^
 ||dynatrace-managed.com^
 ||dynatrace.att.com^
@@ -31102,7 +31107,6 @@
 ||ejadhobthckao.site^
 ||ejaxbjcsdmjwm.site^
 ||ejbbcf.finishline.com^
-||ejcx.top^
 ||ejdbpregfygg.com^
 ||ejdjsvkxozspq.space^
 ||ejectormirvs.com^
@@ -43831,6 +43835,7 @@
 ||imageadvantage.net^
 ||imagebuffer.com^
 ||imagecutie.com^
+||imagefiles-backup.oss-ap-southeast-7.aliyuncs.com^
 ||imagelx.yidianzixun.com^
 ||imagenes.ubmmexico.com^
 ||imagenest.site^
@@ -53223,6 +53228,7 @@
 ||litavvcc.in^
 ||litchiads.com^
 ||litebeach.com^
+||litenew69.top^
 ||literacyfigured.com^
 ||literally-analytics.appspot.com^
 ||literate35.com^
@@ -66252,6 +66258,7 @@
 ||oldroiwqvmmpu.website^
 ||oldschoolthumbs.com^
 ||oldstersunspot.com^
+||oldulgk.cn^
 ||ole7o.cn^
 ||olebcnoveqtgn.site^
 ||olechhxgjcngk.site^
@@ -66686,7 +66693,6 @@
 ||ongoingpipals.com^
 ||onhercam.com^
 ||oniad.com^
-||onion.top^
 ||onioncomic.com^
 ||oniqjeyyebgmv.online^
 ||oniryidjetapo.online^
@@ -71824,6 +71830,7 @@
 ||ptengine.com^
 ||ptengine.jp^
 ||ptfoqdcfenssu.website^
+||ptgdb.cn^
 ||ptgstdsqmiphh.online^
 ||pthaktierl.com^
 ||pthejzb.com^
@@ -101441,7 +101448,6 @@
 ||waneycany.com^
 ||wanfeng1.com^
 ||wangalamascled.com^
-||wangbiaowangzhan.cn^
 ||wangdq.com^
 ||wangfenxi.com^
 ||wangheebehav.com^
