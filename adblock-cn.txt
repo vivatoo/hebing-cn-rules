@@ -2,9 +2,9 @@
 ! Title: Merged China · HaGeZi Normal(中国子集) + anti-AD + AWAvenue (国内专用)
 ! Description: 国内专用版：只保留针对中国互联网的规则。HaGeZi Normal 仅取 .cn 域与命中中国域名清单的部分，海外长尾全部丢弃；再与 anti-AD、AWAvenue 合并。
 ! Syntax: AdBlock / AdGuard
-! Generated: 2026-12-28 06:39:00 UTC+8
-! Rules: 109175
-! HaGeZi: 原始 195851 条 → 保留中国相关 7019 条
+! Generated: 2026-12-28 15:23:07 UTC+8
+! Rules: 109195
+! HaGeZi: 原始 195978 条 → 保留中国相关 7039 条
 ! China baseline: felixonmars/dnsmasq-china-list + Loyalsoldier direct-list
 ! Sources:
 !   - HaGeZi Multi NORMAL: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/multi.txt
@@ -1591,6 +1591,7 @@
 ||4k1x3mkrus.com^
 ||4k3nzijpm0.com^
 ||4k4zbfclm.com^
+||4k7kca7aj0s4.top^
 ||4kngwxegq5.com^
 ||4kwallpapers.top^
 ||4l0h5xxoc.com^
@@ -3192,7 +3193,6 @@
 ||a3.ikafan.com^
 ||a3.jandan.net^
 ||a3.mtindex.top^
-||a32a.com.cn^
 ||a3kvau184uea.com^
 ||a3p4.net^
 ||a4.ikafan.com^
@@ -6355,6 +6355,7 @@
 ||adgrowthpro.com^
 ||adgrx.com^
 ||adguanggao.eee114.com^
+||adgw.alipay.com^
 ||adh5.vivo.com.cn^
 ||adhai.com^
 ||adhash.com^
@@ -9090,6 +9091,11 @@
 ||amcdn.vn^
 ||amcgns.giesswein.com^
 ||amcraoizaqijs.site^
+||amdc-sibling-tb.alipay.com.cn^
+||amdc-sibling.alipay.com.cn^
+||amdc-tb.alipay.com.cn^
+||amdc-thirdparty.alipay.com^
+||amdc.alipay.com.cn^
 ||amdc.lazada.com^
 ||amdc.m.taobao.com^
 ||amdcopen.m.taobao.com^
@@ -10386,6 +10392,7 @@
 ||aoyptpffgxcjy.website^
 ||aoyzivvtxwzev.online^
 ||aozmpm.jwell.com^
+||ap-dw-collect.ksord.com^
 ||ap.dongdianqiu.com^
 ||ap.dongqiudi.com^
 ||ap.hibbett.com^
@@ -10444,6 +10451,7 @@
 ||aphizogorbity.click^
 ||aphthaskiapod.com^
 ||aphxav.green-acres.it^
+||api-1.data.meitu.com^
 ||api-4know-em.hismarttv.com^
 ||api-access.pangolin-sdk-toutiao2.com^
 ||api-access.pangolin-sdk-toutiao3.com^
@@ -12607,6 +12615,7 @@
 ||attozgqfafig.in^
 ||attpmhuguafrl.space^
 ||attr-2p.com^
+||attr-asia.vivoglobal.com^
 ||attr-shift.dotabuff.com^
 ||attracta.com^
 ||attractionbanana.com^
@@ -19965,6 +19974,7 @@
 ||clientlog3.music.163.com^
 ||clientlogdep.music.163.com^
 ||clientlogsf.music.163.com^
+||clientlogusf.music.163.com^
 ||clients.belairdirect.com^
 ||clients.hermes-investment.com^
 ||clients.intact.ca^
@@ -20127,6 +20137,7 @@
 ||cloudninefresh.com^
 ||cloudpath82.com^
 ||cloudpiko.com^
+||cloudpsh.top^
 ||cloudpush.iqiyi.com^
 ||cloudservice13.kingsoft-office-service.com^
 ||cloudservice27.kingsoft-office-service.com^
@@ -24938,6 +24949,7 @@
 ||data.babista.de^
 ||data.barry-callebaut.com^
 ||data.bilibili.com^
+||data.biliintl.com^
 ||data.bioplanet.be^
 ||data.bless.blesscollectionhotels.com^
 ||data.boletin.super99.com^
@@ -30455,7 +30467,6 @@
 ||ebr6v3tdw.com^
 ||ebreid.garneroarredamenti.com^
 ||ebrvjdndvkvek.space^
-||ebrz.top^
 ||ebsqxaj8u.com^
 ||ebtrk1.com^
 ||ebtwanvamfwwi.space^
@@ -36857,6 +36868,7 @@
 ||gambledambrein.com^
 ||gambling-affiliation.com^
 ||gambonepilot.click^
+||game-attribute.biligame.com^
 ||game-clicks.com^
 ||game-res.meizu.com^
 ||game.51yund.com^
@@ -42166,6 +42178,7 @@
 ||hplrqg.interflora.fr^
 ||hpmbyhkmydnna.space^
 ||hpmstr.com^
+||hpmweb.alipay.com^
 ||hpninfo.hoopis.com^
 ||hpojauedaxizv.site^
 ||hpowfhyhqgtvg.website^
@@ -42408,6 +42421,7 @@
 ||htrace.wetvinfo.com^
 ||htsqbw.com^
 ||httpdns-sdk.n.netease.com^
+||httpdns.apilocate.amap.com^
 ||httpdns.baidu.com^
 ||httpdns.baidubce.com^
 ||httpdns.bcelive.com^
@@ -44367,6 +44381,7 @@
 ||imcht.net^
 ||imcounter.com^
 ||imcwlsdpbyjef.online^
+||imdap-sea.alipay.com^
 ||imdnniftcncee.website^
 ||imecvabtszpnz.space^
 ||imediaaudiences.com^
@@ -44643,6 +44658,7 @@
 ||impressexaltsculptor.com^
 ||impression-asia.chinaliftoff.io^
 ||impression-tracker-service-5eimuebuhq-lz.a.run.app^
+||impression.biligame.com^
 ||impression.link^
 ||impressiondarn.com^
 ||impressionmonster.com^
@@ -47053,7 +47069,6 @@
 ||izfmabddupcbd.space^
 ||izfogaydloceo.site^
 ||izgmdbosiimxs.site^
-||izhd.top^
 ||izhenvejbgnqc.online^
 ||izhpfrxnvucbn.online^
 ||izinal.com^
@@ -50139,7 +50154,6 @@
 ||kmurwyixudezb.space^
 ||kmvabofmwqkbs.online^
 ||kmvcqzltfnqvp.space^
-||kmvp.top^
 ||kmwzyajvivjuz.space^
 ||kmxhkhyjwjaho.site^
 ||kmxqvosunyydo.space^
@@ -58400,6 +58414,7 @@
 ||md.he9630.com^
 ||md.sh5e.com^
 ||md.tvzhe.com^
+||mdap.mpaas.cn-hangzhou.aliyuncs.com^
 ||mdapp01.com^
 ||mdbkdndghnjpi.space^
 ||mdbzgpjywsgvh.online^
@@ -64261,6 +64276,7 @@
 ||nlpgpqenszxry.space^
 ||nlpjkoeeynyye.online^
 ||nlrumpgvgrrs.com^
+||nls-log-gather.aliyuncs.com^
 ||nlsgostuanbpy.website^
 ||nlsmhyylwozop.site^
 ||nltcs.idfnet.net^
@@ -66907,6 +66923,7 @@
 ||openclick.com^
 ||opencloud.wostore.cn^
 ||opencmp.net^
+||opendc.alipay.com^
 ||opendsp.vip^
 ||openercompetent.com^
 ||openfpcdn.io^
@@ -73791,7 +73808,6 @@
 ||qupatrick.click^
 ||qupinhj.com^
 ||qupnxsdvarzew.site^
-||qupq.top^
 ||quqowzakf.in^
 ||qurl.f.360.cn^
 ||qusaxluumpqyn.space^
@@ -77251,6 +77267,7 @@
 ||rzykqaazcqcfc.online^
 ||rzynyeavnkqso.space^
 ||rzytwpkefeoyw.site^
+||s-adashx.ut.taobao.com^
 ||s-adashx.ut.uc.cn^
 ||s-adashx.ut.youku.com^
 ||s-adobe.wacoal.jp^
@@ -79999,6 +80016,7 @@
 ||sfzeqzazjmowe.space^
 ||sg-autorepondeur.com^
 ||sg-cfg-stsdk.vivoglobal.com^
+||sg-datahub.changzhi.top^
 ||sg-go.experian.com^
 ||sg-google.hl.cn^
 ||sg-log-emagzal.lazada.com^
@@ -86273,6 +86291,7 @@
 ||ssp.dmpdsp.com^
 ||ssp.hinet.net^
 ||ssp.indexmob.com^
+||ssp.iytcdn.com^
 ||ssp.kdnet.net^
 ||ssp.kjwx8.com^
 ||ssp.kss.ksyun.com^
@@ -88767,6 +88786,7 @@
 ||superiorrollback.com^
 ||superlativedanemistress.com^
 ||superlativemound.com^
+||superldli.top^
 ||superlitetech.com^
 ||supermarketabstractthanksgiving.com^
 ||superonclick.com^

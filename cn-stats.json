@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28 06:39:00 UTC+8",
+  "generated": "2026-12-28 15:23:07 UTC+8",
   "profile": "cn",
   "sources": [
     {
@@ -15,15 +15,15 @@
       "url": "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt"
     }
   ],
-  "hagezi_china_subset": 7019,
-  "hagezi_foreign_dropped": 188832,
+  "hagezi_china_subset": 7039,
+  "hagezi_foreign_dropped": 188939,
   "china_baseline_domains": 108475,
-  "input_rules": 109820,
+  "input_rules": 109840,
   "duplicate_across_lists": 3093,
   "covered_by_parent_domain": 639,
   "dead_under_exception": 4,
   "wildcard_dropped": 2,
-  "output_rules": 109175,
-  "final_domains": 109067,
+  "output_rules": 109195,
+  "final_domains": 109087,
   "output_file": "adblock-cn.txt"
 }
