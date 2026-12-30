@@ -2,15 +2,15 @@
 ! Title: Merged China · HaGeZi Normal(中国子集) + anti-AD + AWAvenue (国内专用)
 ! Description: 国内专用版：只保留针对中国互联网的规则。HaGeZi Normal 仅取 .cn 域与命中中国域名清单的部分，海外长尾全部丢弃；再与 anti-AD、AWAvenue 合并。
 ! Syntax: AdBlock / AdGuard
-! Generated: 2026-12-30 15:15:52 UTC+8
-! Rules: 111076
-! HaGeZi: 原始 196838 条 → 保留中国相关 7165 条
+! Generated: 2026-12-31 03:53:52 UTC+8
+! Rules: 111086
+! HaGeZi: 原始 197343 条 → 保留中国相关 7177 条
 ! China baseline: felixonmars/dnsmasq-china-list + Loyalsoldier direct-list
 ! Sources:
 !   - HaGeZi Multi NORMAL: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/multi.txt
 !   - anti-AD: https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-adguard.txt
 !   - AWAvenue Ads Rule: https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt
-! Removed: 跨源重复 3143 条 · 父域覆盖 655 条 · 例外死规则 4 条 · 通配冗余 2 条
+! Removed: 跨源重复 3143 条 · 父域覆盖 668 条 · 例外死规则 4 条 · 通配冗余 2 条
 !------------------------------------------------------------
 ||0.myikas.com^
 ||0.net.easyjet.com^
@@ -5847,6 +5847,7 @@
 ||ad.dzwww.com^
 ||ad.e-dpe.jp^
 ||ad.edugram.com^
+||ad.eepw.com.cn^
 ||ad.eroplay.tech^
 ||ad.etnetchina.cn^
 ||ad.ettoday.net^
@@ -7421,6 +7422,7 @@
 ||adshows.21cn.com^
 ||adsiduous.com^
 ||adsight.nl^
+||adsimg.kompas.com.0d0007d9.cdnhwc8.cn^
 ||adsin.zhangyoubao.com^
 ||adsinstant.com^
 ||adsinteractive-794b.kxcdn.com^
@@ -7844,6 +7846,7 @@
 ||adx-dra-op-dbankcloud-com-dra.edge.dbankedge.cn^
 ||adx-dra-op-dbankcloud-com-dra.region.dbankedge.cn^
 ||adx-dra-op-hicloud-com-dra.appacc.dbankedge.cn^
+||adx-dra-op-hicloud-com-dra.edge.dbankedge.cn^
 ||adx-dra-op-hicloud-com-dra.region.dbankedge.cn^
 ||adx-dra.op.dbankcloud.com^
 ||adx-dra.op.hicloud.com^
@@ -9396,6 +9399,7 @@
 ||ams-howl.api.intl.miui.com^
 ||ams-pageview-public.s3.amazonaws.com^
 ||ams.lelong.com.my^
+||ams.lenovomm.com^
 ||ams.lustytube.net^
 ||ams.naturalnews.com^
 ||ams.naturalnewsblogs.com^
@@ -31584,7 +31588,6 @@
 ||eizxzqzbcikua.online^
 ||eizzih.com^
 ||ej8f5vk381.com^
-||ejac.top^
 ||ejadhobthckao.site^
 ||ejaxbjcsdmjwm.site^
 ||ejbbcf.finishline.com^
@@ -33144,7 +33147,6 @@
 ||eth.llamarpc.com^
 ||ethecityonata.com^
 ||etheniccoarsen.com^
-||ether.blogmedium.top^
 ||etherealbamboo.com^
 ||ethereallagoon.com^
 ||etherealripple.com^
@@ -33478,12 +33480,16 @@
 ||eventos.ubmmexico.com^
 ||eventos.usj.es^
 ||eventpiper.vlcapi.net^
+||events-dra-op-dbankcloud-cn-dra.appacc-region.dbankedge.cn^
 ||events-dra-op-dbankcloud-cn-dra.appacc.dbankedge.cn^
+||events-dra-op-dbankcloud-cn-dra.edge.dbankedge.cn^
 ||events-dra-op-dbankcloud-cn-dra.region.dbankedge.cn^
 ||events-dra-op-dbankcloud-com-dra.appacc.dbankedge.cn^
 ||events-dra-op-dbankcloud-com-dra.edge.dbankedge.cn^
 ||events-dra-op-dbankcloud-com-dra.region.dbankedge.cn^
+||events-dra-op-hicloud-com-dra.appacc-region.dbankedge.cn^
 ||events-dra-op-hicloud-com-dra.appacc.dbankedge.cn^
+||events-dra-op-hicloud-com-dra.edge.dbankedge.cn^
 ||events-dra.op.dbankcloud.cn^
 ||events-dra.op.dbankcloud.com^
 ||events-dra.op.hicloud.com^
@@ -33575,6 +33581,7 @@
 ||events.ocdn.eu^
 ||events.oddo-bhf.com^
 ||events.onet.pl^
+||events.op.hicloud.com^
 ||events.paramount.tech^
 ||events.pella.com^
 ||events.pickrr.com^
@@ -40377,6 +40384,7 @@
 ||gtbdhr.com^
 ||gtbihltbcdngv.online^
 ||gtboyumajcson.online^
+||gtcqbnu.cn^
 ||gtcrm.top^
 ||gtcslt-di2.com^
 ||gtcsuqgbseydn.online^
@@ -43101,6 +43109,8 @@
 ||httpdns.n.netease.com^
 ||httpdns.nie.netease.com^
 ||httpdns.ocloud.oppomobile.com^
+||httpdns.platform.dbankcloud.cn^
+||httpdns.platform.dbankcloud.com^
 ||httpdns.pro^
 ||httpdns.push.oppomobile.com^
 ||httpool.com^
@@ -56384,7 +56394,6 @@
 ||m.hdboping.com^
 ||m.hdjy999.com^
 ||m.hduic.com^
-||m.heavenwil.top^
 ||m.heshanwan.cn^
 ||m.hf355.cn^
 ||m.hguas.com^
@@ -62807,6 +62816,7 @@
 ||mortypush.com^
 ||morularkubera.com^
 ||moryeadlfyifm.website^
+||mos-howl.api.intl.miui.com^
 ||mosa86.com^
 ||mosaic-static.lol^
 ||moscmzvpxnjjq.website^
@@ -71978,6 +71988,7 @@
 ||pos.baidu.com^
 ||pos23t6jw.com^
 ||posablebrawlie.com^
+||poseidonserver.top^
 ||poseursaedine.click^
 ||poseurstariri.com^
 ||posewardenreligious.com^
@@ -74547,7 +74558,6 @@
 ||qokrmqcjkgyhl.online^
 ||qokzrwccbilzz.website^
 ||qolulyawnfyup.space^
-||qoml.top^
 ||qompeoajm.com^
 ||qomskihybqgld.site^
 ||qonlkzvgaunke.site^
@@ -74584,6 +74594,7 @@
 ||qpb.sohu.com^
 ||qpb0.sohu.com^
 ||qpb1.sohu.com^
+||qpb1.sohu.com.cname209.yjs-cdn.com^
 ||qpbiyued.com^
 ||qpc4.visilab.ch^
 ||qpcnbzqpzckag.space^
@@ -75701,6 +75712,7 @@
 ||rbhabhsnxalyu.website^
 ||rbhkukiem.com^
 ||rbhraahxxsllp.online^
+||rbioclv.cn^
 ||rbipvkasmggrm.site^
 ||rbis-solutions.averydennison.com^
 ||rbjbghvkbywgnl.com^
@@ -80342,6 +80354,7 @@
 ||sdklog.uu.cc^
 ||sdkoptedge.chinanetcenter.com^
 ||sdkpay.uu.cc^
+||sdkserver-dra.op.hicloud.com^
 ||sdksitter.m.sjzhushou.com^
 ||sdksp.video.qq.com^
 ||sdkurbvcnpklv.online^
@@ -97982,7 +97995,6 @@
 ||twjobq.sixt.es^
 ||twjobq.sixt.fr^
 ||twjobq.sixt.nl^
-||twjsx.cn^
 ||twjxmd.com^
 ||twkbui.mansion-review.jp^
 ||twlbjzoilwrse.site^
@@ -101115,7 +101127,6 @@
 ||vbmxorkseftlr.online^
 ||vbnm888.com^
 ||vbnritbsiqqar.online^
-||vbopenbiznew.top^
 ||vbputwkixmbhw.space^
 ||vbqqsuhb.click^
 ||vbrwcskfihyeg.site^
@@ -103114,7 +103125,6 @@
 ||waneycany.com^
 ||wanfeng1.com^
 ||wangalamascled.com^
-||wangbiaowangzhan.cn^
 ||wangdq.com^
 ||wangfenxi.com^
 ||wangheebehav.com^
@@ -105781,9 +105791,9 @@
 ||www-smt.daiichisankyo-hc.co.jp^
 ||www-wps.org.cn^
 ||www.exwz.cn^
-||www.kxsu.cn^
 ||www.lm.cccab.club^
 ||www.umiwi.com^
+||www.vbopenbiznew.top^
 ||www1.cynergysolutions.net^
 ||www1.discountautomirrors.com^
 ||www1.elecfans.com^
