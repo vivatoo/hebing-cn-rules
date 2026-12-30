@@ -2,15 +2,15 @@
 ! Title: Merged China · HaGeZi Normal(中国子集) + anti-AD + AWAvenue (国内专用)
 ! Description: 国内专用版：只保留针对中国互联网的规则。HaGeZi Normal 仅取 .cn 域与命中中国域名清单的部分，海外长尾全部丢弃；再与 anti-AD、AWAvenue 合并。
 ! Syntax: AdBlock / AdGuard
-! Generated: 2026-12-30 04:27:56 UTC+8
-! Rules: 111084
-! HaGeZi: 原始 196799 条 → 保留中国相关 7176 条
+! Generated: 2026-12-30 15:15:52 UTC+8
+! Rules: 111076
+! HaGeZi: 原始 196838 条 → 保留中国相关 7165 条
 ! China baseline: felixonmars/dnsmasq-china-list + Loyalsoldier direct-list
 ! Sources:
 !   - HaGeZi Multi NORMAL: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/multi.txt
 !   - anti-AD: https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-adguard.txt
 !   - AWAvenue Ads Rule: https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt
-! Removed: 跨源重复 3145 条 · 父域覆盖 656 条 · 例外死规则 4 条 · 通配冗余 2 条
+! Removed: 跨源重复 3143 条 · 父域覆盖 655 条 · 例外死规则 4 条 · 通配冗余 2 条
 !------------------------------------------------------------
 ||0.myikas.com^
 ||0.net.easyjet.com^
@@ -13331,7 +13331,6 @@
 ||ax.ggfeng.com^
 ||ax.idg.se^
 ||ax.ifeng.com^
-||ax.mpcdn.top^
 ||ax07in8xkr.com^
 ||ax2t0u9ly.com^
 ||ax2wocj1r.com^
@@ -14105,7 +14104,6 @@
 ||bantamsonefold.com^
 ||banyanweb.com^
 ||baobaoshiye.com.cn^
-||baojingtextile.cn^
 ||baolongwes.oss-ap-southeast-1.aliyuncs.com^
 ||baovhfivpzfhh.site^
 ||baoyatu.cc^
@@ -14172,7 +14170,6 @@
 ||bashfulaudit.com^
 ||bashlykmarkman.com^
 ||bashnourish.com^
-||basically97.top^
 ||basicallyspacecraft.com^
 ||basicmeet.com^
 ||basicstat.com^
@@ -34909,7 +34906,6 @@
 ||fentop.xyz^
 ||fentpsyllid.com^
 ||fenvm.com^
-||fenworthall.top^
 ||fenxi.360.cn^
 ||fenxi.com^
 ||fenxwelzmarye.space^
@@ -37330,7 +37326,6 @@
 ||g4.iqilu.com^
 ||g4d2cox74f.com^
 ||g4dgp989f.com^
-||g4fjsn.top^
 ||g4z8712756.com^
 ||g56qyg-rtbix.top^
 ||g594253006.co^
@@ -72426,7 +72421,6 @@
 ||prime-ever.com^
 ||prime-vpnet.com^
 ||primedirect.net^
-||primehurstai.top^
 ||primeleech.com^
 ||primetag.net^
 ||primevideospot.com^
@@ -105789,7 +105783,6 @@
 ||www.exwz.cn^
 ||www.kxsu.cn^
 ||www.lm.cccab.club^
-||www.tnze.cn^
 ||www.umiwi.com^
 ||www1.cynergysolutions.net^
 ||www1.discountautomirrors.com^
@@ -108339,7 +108332,6 @@
 ||yixvbp.merkal.com^
 ||yiyewzxrxpbqj.website^
 ||yiyfzwzlpxbym.site^
-||yiyg.top^
 ||yiyilm.com^
 ||yiyuantian.com^
 ||yizhongyi.info^
