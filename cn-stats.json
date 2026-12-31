@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-31 03:53:52 UTC+8",
+  "generated": "2026-12-31 15:20:01 UTC+8",
   "profile": "cn",
   "sources": [
     {
       "name": "HaGeZi Multi NORMAL",
-      "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/multi.txt"
+      "url": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/multi.txt"
     },
     {
       "name": "anti-AD",
@@ -16,7 +16,7 @@
     }
   ],
   "hagezi_china_subset": 7177,
-  "hagezi_foreign_dropped": 190166,
+  "hagezi_foreign_dropped": 190250,
   "china_baseline_domains": 108946,
   "input_rules": 111760,
   "duplicate_across_lists": 3143,

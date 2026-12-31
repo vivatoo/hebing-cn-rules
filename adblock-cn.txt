@@ -2,12 +2,12 @@
 ! Title: Merged China · HaGeZi Normal(中国子集) + anti-AD + AWAvenue (国内专用)
 ! Description: 国内专用版：只保留针对中国互联网的规则。HaGeZi Normal 仅取 .cn 域与命中中国域名清单的部分，海外长尾全部丢弃；再与 anti-AD、AWAvenue 合并。
 ! Syntax: AdBlock / AdGuard
-! Generated: 2026-12-31 03:53:52 UTC+8
+! Generated: 2026-12-31 15:20:01 UTC+8
 ! Rules: 111086
-! HaGeZi: 原始 197343 条 → 保留中国相关 7177 条
+! HaGeZi: 原始 197427 条 → 保留中国相关 7177 条
 ! China baseline: felixonmars/dnsmasq-china-list + Loyalsoldier direct-list
 ! Sources:
-!   - HaGeZi Multi NORMAL: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/multi.txt
+!   - HaGeZi Multi NORMAL: https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/multi.txt
 !   - anti-AD: https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-adguard.txt
 !   - AWAvenue Ads Rule: https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt
 ! Removed: 跨源重复 3143 条 · 父域覆盖 668 条 · 例外死规则 4 条 · 通配冗余 2 条
@@ -8491,7 +8491,6 @@
 ||ahhptiosx.in^
 ||ahhrtt.pixnet.net^
 ||ahhzabvhezimy.com^
-||ahie.top^
 ||ahima.coniferhealth.com^
 ||ahisft.moonmagic.com^
 ||ahisu.com^
@@ -26945,6 +26944,7 @@
 ||dfxwdc.com^
 ||dfxxcaubveecf.online^
 ||dfyknirqkmity.space^
+||dfyne.top^
 ||dg-hospital.com^
 ||dg.champion-compressors.com^
 ||dg.claz.com.cn^
@@ -65959,6 +65959,7 @@
 ||nsthczdba1.com^
 ||nstltp.icu^
 ||nstracking.com^
+||nsul.cn^
 ||nsvzqoxdgwjlv.space^
 ||nswaoedisccqm.online^
 ||nsxfqbfzcx.com^
@@ -87201,7 +87202,6 @@
 ||squishykiosk.com^
 ||sqwed.371dk.com^
 ||sqwiyhokurecf.online^
-||sqwo.top^
 ||sqxbojbkjdved.online^
 ||sqxheijmepcme.space^
 ||sqxst.com^
