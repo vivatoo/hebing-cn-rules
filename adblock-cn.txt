@@ -2,15 +2,15 @@
 ! Title: Merged China · HaGeZi Normal(中国子集) + anti-AD + AWAvenue (国内专用)
 ! Description: 国内专用版：只保留针对中国互联网的规则。HaGeZi Normal 仅取 .cn 域与命中中国域名清单的部分，海外长尾全部丢弃；再与 anti-AD、AWAvenue 合并。
 ! Syntax: AdBlock / AdGuard
-! Generated: 2027-01-01 15:38:08 UTC+8
-! Rules: 112477
-! HaGeZi: 原始 197823 条 → 保留中国相关 7170 条
+! Generated: 2027-01-02 04:29:21 UTC+8
+! Rules: 112402
+! HaGeZi: 原始 196905 条 → 保留中国相关 7098 条
 ! China baseline: felixonmars/dnsmasq-china-list + Loyalsoldier direct-list
 ! Sources:
 !   - HaGeZi Multi NORMAL: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/multi.txt
 !   - anti-AD: https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-adguard.txt
 !   - AWAvenue Ads Rule: https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt
-! Removed: 跨源重复 3163 条 · 父域覆盖 667 条 · 例外死规则 4 条 · 通配冗余 2 条
+! Removed: 跨源重复 3165 条 · 父域覆盖 668 条 · 例外死规则 4 条 · 通配冗余 2 条
 !------------------------------------------------------------
 ||0.myikas.com^
 ||0.net.easyjet.com^
@@ -1300,7 +1300,6 @@
 ||360tag.net^
 ||360vip.front99.com^
 ||360weishi-360.cn^
-||360weishi.com.cn^
 ||360yield.com^
 ||365.freeonlinegayporn.com^
 ||36500.com^
@@ -1954,7 +1953,6 @@
 ||5h3oyhv838.com^
 ||5hdz1gnue.com^
 ||5hebtbbgbo.com^
-||5hffr1p22j.com^
 ||5hi8d6076.com^
 ||5ho41ueq7w.com^
 ||5hte21mz.com^
@@ -2310,7 +2308,6 @@
 ||7136e19c50.com^
 ||7142f2be39.com^
 ||716703.com^
-||71717.cn^
 ||71b2d37f74.com^
 ||71c6af0052.com^
 ||71df446534.com^
@@ -5476,7 +5473,6 @@
 ||achggnfnubxum.online^
 ||achicih.gitee.io^
 ||achievablecpmrevenue.com^
-||achievement44.top^
 ||achvlsrxdatxn.online^
 ||achxelqnpdlsk.site^
 ||acibgrucxulrh.space^
@@ -6099,7 +6095,6 @@
 ||ad7.tagphi.net^
 ||ad77.com^
 ||ad8.cc^
-||ad996.cn^
 ||ad999.biz^
 ||ada.baidu.com^
 ||ada8-2.ampleur.jp^
@@ -8358,7 +8353,6 @@
 ||agelzcxqccfxo.space^
 ||agency-adv.ozon.ru^
 ||agency2.ru^
-||agency23.top^
 ||agency360.io^
 ||agencybriefly.com^
 ||agencyrearrangepasture.com^
@@ -8706,17 +8700,13 @@
 ||aishang.bid^
 ||aishowbger.com^
 ||aisi-is.com.cn^
-||aisi-ix.com.cn^
 ||aisi-m.cn^
 ||aisi-zhi.com.cn^
 ||aisi-zhusho.com.cn^
-||aisi-zhushol.com.cn^
 ||aisi-zhushor.com.cn^
 ||aisi.hl.cn^
 ||aisi.nx.cn^
-||aisiaine.com.cn^
 ||aisiapp.com.cn^
-||aisishua.com.cn^
 ||aisiteanalytics.com^
 ||aisixiazai.top^
 ||aisizhushouaisl.oss-cn-hongkong.aliyuncs.com^
@@ -10968,7 +10958,6 @@
 ||apk.fgzba.com^
 ||apk.gelinboer.cn^
 ||apk.idate520.com^
-||apkevery.com^
 ||apkinfo.voole.com^
 ||apklog.cp11.ott.cibntv.net^
 ||apkomwofwbbjt.space^
@@ -12248,7 +12237,6 @@
 ||ardentlydrivablepagan.com^
 ||ardguisser.com^
 ||ardmall.com^
-||ardy.top^
 ||area.baomihua.com^
 ||area51.to^
 ||areareweld.com^
@@ -13983,7 +13971,6 @@
 ||baggydepreciate.com^
 ||baggymaintenance.com^
 ||baglan.top^
-||bagletantle.top^
 ||bagpipemonogamypercent.com^
 ||bagsurprise.com^
 ||baguettefactornervous.com^
@@ -15553,7 +15540,6 @@
 ||bitcoin-pocket.eu^
 ||bitdefender.top^
 ||biteanxiously.com^
-||biteliulanqi.cn^
 ||bitesized-king.com^
 ||biteti.com^
 ||bitget-ksw.hl.cn^
@@ -18240,7 +18226,6 @@
 ||cagngroggy.com^
 ||cahootdisodic.com^
 ||cai75tp.com^
-||caibouiyh.oss-cn-hongkong.aliyuncs.com^
 ||caihongxuan.com^
 ||caiyifz.com^
 ||cajcpnmhhqbjp.website^
@@ -18485,7 +18470,6 @@
 ||capablescarf.me^
 ||capabletonight.com^
 ||capaciousdrewreligion.com^
-||capacity88.top^
 ||capacitygrid.com^
 ||capcap621.cn^
 ||capefast.com^
@@ -19310,7 +19294,6 @@
 ||cequalabfzofp.online^
 ||ceramicasaosebastiao.com.br^
 ||ceremonioustakeintoaccountcustomer.com^
-||ceremony79.com^
 ||ceremonyjogglecling.com^
 ||cerezgo.com^
 ||ceriashabub.com^
@@ -19471,7 +19454,6 @@
 ||cgzu.b0lc.cn^
 ||ch-deepseek.com.cn^
 ||ch-hr12333.com^
-||ch-i4.com.cn^
 ||ch-qishui-music.com.cn^
 ||ch.10001mb.com^
 ||ch.credithypo.com^
@@ -19496,7 +19478,6 @@
 ||chaintopdom.nl^
 ||chaipoodrort.com^
 ||chaireggnog.com^
-||chairman69.top^
 ||chairscrack.com^
 ||chairsdonkey.com^
 ||chaiserhyme.com^
@@ -19809,7 +19790,6 @@
 ||chrlome-google.hl.cn^
 ||chroame-google.hl.cn^
 ||chrome-chrome-cn.hl.cn^
-||chrome.sungyun.cn^
 ||chromegoogle.cn^
 ||chromeqg.com.cn^
 ||chromes-google.com.cn^
@@ -22583,6 +22563,7 @@
 ||countly-rel-usa.haimacloud.com^
 ||countly.growatt.com^
 ||countly.haimawan.com^
+||countly.jspp.com^
 ||countly.mail.163.com^
 ||countnow.de^
 ||counto.de^
@@ -27787,7 +27768,6 @@
 ||discontentcocoamatters.com^
 ||discopond.com^
 ||discordvip.createsocialcard.top^
-||discount63.top^
 ||discountminds.com^
 ||discountplacidlysymphony.com^
 ||discourageabjure.com^
@@ -28652,7 +28632,6 @@
 ||donaterefuel.com^
 ||donecperficiam.net^
 ||dongbeisurewin.com^
-||dongfang-2026.oss-cn-hangzhou.aliyuncs.com^
 ||dongmansoft.com^
 ||dongyu.us^
 ||doninjaskr.com^
@@ -28829,6 +28808,7 @@
 ||download.kbcard.com^
 ||download.kesh5.co.il^
 ||download.kuailefun.com^
+||download.kuaimaxt.cn^
 ||download.mediaget.com^
 ||download.milkpot.com^
 ||download.parkunload.com^
@@ -34089,7 +34069,6 @@
 ||exclusivelyconsume.com^
 ||exclusivepussy.com^
 ||excruciationaccident.com^
-||excsyrv.cn^
 ||excuseduchess.com^
 ||excuselift.com^
 ||excussblunger.com^
@@ -34291,7 +34270,6 @@
 ||extrawatch.com^
 ||extreme-dm.com^
 ||extreme-ip-lookup.com^
-||extremely58.top^
 ||extremereach.io^
 ||extroverted-election.com^
 ||extrovertedreflection.pro^
@@ -34579,7 +34557,6 @@
 ||fabulouskoala.com^
 ||fabwefnidsxul.site^
 ||fac.fanucamerica.com^
-||facaishunli1.oss-cn-hongkong.aliyuncs.com^
 ||face-push.com^
 ||face2.ishoppingapp.com^
 ||facebookads.com^
@@ -34732,7 +34709,6 @@
 ||fangedrouts.click^
 ||fangfeeling.com^
 ||fangmoonlight.com^
-||fangr-youdao.com.cn^
 ||fangyhiggled.com^
 ||fangyi.cn^
 ||fanjis.cn^
@@ -34748,9 +34724,7 @@
 ||fantabro.com^
 ||fantasticclosing.com^
 ||fantasticcommunity.com^
-||fanxa-youdao.com.cn^
 ||fanxing.kugou.com^
-||fanyi-youdao.com.cn^
 ||fanyi-youdaow.com.cn^
 ||fanyi100.com.cn^
 ||fanyiegg.youdao.com^
@@ -35004,6 +34978,7 @@
 ||fcqyovdhaayll.space^
 ||fcrcxnwmvgqtt.space^
 ||fcs.ovh^
+||fcsass.org.cn^
 ||fcsfdzlxq.com^
 ||fcswcx.cyrillus.fr^
 ||fctlfmbiivvbj.space^
@@ -35026,6 +35001,7 @@
 ||fd5237eac5.com^
 ||fd6s5sa7ji.com^
 ||fd8980dd1c.com^
+||fdacdbe786ff5543657802eba22daa65.top^
 ||fdadmvbteroqf.space^
 ||fdbepwymahhfi.website^
 ||fdbxvbmowcgxu.space^
@@ -35167,7 +35143,6 @@
 ||feishu-gw.com.cn^
 ||feishu-pc.cn^
 ||feishu-wbe.com.cn^
-||feishu-web.com.cn^
 ||feishu01.tos-cn-beijing.volces.com^
 ||feishuapps.com.cn^
 ||feishuweb.com.cn^
@@ -35885,7 +35860,6 @@
 ||flashgroup.com^
 ||flashlightbuilds.com^
 ||flashnetic.com^
-||flashpdf.cn^
 ||flashplayerfeedback.adobe.com^
 ||flashstats.libsyn.com^
 ||flashtalking.com^
@@ -36114,7 +36088,6 @@
 ||fmfcfjhuidhcg.space^
 ||fmfwivdsgcypo.online^
 ||fmhcigxhmfeiy.space^
-||fmhy.top^
 ||fmipurdtuta.com^
 ||fmituzwu.de^
 ||fmjabekytruuu.online^
@@ -36849,7 +36822,6 @@
 ||freelygreatestscammer.com^
 ||freeotp.cn^
 ||freeotp.cn.pages.dnsoe4.com^
-||freeotp.cn.pages.dnsoe6.com^
 ||freeprivacypolicy.com^
 ||freerotator.com^
 ||freesia45.top^
@@ -38190,7 +38162,6 @@
 ||gdpr.studybreakmedia.com^
 ||gdqlno.weisshaus.de^
 ||gdqmnvweycjnl.website^
-||gds.mmstat.com^
 ||gdsavcfiitlxs.online^
 ||gdsfkwghjspep.site^
 ||gdsngr.chainreactioncycles.com^
@@ -39011,6 +38982,7 @@
 ||giyvkmoydyeez.space^
 ||gizgyjlxqmokh.online^
 ||gizsyj.thegrommet.com^
+||gj.gds.mmstat.com^
 ||gj.mmstat.com^
 ||gj500.com^
 ||gj8ph3gw8z.com^
@@ -39393,7 +39365,6 @@
 ||gnczi.cn^
 ||gnddsiyjqyqem.website^
 ||gnddthnvmzhdo.site^
-||gndrzx.cn^
 ||gnefzpcdskw.com^
 ||gneissimmoved.com^
 ||gnekyjsaprdhg.site^
@@ -39468,7 +39439,6 @@
 ||go-uat.qantaswellbeing.com^
 ||go-usertrack-importer.pub.24ur.si^
 ||go-web-chrome.com.cn^
-||go-youdao.com.cn^
 ||go.10086.cn^
 ||go.17app.co^
 ||go.4010.ru^
@@ -40272,7 +40242,6 @@
 ||gotrackier.com^
 ||gotrackier.io^
 ||gotuhmmyaabfx.space^
-||gou-sogou.com.cn^
 ||gou.wps.cn^
 ||goujlizglqlgj.online^
 ||gounauscalars.com^
@@ -41147,7 +41116,6 @@
 ||gxyzomrfxxggf.space^
 ||gxzjzg.com^
 ||gxzkljfo.com^
-||gy8fe1.oss-cn-beijing.aliyuncs.com^
 ||gyarplawuvnxi.site^
 ||gybles.shopee.ph^
 ||gybmppuezjtqe.space^
@@ -41770,6 +41738,7 @@
 ||hcctlaikbgfvr.website^
 ||hccwwz.cn^
 ||hcdnpe.iareduceri.ro^
+||hcdword.39.net^
 ||hcegngzriixcl.site^
 ||hceofhekgmpu.com^
 ||hcequvvajnz.in^
@@ -41893,7 +41862,6 @@
 ||hdwrpxwree.com^
 ||hdxczgidobero.space^
 ||hdxdhu.zumnorde.de^
-||hdyj168.com.cn^
 ||hdyzx.cn^
 ||hdzegfjk.com^
 ||hdztargtptjik.online^
@@ -42783,7 +42751,6 @@
 ||hkyaazbddokub.site^
 ||hkyhswnkqihmtl.com^
 ||hkykkiazmhh.de^
-||hl-feishu.com.cn^
 ||hl.dyq.cn^
 ||hl.kuzu.com^
 ||hl.quw18.com^
@@ -44180,8 +44147,6 @@
 ||i3z.cn^
 ||i4-ab.com.cn^
 ||i4-aisi.com.cn^
-||i4-pbb.com.cn^
-||i4-rb.com.cn^
 ||i4-rg.com.cn^
 ||i4-zhi.com.cn^
 ||i4.fuimg.com^
@@ -47225,7 +47190,6 @@
 ||insteadjell.com^
 ||insteadmodification.com^
 ||insticator.com^
-||institution2.com^
 ||instore.biz^
 ||instreamatic.com^
 ||instreamvideo.ru^
@@ -47243,7 +47207,6 @@
 ||insurance.leads360.com^
 ||insurance.thehullgroup.com^
 ||insurance.velocify.com^
-||insurance55.top^
 ||insuranceobscure.com^
 ||inswellbathes.com^
 ||int-shares.ri.la^
@@ -50308,6 +50271,7 @@
 ||jwbefdbnvuqdo.website^
 ||jwbhywjlseajy.site^
 ||jwcnjv.xlmoto.eu^
+||jwddpvu.cn^
 ||jweekuxflrgqj.site^
 ||jwegptdhydbhd.space^
 ||jwehfrayrasru.online^
@@ -50611,7 +50575,6 @@
 ||kailsfrot.com^
 ||kaimaohong20.cn^
 ||kainitsplainy.com^
-||kainlian.com.cn^
 ||kaira18.com^
 ||kairinecoyish.com^
 ||kaitongyewu.com^
@@ -51354,7 +51317,6 @@
 ||kjxxndyukd.com^
 ||kjxztu.biz-journal.jp^
 ||kjyqiknhozrbv.site^
-||kk.hl.cn^
 ||kk51qd5l4.com^
 ||kk99.co^
 ||kkb-google.hl.cn^
@@ -52044,7 +52006,6 @@
 ||kuailiann.hl.cn^
 ||kuailianxz.hl.cn^
 ||kuaillian.hl.cn^
-||kuaimaxt.cn^
 ||kuaiolian.hl.cn^
 ||kuaiqlian.hl.cn^
 ||kuaishang.cn^
@@ -53013,7 +52974,6 @@
 ||ldgxsr.locasun-vp.fr^
 ||ldhmeqlxdgksm.site^
 ||ldhteg.mooihorloge.nl^
-||ldhy.click^
 ||ldinry.drinks.ch^
 ||ldiukrhlzqxus.space^
 ||ldjchxxckstvq.space^
@@ -59923,6 +59883,7 @@
 ||mcfg.sandai.net^
 ||mcfstats.com^
 ||mcgdgbexkyrpj.site^
+||mcge.cn^
 ||mcgi.play.cp81.ott.cibntv.net^
 ||mcgi.v.qq.com^
 ||mcgjqrhvfsgxr.space^
@@ -59963,7 +59924,6 @@
 ||mcs.tiktokw.us^
 ||mcs.us.tiktokv.com^
 ||mcs.zijieapi.com^
-||mcsafebox.com^
 ||mcsvudycufzgo.site^
 ||mct01.com^
 ||mctwhbmwpmvsj.online^
@@ -60555,6 +60515,7 @@
 ||metartmoney.com^
 ||metasvss.com^
 ||metatrckpixel.com^
+||metaveradrt.top^
 ||metaversemolecule.com^
 ||metavertising.com^
 ||metawelcome.com^
@@ -65714,7 +65675,6 @@
 ||nhnazx.outdoorlook.co.uk^
 ||nhnehvef.icu^
 ||nhnkhosypgwvh.site^
-||nhnsoh.cn^
 ||nhomgluxrcotw.space^
 ||nhonnlvjebaid.site^
 ||nhoqrtfmogwxp.online^
@@ -66463,7 +66423,6 @@
 ||npfbhhacnbios.space^
 ||npfnnmbcuotel.website^
 ||npfxfpejvarjn.online^
-||npgjij.cn^
 ||nphpfgdf.com^
 ||nphxtgyzxotgf.online^
 ||npilkasacdu.in^
@@ -67355,7 +67314,6 @@
 ||obsoletepersistalec.com^
 ||obsproject.cn^
 ||obsproject.com.cn^
-||obsstudio.net.cn^
 ||obstaclemotionoccurs.com^
 ||obstetrician36.com^
 ||obstinacyodds.com^
@@ -68077,7 +68035,6 @@
 ||okopuhtgqgelr.space^
 ||okoulvuvtzurb.site^
 ||okoumegastful.com^
-||okpool.top^
 ||okq2b5zjft.com^
 ||okqefbozkgqvd.website^
 ||okrasbj6.de^
@@ -68791,7 +68748,6 @@
 ||openbox.mobilem.360.cn^
 ||opencello.me^
 ||openclaw-ch.hl.cn^
-||openclaw-cn.hl.cn^
 ||openclaw-zh.hl.cn^
 ||openclawai.org.cn^
 ||openclawbot.org.cn^
@@ -69097,6 +69053,7 @@
 ||origin-target.humana.com^
 ||origin.www.images.2.forms.healthcare.philips.com^
 ||origin1266.fun^
+||originax.39.net^
 ||originblocks.com^
 ||origintube.com^
 ||origunix.com^
@@ -69396,7 +69353,6 @@
 ||oudqymgszakcb.site^
 ||oudw850vbx.com^
 ||oueltdoqctddl.online^
-||oueozpq.muoapeicp.top^
 ||ouepihbzwdvrj.space^
 ||oufjdjqjyhowv.online^
 ||oufrqs.kunduz.com^
@@ -69539,7 +69495,6 @@
 ||ovenbifaces.cam^
 ||overbidsettingunderfeed.com^
 ||overboardbilingual.com^
-||overcoat55.top^
 ||overconfidentfood.com^
 ||overcrowdsillyturret.com^
 ||overdates.com^
@@ -70774,7 +70729,6 @@
 ||pcm-img.zhls.qq.com^
 ||pcm.symantec.com^
 ||pcmactivity.chinacloudsites.cn^
-||pcmanage.cn^
 ||pcmdfgxtozaoq.site^
 ||pcminitj.dftoutiao.com^
 ||pcmpcszarkerr.space^
@@ -70826,7 +70780,6 @@
 ||pdflurcnhmcjr.site^
 ||pdfsearchhq.com^
 ||pdftfe.thekooples.com^
-||pdfxd.com^
 ||pdgifgpbfasrb.online^
 ||pdgpnhkixqobm.online^
 ||pdhczgyipnutk.website^
@@ -72841,7 +72794,6 @@
 ||poshtubs.com^
 ||posicionamientonatural.es^
 ||position.dftoutiao.com^
-||position66.top^
 ||positionduplicatehandwriting.com^
 ||positiveankle.com^
 ||positivebirch.com^
@@ -73692,11 +73644,8 @@
 ||proto2ad.durasite.net^
 ||protoawe.com^
 ||proton-en.com.cn^
-||protonap.com.cn^
 ||protondm.com.cn^
-||protoned.com.cn^
 ||protonin.com.cn^
-||protonv.com.cn^
 ||protrafficinspector.com^
 ||protrckit.com^
 ||protys.protys.fr^
@@ -74182,7 +74131,6 @@
 ||purpose.maxizoo.fr^
 ||purpose.maxizoo.ie^
 ||purpose.maxizoo.pl^
-||purpose36.com^
 ||purposelyhandful.com^
 ||purposeopinion.com^
 ||purposepipe.com^
@@ -80975,7 +80923,6 @@
 ||sch-crt-91.com^
 ||schavstandan.click^
 ||schedule-media.immomo.com^
-||schedule77.top^
 ||schedulerationally.com^
 ||scheduling.qualifi.hr^
 ||schemaleap1.com^
@@ -82009,7 +81956,6 @@
 ||sensitivityfingertipdress.com^
 ||sensizespae.com^
 ||sensor.org.ua^
-||sensorexpo.cn^
 ||sensors-api.qiandao.cn^
 ||sensors-log.dongqiudi.com^
 ||sensors.cloud.tencent.com^
@@ -82728,7 +82674,6 @@
 ||shinystat.com^
 ||shinystat.it^
 ||shinywoman.pro^
-||shipment30.top^
 ||shipmentconnectionsherbal.com^
 ||shipmentdoorwaydecade.com^
 ||shipminttracking.net^
@@ -87727,7 +87672,6 @@
 ||sp-app.fixly.pl^
 ||sp-newfunds.com^
 ||sp-trk.com^
-||sp-wps.com.cn^
 ||sp-wukong-tracker.b-cdn.net^
 ||sp.aviasales.com^
 ||sp.aviasales.ru^
@@ -90916,7 +90860,6 @@
 ||sttzjexgsyqmb.website^
 ||sttzvhrjklope.website^
 ||stubblepannery.com^
-||stubborn80.top^
 ||stubbornpianist.com^
 ||stuckashespassion.com^
 ||studads.com^
@@ -97893,7 +97836,6 @@
 ||travel.onlinevacationcenter.com^
 ||travel.stage.x.unikoom.com^
 ||travel.x.unikoom.com^
-||travel44.top^
 ||travelerpic.com^
 ||traveling76.com^
 ||travellingcrushslit.com^
@@ -98571,7 +98513,6 @@
 ||trustpielote.com^
 ||trustseal.e-rasaneh.ir^
 ||trustutn.org^
-||trustwallllet.cn^
 ||trustworthyconstant.com^
 ||trustx.org^
 ||trusty-research.com^
@@ -103446,7 +103387,6 @@
 ||voltashkey.com^
 ||voltogruels.com^
 ||voltslanista.com^
-||volume68.top^
 ||volument.com^
 ||volumesundue.com^
 ||volumesystem.com^
@@ -103931,7 +103871,6 @@
 ||vwyiggzaqmnrb.space^
 ||vwym.vbozbkzblzolq.top^
 ||vwzusobugmrad.space^
-||vx-aisizhushou.com.cn^
 ||vx2tbw9xin.com^
 ||vx5l3i9l18.com^
 ||vxaasbedwoypm.site^
@@ -104329,6 +104268,7 @@
 ||waneycany.com^
 ||wanfeng1.com^
 ||wangalamascled.com^
+||wangbiaowangzhan.cn^
 ||wangdq.com^
 ||wangfenxi.com^
 ||wangheebehav.com^
@@ -105974,7 +105914,6 @@
 ||wjpphackcftrv.space^
 ||wjqernneeknag.space^
 ||wjqggghyphwsd.online^
-||wjrdq5o.oss-ap-southeast-1.aliyuncs.com^
 ||wjrgpoblcwefi.space^
 ||wjroxbtlikubl.site^
 ||wjssvg.descentekorea.co.kr^
@@ -106435,7 +106374,6 @@
 ||wp-monero-miner.de^
 ||wp-worthy.de^
 ||wp-wps.hl.cn^
-||wp-youdao.com.cn^
 ||wpad.top^
 ||wpadmngr.com^
 ||wpan.sc2yun.com^
@@ -106500,9 +106438,7 @@
 ||wps.relateddigital.com^
 ||wpshsdk.com^
 ||wpsnihocptjti.site^
-||wpsoffice-wpspdf.com.cn^
 ||wpsofficecdn.com.cn^
-||wpsofficeksx.com.cn^
 ||wpspcpcapp.com.cn^
 ||wpss-office.hl.cn^
 ||wpsweb-dc.wps.cn^
@@ -106524,7 +106460,6 @@
 ||wpyhziiepacds.site^
 ||wpyirxebjtvdh.site^
 ||wpymvtahjqlxv.site^
-||wpyoudao.com.cn^
 ||wpyvue.idealwine.com^
 ||wpzdhvhw.click^
 ||wq26xa0tr.com^
@@ -107024,10 +106959,7 @@
 ||www-connect-secure-wellcfargo.sekolahkejarpaket.com^
 ||www-ebis.384.co.jp^
 ||www-google-analytics.l.google.com^
-||www-google-chrome-chrome.hl.cn^
 ||www-google.com.cn^
-||www-i4.net.cn^
-||www-mechonics.top^
 ||www-path.com^
 ||www-qishiu.com.cn^
 ||www-sadobe.384.co.jp^
@@ -107035,9 +106967,7 @@
 ||www-sadobe.anabuki.co.jp^
 ||www-smt.daiichisankyo-hc.co.jp^
 ||www-wps.org.cn^
-||www.exwz.cn^
 ||www.lm.cccab.club^
-||www.mcge.cn^
 ||www.umiwi.com^
 ||www1.cynergysolutions.net^
 ||www1.discountautomirrors.com^
@@ -107671,7 +107601,6 @@
 ||xewihp.bayut.com^
 ||xexkerkgrfyaf.site^
 ||xexprlmll.com^
-||xexv.top^
 ||xeyiqgxsvuyzv.site^
 ||xeznjrljmzpnp.online^
 ||xezuzkxp.com^
@@ -110030,7 +109959,6 @@
 ||youborafds01.com^
 ||youboranqs01.com^
 ||youcandrawanything.com^
-||youdao-hl.hl.cn^
 ||youdaoads.com^
 ||youdaofanyi.hl.cn^
 ||youdaotranslate.com.cn^
@@ -110124,7 +110052,6 @@
 ||youxitui.net^
 ||youxjia.com^
 ||youyijia021.com^
-||youzdao.com.cn^
 ||yowesemanant.click^
 ||yowiespopian.com^
 ||yowlingmiscues.com^
@@ -110816,7 +110743,6 @@
 ||zakelijkemarkt.vattenfall.nl^
 ||zakfzeeuifoid.online^
 ||zaktucdkuvw.com^
-||zalando.top^
 ||zalwlz.icu^
 ||zamabholqonh.in^
 ||zamar.cn^
@@ -112070,7 +111996,6 @@
 ||zuidpnenuegax.site^
 ||zuidyahjryyff.site^
 ||zuitie.cn^
-||zukddms.cn^
 ||zukore.com^
 ||zukzevqvnxels.space^
 ||zulphaqaq.in^
