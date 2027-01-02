@@ -2,9 +2,9 @@
 ! Title: Merged China · HaGeZi Normal(中国子集) + anti-AD + AWAvenue (国内专用)
 ! Description: 国内专用版：只保留针对中国互联网的规则。HaGeZi Normal 仅取 .cn 域与命中中国域名清单的部分，海外长尾全部丢弃；再与 anti-AD、AWAvenue 合并。
 ! Syntax: AdBlock / AdGuard
-! Generated: 2027-01-02 15:07:11 UTC+8
-! Rules: 112704
-! HaGeZi: 原始 196905 条 → 保留中国相关 7098 条
+! Generated: 2027-01-03 02:43:29 UTC+8
+! Rules: 112703
+! HaGeZi: 原始 197207 条 → 保留中国相关 7097 条
 ! China baseline: felixonmars/dnsmasq-china-list + Loyalsoldier direct-list
 ! Sources:
 !   - HaGeZi Multi NORMAL: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/multi.txt
@@ -1820,7 +1820,6 @@
 ||5551556.com^
 ||555p555p.com^
 ||555vps.cn^
-||5566333.cn^
 ||5566ua.com^
 ||5568.gjghy.com^
 ||55726zubo56686.com^
@@ -5872,6 +5871,7 @@
 ||ad.gmw.cn^
 ||ad.go.com^
 ||ad.gogox.com^
+||ad.gplayspace.com^
 ||ad.greedland.net^
 ||ad.gt^
 ||ad.gtbrowser.com^
@@ -35322,7 +35322,9 @@
 ||fexclick.baidu.com^
 ||fexyop.com^
 ||fezjga8y1.com^
+||ff.avacharms.top^
 ||ff.meikanguo.com^
+||ff.nolvade.top^
 ||ff.pdf.ac^
 ||ff.psd8.com^
 ||ff.qichetansuo.com^
@@ -56452,7 +56454,6 @@
 ||lwgadm.com^
 ||lwgqskpjqjwqi.website^
 ||lwh1.carrefour-banque.fr^
-||lwhhpj.cn^
 ||lwhhscaioywoy.online^
 ||lwhsdfc.cn^
 ||lwinmsyuwrnrp.site^
@@ -82603,6 +82604,7 @@
 ||sgtm.hisense.com^
 ||sgtm.lookfantastic.cn^
 ||sgtm.omio.cn^
+||sgtm.payoneer.com.cn.cdn.cloudflareanycast.net^
 ||sgtm.sgsgroup.com.cn^
 ||sgtm.stihl.cn^
 ||sgtm.tagmanageritalia.it^
@@ -91979,7 +91981,6 @@
 ||sxjfhh.vcstar.com^
 ||sxjkc.cn^
 ||sxjucumuasmes.space^
-||sxk9m8x.cn^
 ||sxkumarbqmnuc.space^
 ||sxleqpcuojebg.space^
 ||sxlflt.com^
@@ -104542,7 +104543,6 @@
 ||waneycany.com^
 ||wanfeng1.com^
 ||wangalamascled.com^
-||wangbiaowangzhan.cn^
 ||wangdq.com^
 ||wangfenxi.com^
 ||wangheebehav.com^
@@ -108065,7 +108065,6 @@
 ||xiaohuolongjc.top^
 ||xiaomeihq.info^
 ||xiaomengquan.cn^
-||xiaomifood.cn^
 ||xiaopinwo.com^
 ||xiaoshihou10.top^
 ||xiaoshihou11.top^
