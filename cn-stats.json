@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-02 04:29:21 UTC+8",
+  "generated": "2027-01-02 15:07:11 UTC+8",
   "profile": "cn",
   "sources": [
     {
@@ -18,12 +18,12 @@
   "hagezi_china_subset": 7098,
   "hagezi_foreign_dropped": 189807,
   "china_baseline_domains": 108993,
-  "input_rules": 113076,
-  "duplicate_across_lists": 3165,
-  "covered_by_parent_domain": 668,
+  "input_rules": 113373,
+  "duplicate_across_lists": 3166,
+  "covered_by_parent_domain": 663,
   "dead_under_exception": 4,
   "wildcard_dropped": 2,
-  "output_rules": 112402,
-  "final_domains": 112294,
+  "output_rules": 112704,
+  "final_domains": 112596,
   "output_file": "adblock-cn.txt"
 }
